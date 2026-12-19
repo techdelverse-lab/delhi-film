@@ -139,15 +139,39 @@
   },
   {
    "id": "P11",
-   "what": "Timur, 1436 Zafarnama portrait",
+   "what": "Timur distributes gifts, Zafar-nama, 1598-1600",
    "kind": "photo",
-   "commons": "File:Portrait of Timur (d.1405), as commissioned by his grandson Ibrahim Sultan in the 1436 Zafarnama.jpg"
+   "commons": "File:Portrait of Timur (d.1405), as commissioned by his grandson Ibrahim Sultan in the 1436 Zafarnama.jpg",
+   "file": "P11_Timur_Zafarnama_CMA_2012_301.jpg",
+   "source": "https://www.clevelandart.org/art/2012.301",
+   "credit": "Shravana, Zafar-nama, 1598-1600 (Cleveland Museum of Art 2012.301)",
+   "license": "CC0",
+   "date": "1598-1600",
+   "license_ok": true,
+   "crop": [
+    0.04,
+    0.13,
+    0.96,
+    0.88
+   ]
   },
   {
    "id": "P12",
-   "what": "Babur, c. 1550-1555",
+   "what": "Babur after the victory over Sultan Ibrahim, 1526 (Akbar-nama)",
    "kind": "photo",
-   "commons": "File:Babur portrait, in The Princes of the House of Timur, 1550-1555 (British Museum, 1913,0208,0.1).jpg"
+   "commons": "File:Babur portrait, in The Princes of the House of Timur, 1550-1555 (British Museum, 1913,0208,0.1).jpg",
+   "file": "P12_Babur_after_Panipat_1526_CMA_2013_308.jpg",
+   "source": "https://www.clevelandart.org/art/2013.308",
+   "credit": "Akbar-nama, c. 1596-1604 (Cleveland Museum of Art 2013.308)",
+   "license": "CC0",
+   "date": "c. 1596-1604",
+   "license_ok": true,
+   "crop": [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ]
   },
   {
    "id": "P13",

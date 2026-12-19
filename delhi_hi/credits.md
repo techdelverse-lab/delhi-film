@@ -14,8 +14,8 @@
 | P08 | Dargah of Nizamuddin Auliya | Zuck28 | CC0 | https://commons.wikimedia.org/wiki/File:Dargah_Hazrat_Nizamuddin_Auliya.jpg |
 | P09 | Daulatabad Fort | Lakshmeesha BS | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Daulatabad_Fort_Aurangabad.jpg |
 | P10 | Ashoka's pillar at Feroz Shah Kotla | Dhamijalok | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Ashoka%27s_Pillar_inside_Feroz_Shah_Kotla,_Delhi_(vertical).JPG |
-| P11 | Timur, 1436 Zafarnama portrait |  | NOT RECORDED |  |
-| P12 | Babur, c. 1550-1555 |  | NOT RECORDED |  |
+| P11 | Timur distributes gifts, Zafar-nama, 1598-1600 | Shravana, Zafar-nama, 1598-1600 (Cleveland Museum of Art 2012.301) | CC0 | https://www.clevelandart.org/art/2012.301 |
+| P12 | Babur after the victory over Sultan Ibrahim, 1526 (Akbar-nama) | Akbar-nama, c. 1596-1604 (Cleveland Museum of Art 2013.308) | CC0 | https://www.clevelandart.org/art/2013.308 |
 | P13 | Humayun's Tomb | Naveen R Gowda | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3AHumayun%27s_Tomb%2C_Delhi_1.jpg |
 | P14 | Lahore Gate of the Red Fort, 1858 | Dr. John Murray | Public domain | https://commons.wikimedia.org/wiki/File%3AThe_Lahore_Gate_%28Western-Gate%29_of_the_Red_Fort_in_1858.jpg |
 | P15 | Chandni Chowk, Felice Beato, 1858 | Felice Beato | Public domain | https://commons.wikimedia.org/wiki/File%3AFelice_Beato_%28British%2C_born_Italy_-_View_in_the_Chanduce_Chowke_-_Google_Art_Project.jpg |
@@ -29,4 +29,4 @@
 | P23 | Delhi Metro train | Ravi Dwivedi | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3ADelhi_Metro_train_red_line_at_Shaheed_Sthal_metro_station.jpg |
 | P24 | Panorama of Mehrauli from Lal Kot walls | Varun Shiv Kapur | CC BY 2.0 | https://commons.wikimedia.org/wiki/File%3APanoramic_view_of_Mehrauli_from_Lal_Kot_walls.jpg |
 
-**Rights unclear:** P11, P12, P18. Verify or replace before publishing anything monetised.
+**Rights unclear:** P18. Verify or replace before publishing anything monetised.

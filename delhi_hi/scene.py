@@ -201,7 +201,7 @@ def build_film(doc):
     shot(E(31) + 0.2, dx + 700, dy + 700, 0.5, -0.2)
 
     cx, cy = 25000, BOT
-    photo("P12", cx - 2000, cy - 400, 1800, rot=-1.3, t_in=W(32, "बाबर") - 0.2, label="BABUR", label_t=W(32, "बाबर"))
+    photo("P12", cx - 2000, cy - 400, 1800, rot=-1.3, t_in=W(32, "बाबर") - 0.2, label="EMPEROR BABUR", label_t=W(32, "बाबर"))
     label("PANIPAT · 1526", cx - 2000, cy - 2900, 380, W(32, "पंद्रह", 0.1))
     city("CITY 6 · DINPANAH", cx + 1600, cy - 2900, W(33, "दीनपनाह", 0.6) - 0.15, size=360)
     photo("P02", cx + 1600, cy - 700, 2500, rot=1.4, t_in=W(34, "शेरशाह", 0.2) - 0.1, label="SHER SHAH SURI'S FORT", label_t=W(34, "क़िला", 0.9))
@@ -210,7 +210,8 @@ def build_film(doc):
     add(BigText("THE TAJ BEFORE THE TAJ", cx + 4900, cy + 2600, 220, W(36, "ताज", 0.7), rgb=CREAM))
 
     shot(L(32) + 0.6, cx - 2000, cy - 1700, 0.55, 0.2)
-    shot(W(32, "बाबर") + 0.3, cx - 2000, cy - 600, 0.72, -0.3)
+    shot(W(32, "बाबर") + 0.3, cx - 2000, cy - 250, 0.58, -0.3)
+    shot(E(32) - 0.2, cx - 1950, cy - 250, 0.56, -0.2)
     shot(L(33) + 0.4, cx + 1600, cy - 2600, 0.8, 0.3)
     shot(L(34) + 0.4, cx + 1600, cy - 900, 0.72, 0.4)
     shot(E(34), cx + 1600, cy - 800, 0.7, 0.2)
