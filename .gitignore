@@ -1,0 +1,11 @@
+# Rendered output and caches: rebuilt in the cloud, too big for GitHub
+*.mp4
+*.mov
+*.webm
+frames/
+cache/
+__pycache__/
+*.pyc
+# Engine copy: the cloud installs cinematic-film from its own repo
+cinematic-film/
+cinematic-skill/
