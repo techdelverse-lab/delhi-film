@@ -153,31 +153,61 @@
    "id": "P13",
    "what": "Humayun's Tomb",
    "kind": "photo",
-   "commons": "File:Humayun's Tomb, Delhi 1.jpg"
+   "commons": "File:Humayun's Tomb, Delhi 1.jpg",
+   "file": "P13_Humayun_s_Tomb_Delhi_1.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File%3AHumayun%27s_Tomb%2C_Delhi_1.jpg",
+   "credit": "Naveen R Gowda",
+   "license": "CC BY-SA 4.0",
+   "date": "2019-05-17",
+   "license_ok": true
   },
   {
    "id": "P14",
    "what": "Lahore Gate of the Red Fort, 1858",
    "kind": "photo",
-   "commons": "File:The Lahore Gate (Western-Gate) of the Red Fort in 1858.jpg"
+   "commons": "File:The Lahore Gate (Western-Gate) of the Red Fort in 1858.jpg",
+   "file": "P14_The_Lahore_Gate_Western_Gate_of_the_Red_Fort_in_.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File%3AThe_Lahore_Gate_%28Western-Gate%29_of_the_Red_Fort_in_1858.jpg",
+   "credit": "Dr. John Murray",
+   "license": "Public domain",
+   "date": "1858",
+   "license_ok": true
   },
   {
    "id": "P15",
    "what": "Chandni Chowk, Felice Beato, 1858",
    "kind": "photo",
-   "commons": "File:Felice Beato (British, born Italy - View in the Chanduce Chowke - Google Art Project.jpg"
+   "commons": "File:Felice Beato (British, born Italy - View in the Chanduce Chowke - Google Art Project.jpg",
+   "file": "P15_Felice_Beato_British_born_Italy_View_in_the_Chan.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File%3AFelice_Beato_%28British%2C_born_Italy_-_View_in_the_Chanduce_Chowke_-_Google_Art_Project.jpg",
+   "credit": "Felice Beato",
+   "license": "Public domain",
+   "date": "1858",
+   "license_ok": true
   },
   {
    "id": "P16",
    "what": "Jama Masjid",
    "kind": "photo",
-   "commons": "File:20191203 Jama Masjid, Delhi 0707 6468 DxO.jpg"
+   "commons": "File:20191203 Jama Masjid, Delhi 0707 6468 DxO.jpg",
+   "file": "P16_20191203_Jama_Masjid_Delhi_0707_6468_DxO.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File%3A20191203_Jama_Masjid%2C_Delhi_0707_6468_DxO.jpg",
+   "credit": "Jakub Hałun",
+   "license": "CC BY-SA 4.0",
+   "date": "2019-12-03",
+   "license_ok": true
   },
   {
    "id": "P17",
    "what": "Nadir Shah, c. 1740",
    "kind": "photo",
-   "commons": "File:Nadir Shah, Victoria & Albert.jpg"
+   "commons": "File:Nadir Shah, Victoria & Albert.jpg",
+   "file": "P17_Nadir_Shah_Victoria_Albert.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File%3ANadir_Shah%2C_Victoria_%26_Albert.jpg",
+   "credit": "Muhammad Pana",
+   "license": "Public domain",
+   "date": "1740",
+   "license_ok": true
   },
   {
    "id": "P18",
@@ -189,37 +219,73 @@
    "id": "P19",
    "what": "Delhi Durbar, 12 Dec 1911",
    "kind": "photo",
-   "commons": "File:Delhi Durbar 1911 (1).jpg"
+   "commons": "File:Delhi Durbar 1911 (1).jpg",
+   "file": "P19_Delhi_Durbar_1911_1_.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File%3ADelhi_Durbar_1911_%281%29.jpg",
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "date": "1911-12",
+   "license_ok": true
   },
   {
    "id": "P20",
    "what": "Rashtrapati Bhavan",
    "kind": "photo",
-   "commons": "File:Rashtrapati Bhavan Wide New Delhi India.jpg"
+   "commons": "File:Rashtrapati Bhavan Wide New Delhi India.jpg",
+   "file": "P20_Rashtrapati_Bhavan_Wide_New_Delhi_India.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File%3ARashtrapati_Bhavan_Wide_New_Delhi_India.jpg",
+   "credit": "Scott Dexter from Brooklyn, USA",
+   "license": "CC BY-SA 2.0",
+   "date": "2008-12-29",
+   "license_ok": true
   },
   {
    "id": "P21",
    "what": "India Gate",
    "kind": "photo",
-   "commons": "File:India Gate, New Delhi.jpg"
+   "commons": "File:India Gate, New Delhi.jpg",
+   "file": "P21_India_Gate_New_Delhi.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File%3AIndia_Gate%2C_New_Delhi.jpg",
+   "credit": "Yann",
+   "license": "CC BY-SA 3.0",
+   "date": "2012",
+   "license_ok": true
   },
   {
    "id": "P22",
    "what": "Refugees at Kotla camp, Aug 1947",
    "kind": "photo",
-   "commons": "File:Refugees at Kotla camp.jpg"
+   "commons": "File:Refugees at Kotla camp.jpg",
+   "file": "P22_Refugees_at_Kotla_camp.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File%3ARefugees_at_Kotla_camp.jpg",
+   "credit": "Photo Division, Govt. of India",
+   "license": "Public domain",
+   "date": "1947-08-24",
+   "license_ok": true
   },
   {
    "id": "P23",
    "what": "Delhi Metro train",
    "kind": "photo",
-   "commons": "File:Delhi Metro train red line at Shaheed Sthal metro station.jpg"
+   "commons": "File:Delhi Metro train red line at Shaheed Sthal metro station.jpg",
+   "file": "P23_Delhi_Metro_train_red_line_at_Shaheed_Sthal_metr.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File%3ADelhi_Metro_train_red_line_at_Shaheed_Sthal_metro_station.jpg",
+   "credit": "Ravi Dwivedi",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-05-07",
+   "license_ok": true
   },
   {
    "id": "P24",
    "what": "Panorama of Mehrauli from Lal Kot walls",
    "kind": "photo",
-   "commons": "File:Panoramic view of Mehrauli from Lal Kot walls.jpg"
+   "commons": "File:Panoramic view of Mehrauli from Lal Kot walls.jpg",
+   "file": "P24_Panoramic_view_of_Mehrauli_from_Lal_Kot_walls.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File%3APanoramic_view_of_Mehrauli_from_Lal_Kot_walls.jpg",
+   "credit": "Varun Shiv Kapur",
+   "license": "CC BY 2.0",
+   "date": "2008-09-29",
+   "license_ok": true
   }
  ],
  "recreations": []

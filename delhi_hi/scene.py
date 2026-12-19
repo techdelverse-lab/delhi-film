@@ -47,13 +47,22 @@ def build_film(doc):
     def wide(t, x, y, z, rot=0.0):    # a wide shot with a soft spotlight
         shot(t, x, y, z, rot, radius=2600 / z, strength=0.2)
 
+    def photo(key, x, y, w, rot=0.0, t_in=0.0, label=None, label_t=None, **kw):
+        """A print when the photo is on disk; until it is, a typeset card with its caption in its place."""
+        m = doc.meta.get(key)
+        if m and not m.get("placeholder"):
+            return add(Print(key, x, y, w, rot=rot, t_in=t_in, label=label, label_t=label_t, **kw))
+        text = label or ""
+        return add(BigText(text, x, y + 120, max(200, min(420, 2.1 * w / max(6, len(text)))), t_in,
+                           bar=RED, bar_h=0.92, rgb=CREAM, shadow=False, hit=None))
+
     india = add(GeoMap(doc.map("india"), K, look="explainer"))
     P = {n: india.place(n) for n in ("Delhi", "Daulatabad", "Samarkand", "Isfahan", "Rangoon", "Calcutta", "Lahore")}
     dx, dy = P["Delhi"]
     add(XMarker(dx, dy, "DELHI", t_in=M(6, 0.35), side="right", **LBL))
 
     # the tally of cities, chalked on the sea
-    TX, TY = -4600, 5700
+    TX, TY = -4600, 4800
     city_t = [W(12, "लाल"), W(22, "सीरी", 0.9), W(23, "तुग़लक़ाबाद", 0.9), W(27, "जहाँपनाह", 0.9),
               W(29, "फ़िरोज़ाबाद", 0.5), W(33, "दीनपनाह"), W(38, "शाहजहानाबाद", 0.2), W(54, "आठवाँ", 0.8)]
     add(BigText("THE CITIES OF DELHI", TX + 1000, TY - 1300, 330, city_t[0], rgb=CREAM, hit=None))
@@ -63,7 +72,7 @@ def build_film(doc):
     cx, cy = -20000, TOP
     label("14 AUGUST 1947", cx, cy - 2500, 480, L(1) - 0.1, type_on=0.6, t_out=E(3))
     add(BigText("MIDNIGHT", cx, cy - 1850, 300, W(1, "आधी"), rgb=CREAM, t_out=E(3)))
-    add(Print("P01", cx, cy + 500, 3000, rot=-1.2, t_in=L(2) + 0.05, label="NEHRU · 'TRYST WITH DESTINY'", label_t=M(2, 0.6)))
+    photo("P01", cx, cy + 500, 3000, rot=-1.2, t_in=L(2) + 0.05, label="NEHRU · 'TRYST WITH DESTINY'", label_t=M(2, 0.6))
     add(Counter(cx + 3600, cy + 500, 1000, 8, W(4, "आठ") - 0.1, dur=0.9, caption="CITIES"))
     title_t = E(5) + 0.25
     add(BigText("DELHI", cx + 1500, cy - 2300, 1300, title_t, rgb=CREAM, hit=None))
@@ -88,11 +97,11 @@ def build_film(doc):
     cx, cy = -10000, TOP
     label("INDRAPRASTHA", cx, cy - 2600, 520, W(7, "इन्द्रप्रस्थ", 0.75) - 0.15, type_on=0.5)
     add(BigText("ON THE YAMUNA", cx, cy - 1950, 260, W(7, "यमुना"), rgb=CREAM))
-    add(Print("P02", cx - 600, cy + 300, 3000, rot=1.0, t_in=L(8) + 0.1, label="PURANA QILA", label_t=W(8, "पुराना")))
+    photo("P02", cx - 600, cy + 300, 3000, rot=1.0, t_in=L(8) + 0.1, label="PURANA QILA", label_t=W(8, "पुराना"))
     add(Counter(cx - 600, cy + 3100, 650, 2500, W(9, "ढाई") - 0.1, dur=1.0, suffix="+", caption="YEARS: POTTERY FROM THE DIG"))
     label("ASHOKA'S EDICT", cx + 3500, cy - 1700, 330, W(10, "अशोक"), bar=MUSTARD)
     add(BigText("FOUND IN DELHI, 1966", cx + 3500, cy - 1250, 200, W(10, "ज़मीन", 0.8), rgb=CREAM))
-    add(Print("P03", cx + 3500, cy + 1000, 1600, rot=-1.5, t_in=L(11) + 0.1, label="IRON PILLAR · 1,600 YEARS", label_t=W(11, "सोलह")))
+    photo("P03", cx + 3500, cy + 1000, 1600, rot=-1.5, t_in=L(11) + 0.1, label="IRON PILLAR · 1,600 YEARS", label_t=W(11, "सोलह"))
 
     shot(L(7) + 0.7, cx, cy - 2300, 0.75, 0.4)
     shot(E(7), cx, cy - 2200, 0.72, 0.2)
@@ -108,8 +117,8 @@ def build_film(doc):
     # ===================================================== 3 LAL KOT (12-16)
     cx, cy = 0, TOP
     city("CITY 1 · LAL KOT", cx - 600, cy - 2700, W(12, "लाल") - 0.1)
-    add(Print("P04", cx - 600, cy - 300, 3000, rot=-1.0, t_in=L(12) + 0.2))
-    add(Print("P24", cx - 600, cy + 2700, 4400, rot=0.6, t_in=L(13) + 0.1, label="MEHRAULI, FROM THE LAL KOT WALLS", label_t=M(13, 0.5)))
+    photo("P04", cx - 600, cy - 300, 3000, rot=-1.0, t_in=L(12) + 0.2)
+    photo("P24", cx - 600, cy + 2700, 4400, rot=0.6, t_in=L(13) + 0.1, label="MEHRAULI, FROM THE LAL KOT WALLS", label_t=M(13, 0.5))
     label("QILA RAI PITHORA", cx + 3700, cy - 1400, 340, W(14, "पिथौरा", 0.8) - 0.3)
     add(BigText("PRITHVIRAJ CHAUHAN", cx + 3700, cy - 900, 220, W(14, "पृथ्वीराज", 0.2), rgb=CREAM))
     add(Stamp("TARAIN 1192", cx + 3700, cy + 400, size=300, rot=-8, t_in=W(15, "बानवे", 0.3)))
@@ -128,7 +137,7 @@ def build_film(doc):
     cx, cy = 10000, TOP
     label("DELHI SULTANATE", cx, cy - 3000, 460, L(17) + 0.3)
     add(BigText("1206", cx, cy - 2150, 640, W(17, "छह", 0.3), rgb=CREAM, hit=0.5))
-    add(Print("P05", cx - 1300, cy + 1300, 2100, rot=-1.4, t_in=W(18, "मीनार", 0.7) - 0.3, label="QUTB MINAR", label_t=W(19, "क़ुतुब", 0.7)))
+    photo("P05", cx - 1300, cy + 1300, 2100, rot=-1.4, t_in=W(18, "मीनार", 0.7) - 0.3, label="QUTB MINAR", label_t=W(19, "क़ुतुब", 0.7))
     add(Counter(cx + 2300, cy + 400, 820, 73, W(20, "तिहत्तर", 0.2) - 0.1, dur=0.9, suffix=" M", caption="TALLEST BRICK MINARET"))
     add(Stamp("MONGOLS", cx + 2300, cy + 2400, size=380, rot=7, t_in=W(21, "मंगोल", 0.9)))
 
@@ -143,9 +152,9 @@ def build_film(doc):
 
     # ===================================================== 5 SIRI TO FIROZABAD (22-29)
     cx, cy = 21000, TOP
-    add(Print("P06", cx - 1800, cy - 1700, 2600, rot=1.2, t_in=L(22) + 0.2, label="CITY 2 · SIRI", label_t=W(22, "सीरी", 0.9)))
-    add(Print("P07", cx + 1700, cy - 1700, 2600, rot=-1.0, t_in=W(23, "विशाल", 0.6) - 0.2, label="CITY 3 · TUGHLAQABAD", label_t=W(23, "तुग़लक़ाबाद", 0.9)))
-    add(Print("P08", cx - 1800, cy + 1700, 2400, rot=-0.8, t_in=L(24) + 0.2, label="NIZAMUDDIN AULIYA", label_t=W(24, "निज़ामुद्दीन")))
+    photo("P06", cx - 1800, cy - 1700, 2600, rot=1.2, t_in=L(22) + 0.2, label="CITY 2 · SIRI", label_t=W(22, "सीरी", 0.9))
+    photo("P07", cx + 1700, cy - 1700, 2600, rot=-1.0, t_in=W(23, "विशाल", 0.6) - 0.2, label="CITY 3 · TUGHLAQABAD", label_t=W(23, "तुग़लक़ाबाद", 0.9))
+    photo("P08", cx - 1800, cy + 1700, 2400, rot=-0.8, t_in=L(24) + 0.2, label="NIZAMUDDIN AULIYA", label_t=W(24, "निज़ामुद्दीन"))
     label("\"HANUZ DILLI DUR AST\"", cx + 1900, cy + 1100, 300, W(25, "हनूज़", 0.4) - 0.1, type_on=0.6)
     add(BigText("DELHI IS STILL FAR AWAY", cx + 1900, cy + 1550, 200, W(25, "यानी", 0.75), rgb=CREAM))
     add(Stamp("DIED 1325", cx + 1700, cy - 1500, size=300, rot=-9, t_in=W(26, "मारा", 0.85)))
@@ -167,13 +176,13 @@ def build_film(doc):
     qx, qy = P["Daulatabad"]
     add(Route((dx, dy), (qx, qy), t_in=L(28) + 0.5, dur=1.8, bend=0.2, width=60))
     add(XMarker(qx, qy, "DAULATABAD", t_in=W(28, "दौलताबाद", 0.85), side="left", **LBL))
-    add(Print("P09", qx - 4600, qy - 400, 2400, rot=1.5, t_in=W(28, "दौलताबाद", 0.85) + 0.1))
+    photo("P09", qx - 4600, qy - 400, 2400, rot=1.5, t_in=W(28, "दौलताबाद", 0.85) + 0.1)
     add(BigText("~1,000 KM", (dx + qx) / 2 + 1700, (dy + qy) / 2 + 200, 420, W(28, "हज़ार", 0.5), rgb=CREAM))
     wide(L(28) + 0.7, (dx + qx) / 2, (dy + qy) / 2, 0.3, 0.0)
     wide(E(28) - 0.3, (dx + qx) / 2 - 1500, (dy + qy) / 2 + 300, 0.28, 0.0)
 
     # 29: Firozabad and its pillar, back on the top row
-    add(Print("P10", cx + 5400, cy - 200, 1800, rot=1.8, t_in=L(29) + 0.4, label="CITY 5 · FIROZABAD", label_t=W(29, "फ़िरोज़ाबाद", 0.5)))
+    photo("P10", cx + 5400, cy - 200, 1800, rot=1.8, t_in=L(29) + 0.4, label="CITY 5 · FIROZABAD", label_t=W(29, "फ़िरोज़ाबाद", 0.5))
     add(PenMark("arrow", cx + 5400, cy + 1900, 0, -600, t_in=W(29, "स्तंभ", 0.75), dur=0.4, width=34, seed=9, rgb=(236, 230, 220)))
     add(BigText("ASHOKA'S PILLAR", cx + 5400, cy + 2700, 240, W(29, "स्तंभ", 0.75), rgb=CREAM))
     shot(L(29) + 1.0, cx + 5400, cy, 0.66, 0.3)
@@ -184,7 +193,7 @@ def build_film(doc):
     sx, sy = P["Samarkand"]
     add(XMarker(sx, sy, "SAMARKAND", t_in=W(30, "समरकंद"), side="left", **LBL))
     add(Route((sx, sy), (dx, dy), t_in=W(30, "समरकंद") + 0.2, dur=1.5, bend=-0.15, width=60))
-    add(Print("P11", sx - 1600, sy + 2600, 1600, rot=-1.5, t_in=W(30, "तैमूर") - 0.2, label="TIMUR · 1398", label_t=W(30, "तैमूर")))
+    photo("P11", sx - 1600, sy + 2600, 1600, rot=-1.5, t_in=W(30, "तैमूर") - 0.2, label="TIMUR · 1398", label_t=W(30, "तैमूर"))
     add(Stamp("SACKED", dx + 900, dy + 900, size=420, rot=-6, t_in=W(31, "लूट", 0.8)))
     wide(L(30) + 0.6, (sx + dx) / 2, (sy + dy) / 2 + 1000, 0.26, 0.0)
     wide(E(30), (sx + dx) / 2, (sy + dy) / 2 + 1000, 0.25, 0.0)
@@ -192,12 +201,12 @@ def build_film(doc):
     shot(E(31) + 0.2, dx + 700, dy + 700, 0.5, -0.2)
 
     cx, cy = 25000, BOT
-    add(Print("P12", cx - 2000, cy - 400, 1800, rot=-1.3, t_in=W(32, "बाबर") - 0.2, label="BABUR", label_t=W(32, "बाबर")))
+    photo("P12", cx - 2000, cy - 400, 1800, rot=-1.3, t_in=W(32, "बाबर") - 0.2, label="BABUR", label_t=W(32, "बाबर"))
     label("PANIPAT · 1526", cx - 2000, cy - 2900, 380, W(32, "पंद्रह", 0.1))
     city("CITY 6 · DINPANAH", cx + 1600, cy - 2900, W(33, "दीनपनाह", 0.6) - 0.15, size=360)
-    add(Print("P02", cx + 1600, cy - 700, 2500, rot=1.4, t_in=W(34, "शेरशाह", 0.2) - 0.1, label="SHER SHAH SURI'S FORT", label_t=W(34, "क़िला", 0.9)))
+    photo("P02", cx + 1600, cy - 700, 2500, rot=1.4, t_in=W(34, "शेरशाह", 0.2) - 0.1, label="SHER SHAH SURI'S FORT", label_t=W(34, "क़िला", 0.9))
     add(BigText("HUMAYUN · 1556", cx + 1600, cy + 1700, 300, W(35, "गिरकर", 0.6), rgb=CREAM))
-    add(Print("P13", cx + 4900, cy + 200, 2300, rot=-1.0, t_in=W(36, "मक़बरा", 0.4) - 0.2, label="HUMAYUN'S TOMB", label_t=W(36, "मक़बरा", 0.4)))
+    photo("P13", cx + 4900, cy + 200, 2300, rot=-1.0, t_in=W(36, "मक़बरा", 0.4) - 0.2, label="HUMAYUN'S TOMB", label_t=W(36, "मक़बरा", 0.4))
     add(BigText("THE TAJ BEFORE THE TAJ", cx + 4900, cy + 2600, 220, W(36, "ताज", 0.7), rgb=CREAM))
 
     shot(L(32) + 0.6, cx - 2000, cy - 1700, 0.55, 0.2)
@@ -214,13 +223,14 @@ def build_film(doc):
     city("CITY 7 · 1639", cx, cy - 3000, W(37, "सोलह", 0.05), size=460)
     add(BigText("SHAHJAHANABAD", cx, cy - 2200, 380, W(38, "शाहजहानाबाद", 0.2) - 0.1, rgb=CREAM, hit=0.4))
     add(BigText("TODAY: OLD DELHI", cx, cy - 1750, 220, W(38, "पुरानी", 0.7), rgb=CREAM))
-    add(Print("P14", cx - 2600, cy + 600, 2700, rot=-1.2, t_in=L(39) + 0.1, label="RED FORT · 1858", label_t=W(39, "लाल", 0.8, nth=1)))
-    add(Print("P15", cx + 600, cy + 700, 2500, rot=0.9, t_in=L(40) + 0.1, label="CHANDNI CHOWK · 1858", label_t=W(40, "चाँदनी")))
-    add(Print("P16", cx + 3800, cy + 600, 2600, rot=-0.7, t_in=W(41, "जामा", 0.8) - 0.3, label="JAMA MASJID", label_t=W(41, "जामा", 0.8)))
+    photo("P14", cx - 2600, cy + 600, 2700, rot=-1.2, t_in=E(38) - 0.2, label="RED FORT · 1858", label_t=W(39, "लाल", 0.8, nth=1))
+    photo("P15", cx + 600, cy + 700, 2500, rot=0.9, t_in=L(40) + 0.1, label="CHANDNI CHOWK · 1858", label_t=W(40, "चाँदनी"))
+    photo("P16", cx + 3800, cy + 600, 2600, rot=-0.7, t_in=W(41, "जामा", 0.8) - 0.3, label="JAMA MASJID", label_t=W(41, "जामा", 0.8))
 
     shot(L(37) + 0.6, cx, cy - 2700, 0.62, 0.0)
     shot(E(37), cx, cy - 2500, 0.6, 0.2)
     shot(L(38) + 0.4, cx, cy - 2100, 0.72, 0.3)
+    shot(E(38) - 0.1, cx - 300, cy - 1950, 0.74, 0.3)
     shot(L(39) + 0.5, cx - 2600, cy + 600, 0.8, -0.3)
     shot(E(39), cx - 2500, cy + 700, 0.77, -0.2)
     shot(L(40) + 0.5, cx + 600, cy + 700, 0.82, 0.3)
@@ -232,7 +242,7 @@ def build_film(doc):
     # ===================================================== 8 NADIR SHAH TO 1857 (43-48)
     ix, iy = P["Isfahan"]
     add(Route((ix, iy), (dx, dy), t_in=L(43) + 0.4, dur=1.4, bend=-0.12, width=60))
-    add(Print("P17", ix - 1300, iy + 2300, 1700, rot=1.3, t_in=W(43, "नादिर") - 0.2, label="NADIR SHAH · 1739", label_t=W(43, "नादिर")))
+    photo("P17", ix - 1300, iy + 2300, 1700, rot=1.3, t_in=W(43, "नादिर") - 0.2, label="NADIR SHAH · 1739", label_t=W(43, "नादिर"))
     label("PEACOCK THRONE", ix + 2300, iy + 3600, 280, W(44, "तख़्त", 0.4))
     label("KOH-I-NOOR", ix + 2300, iy + 4200, 280, W(44, "कोहिनूर", 0.85), bar=MUSTARD)
     wide(L(43) + 0.6, (ix + dx) / 2, iy + 1200, 0.3, 0.0)
@@ -241,7 +251,7 @@ def build_film(doc):
 
     cx, cy = 4000, BOT
     add(BigText("1857", cx - 1700, cy - 2700, 760, W(45, "सत्तावन", 0.1), rgb=CREAM, hit=0.6))
-    add(Print("P18", cx - 1700, cy - 100, 1900, rot=-1.0, t_in=W(45, "बहादुर", 0.6) - 0.2, label="BAHADUR SHAH ZAFAR", label_t=W(45, "ज़फ़र", 0.75)))
+    photo("P18", cx - 1700, cy - 100, 1900, rot=-1.0, t_in=W(45, "बहादुर", 0.6) - 0.2, label="BAHADUR SHAH ZAFAR", label_t=W(45, "ज़फ़र", 0.75))
     add(Stamp("RETAKEN", cx - 1700, cy + 200, size=380, rot=8, t_in=W(46, "छीन", 0.8)))
     shot(L(45) + 0.5, cx - 1700, cy - 2300, 0.7, -0.2)
     shot(W(45, "बहादुर", 0.6) + 0.2, cx - 1700, cy - 200, 0.72, 0.2)
@@ -260,7 +270,7 @@ def build_film(doc):
 
     # ===================================================== 9 NEW DELHI (49-54)
     cx, cy = -6000, BOT
-    add(Print("P19", cx - 1600, cy - 600, 3100, rot=-0.8, t_in=L(49) + 0.1, label="DELHI DURBAR · 12 DECEMBER 1911", label_t=W(49, "दरबार")))
+    photo("P19", cx - 1600, cy - 600, 3100, rot=-0.8, t_in=L(49) + 0.1, label="DELHI DURBAR · 12 DECEMBER 1911", label_t=W(49, "दरबार"))
     shot(L(49) + 0.6, cx - 1600, cy - 600, 0.72, -0.2)
     shot(E(49), cx - 1500, cy - 500, 0.7, 0.0)
     kx, ky = P["Calcutta"]
@@ -270,8 +280,8 @@ def build_film(doc):
     wide(E(50) + 0.2, (kx + dx) / 2 - 500, (ky + dy) / 2 - 300, 0.3, 0.0)
     city("CITY 8 · NEW DELHI", cx + 2700, cy - 2900, W(51, "शहर", 0.85) - 0.3)
     add(BigText("LUTYENS & BAKER · RAISINA HILL", cx + 2700, cy - 2250, 200, W(51, "लुटियंस", 0.1), rgb=CREAM))
-    add(Print("P20", cx + 2700, cy - 400, 2800, rot=1.0, t_in=L(52) + 0.1, label="RASHTRAPATI BHAVAN", label_t=W(52, "राष्ट्रपति")))
-    add(Print("P21", cx + 2700, cy + 2600, 2700, rot=-1.0, t_in=W(53, "इंडिया", 0.85) - 0.3, label="INDIA GATE", label_t=W(53, "इंडिया", 0.85)))
+    photo("P20", cx + 2700, cy - 400, 2800, rot=1.0, t_in=L(52) + 0.1, label="RASHTRAPATI BHAVAN", label_t=W(52, "राष्ट्रपति"))
+    photo("P21", cx + 2700, cy + 2600, 2700, rot=-1.0, t_in=W(53, "इंडिया", 0.85) - 0.3, label="INDIA GATE", label_t=W(53, "इंडिया", 0.85))
     add(BigText("1931", cx - 1600, cy + 2400, 760, W(54, "इकत्तीस", 0.2), rgb=CREAM, hit=0.5))
     shot(L(51) + 0.6, cx + 2700, cy - 2500, 0.72, 0.3)
     shot(E(51), cx + 2700, cy - 2400, 0.7, 0.2)
@@ -283,8 +293,8 @@ def build_film(doc):
 
     # ===================================================== 10 1947 (55-59)
     cx, cy = -16000, BOT
-    add(Print("P01", cx - 1800, cy - 1200, 2600, rot=1.0, t_in=L(55) + 0.1, label="MIDNIGHT · 15 AUGUST 1947", label_t=M(55, 0.6)))
-    add(Print("P22", cx + 1600, cy - 1100, 2600, rot=-1.2, t_in=W(56, "बँटवारा", 0.8) - 0.3, label="REFUGEES · KOTLA CAMP · 1947", label_t=E(56)))
+    photo("P01", cx - 1800, cy - 1200, 2600, rot=1.0, t_in=L(55) + 0.1, label="MIDNIGHT · 15 AUGUST 1947", label_t=M(55, 0.6))
+    photo("P22", cx + 1600, cy - 1100, 2600, rot=-1.2, t_in=W(56, "बँटवारा", 0.8) - 0.3, label="REFUGEES · KOTLA CAMP · 1947", label_t=E(56))
     add(Stamp("PARTITION", cx + 1600, cy - 800, size=360, rot=-7, t_in=W(56, "बँटवारा", 0.8)))
     shot(L(55) + 0.5, cx - 1800, cy - 1200, 0.78, 0.3)
     shot(L(56) + 0.4, cx + 1600, cy - 1100, 0.74, -0.3)
@@ -303,7 +313,7 @@ def build_film(doc):
 
     # ===================================================== 11 TODAY AND CLOSE (60-64)
     cx, cy = -26000, BOT
-    add(Print("P23", cx, cy - 900, 3000, rot=1.0, t_in=L(60) + 0.1, label="DELHI METRO · 2002", label_t=W(60, "मेट्रो")))
+    photo("P23", cx, cy - 900, 3000, rot=1.0, t_in=L(60) + 0.1, label="DELHI METRO · 2002", label_t=W(60, "मेट्रो"))
     add(Counter(cx, cy + 2300, 800, 3, W(61, "तीन") - 0.1, dur=0.7, suffix=" CRORE+", caption="PEOPLE IN AND AROUND DELHI"))
     shot(L(60) + 0.5, cx, cy - 900, 0.78, -0.3)
     shot(E(60), cx, cy - 800, 0.75, -0.2)
