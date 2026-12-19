@@ -6,6 +6,9 @@ frames/
 cache/
 __pycache__/
 *.pyc
-# Engine copy: the cloud installs cinematic-film from its own repo
-cinematic-film/
-cinematic-skill/
+# Intermediate audio and render caches
+delhi_hi/audio/lines/
+delhi_hi/audio/takes/*.wav
+delhi_hi/assets/data/
+delhi_hi/assets/prep/
+delhi_hi/audio/trimmed/

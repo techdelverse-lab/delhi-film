@@ -1,0 +1,226 @@
+{
+ "grade": "sepia",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Nehru's 'Tryst with Destiny' speech, midnight 14-15 Aug 1947",
+   "kind": "photo",
+   "commons": "File:Jawaharlal Nehru delivering his \"tryst with destiny\" speech.jpg",
+   "file": "P01_Jawaharlal_Nehru_delivering_his_tryst_with_desti.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_delivering_his_%22tryst_with_destiny%22_speech.jpg",
+   "credit": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1947-08-15",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "Purana Qila",
+   "kind": "photo",
+   "commons": "File:Purana Qila, Delhi 2.jpg",
+   "file": "P02_Purana_Qila_Delhi_2.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Purana_Qila,_Delhi_2.jpg",
+   "credit": "Slyronit",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-03-05 16:46:23",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "Iron Pillar, Qutb complex",
+   "kind": "photo",
+   "commons": "File:Iron Pillar, Delhi, May 2008.jpg",
+   "file": "P03_Iron_Pillar_Delhi_May_2008.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Iron_Pillar,_Delhi,_May_2008.jpg",
+   "credit": "Photograph taken by Mark A. Wilson (Department of Geology, The College of Wooster).\n\n[1]",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "2008-05",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "Walls of Lal Kot and Rai Pithora",
+   "kind": "photo",
+   "commons": "File:Walls of Lal Kot and Rai Pithora.JPG",
+   "file": "P04_Walls_of_Lal_Kot_and_Rai_Pithora.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Walls_of_Lal_Kot_and_Rai_Pithora.JPG",
+   "credit": "Mychel21",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "Taken on 22 September 2012, 13:35:22",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "what": "Qutb Minar",
+   "kind": "photo",
+   "commons": "File:Qutb Minar with Neem Tree.jpg",
+   "file": "P05_Qutb_Minar_with_Neem_Tree.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Qutb_Minar_with_Neem_Tree.jpg",
+   "credit": "Shikhers",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-04-07 18:14:45",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.38,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "P06",
+   "what": "Ruins of Siri Fort wall",
+   "kind": "photo",
+   "commons": "File:Ruins of Siri Fort wall, New Delhi, India - 20090517.jpg",
+   "file": "P06_Ruins_of_Siri_Fort_wall_New_Delhi_India_20090517.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Ruins_of_Siri_Fort_wall,_New_Delhi,_India_-_20090517.jpg",
+   "credit": "Nvvchar.",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-05-17",
+   "license_ok": true
+  },
+  {
+   "id": "P07",
+   "what": "Tughlaqabad Fort",
+   "kind": "photo",
+   "commons": "File:Tughlaqabad Fort 07a.JPG",
+   "file": "P07_Tughlaqabad_Fort_07a.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Tughlaqabad_Fort_07a.JPG",
+   "credit": "76nitins",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-07-20 13:15:35",
+   "license_ok": true
+  },
+  {
+   "id": "P08",
+   "what": "Dargah of Nizamuddin Auliya",
+   "kind": "photo",
+   "commons": "File:Dargah Hazrat Nizamuddin Auliya.jpg",
+   "file": "P08_Dargah_Hazrat_Nizamuddin_Auliya.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Dargah_Hazrat_Nizamuddin_Auliya.jpg",
+   "credit": "Zuck28",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2023-10-05 18:19:39",
+   "license_ok": true
+  },
+  {
+   "id": "P09",
+   "what": "Daulatabad Fort",
+   "kind": "photo",
+   "commons": "File:Daulatabad Fort Aurangabad.jpg",
+   "file": "P09_Daulatabad_Fort_Aurangabad.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Daulatabad_Fort_Aurangabad.jpg",
+   "credit": "Lakshmeesha BS",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-01-10 09:02:17",
+   "license_ok": true
+  },
+  {
+   "id": "P10",
+   "what": "Ashoka's pillar at Feroz Shah Kotla",
+   "kind": "photo",
+   "commons": "File:Ashoka's Pillar inside Feroz Shah Kotla, Delhi (vertical).JPG",
+   "file": "P10_Ashoka_s_Pillar_inside_Feroz_Shah_Kotla_Delhi_ve.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Ashoka%27s_Pillar_inside_Feroz_Shah_Kotla,_Delhi_(vertical).JPG",
+   "credit": "Dhamijalok",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-09-14 17:43:09",
+   "license_ok": true
+  },
+  {
+   "id": "P11",
+   "what": "Timur, 1436 Zafarnama portrait",
+   "kind": "photo",
+   "commons": "File:Portrait of Timur (d.1405), as commissioned by his grandson Ibrahim Sultan in the 1436 Zafarnama.jpg"
+  },
+  {
+   "id": "P12",
+   "what": "Babur, c. 1550-1555",
+   "kind": "photo",
+   "commons": "File:Babur portrait, in The Princes of the House of Timur, 1550-1555 (British Museum, 1913,0208,0.1).jpg"
+  },
+  {
+   "id": "P13",
+   "what": "Humayun's Tomb",
+   "kind": "photo",
+   "commons": "File:Humayun's Tomb, Delhi 1.jpg"
+  },
+  {
+   "id": "P14",
+   "what": "Lahore Gate of the Red Fort, 1858",
+   "kind": "photo",
+   "commons": "File:The Lahore Gate (Western-Gate) of the Red Fort in 1858.jpg"
+  },
+  {
+   "id": "P15",
+   "what": "Chandni Chowk, Felice Beato, 1858",
+   "kind": "photo",
+   "commons": "File:Felice Beato (British, born Italy - View in the Chanduce Chowke - Google Art Project.jpg"
+  },
+  {
+   "id": "P16",
+   "what": "Jama Masjid",
+   "kind": "photo",
+   "commons": "File:20191203 Jama Masjid, Delhi 0707 6468 DxO.jpg"
+  },
+  {
+   "id": "P17",
+   "what": "Nadir Shah, c. 1740",
+   "kind": "photo",
+   "commons": "File:Nadir Shah, Victoria & Albert.jpg"
+  },
+  {
+   "id": "P18",
+   "what": "Bahadur Shah Zafar",
+   "kind": "photo",
+   "commons": "File:Bahadur Shah II - aka Zafar - Project Gutenberg eText 17711.jpg"
+  },
+  {
+   "id": "P19",
+   "what": "Delhi Durbar, 12 Dec 1911",
+   "kind": "photo",
+   "commons": "File:Delhi Durbar 1911 (1).jpg"
+  },
+  {
+   "id": "P20",
+   "what": "Rashtrapati Bhavan",
+   "kind": "photo",
+   "commons": "File:Rashtrapati Bhavan Wide New Delhi India.jpg"
+  },
+  {
+   "id": "P21",
+   "what": "India Gate",
+   "kind": "photo",
+   "commons": "File:India Gate, New Delhi.jpg"
+  },
+  {
+   "id": "P22",
+   "what": "Refugees at Kotla camp, Aug 1947",
+   "kind": "photo",
+   "commons": "File:Refugees at Kotla camp.jpg"
+  },
+  {
+   "id": "P23",
+   "what": "Delhi Metro train",
+   "kind": "photo",
+   "commons": "File:Delhi Metro train red line at Shaheed Sthal metro station.jpg"
+  },
+  {
+   "id": "P24",
+   "what": "Panorama of Mehrauli from Lal Kot walls",
+   "kind": "photo",
+   "commons": "File:Panoramic view of Mehrauli from Lal Kot walls.jpg"
+  }
+ ],
+ "recreations": []
+}

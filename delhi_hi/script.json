@@ -1,0 +1,117 @@
+{
+ "title": "दिल्ली — आठ बार बसी",
+ "takes": [
+  {"take": "T01_cold_open", "lines": [
+   {"id": 1, "text": "14 अगस्त 1947। आधी रात।", "spoken": "चौदह अगस्त, उन्नीस सौ सैंतालीस। आधी रात।", "hero": "the date, set big", "typed": "14 AUGUST 1947 · MIDNIGHT"},
+   {"id": 2, "text": "दिल्ली में एक नया देश जाग रहा था।", "spoken": "दिल्ली में एक नया देश जाग रहा था।", "hero": "Constituent Assembly photo", "typed": ""},
+   {"id": 3, "text": "पर ये शहर इससे पहले भी कई बार जागा था… और कई बार उजड़ा था।", "spoken": "पर ये शहर इससे पहले भी कई बार जागा था... और कई बार उजड़ा था।", "hero": "pull back over the dark board", "typed": ""},
+   {"id": 4, "text": "कहते हैं, दिल्ली आठ बार बसी है।", "spoken": "कहते हैं, दिल्ली आठ बार बसी है।", "hero": "counter 8", "typed": "8 CITIES"},
+   {"id": 5, "text": "हर बार नया राजा, नया क़िला, नया शहर।", "spoken": "हर बार नया राजा, नया क़िला, नया शहर।", "hero": "title DELHI", "typed": "DELHI", "gap_after": 1.4}
+  ]},
+  {"take": "T02_indraprastha", "lines": [
+   {"id": 6, "text": "कहानी शुरू होती है महाभारत के ज़माने से।", "spoken": "कहानी शुरू होती है महाभारत के ज़माने से।", "hero": "map of India, Delhi pin", "typed": "DELHI"},
+   {"id": 7, "text": "पांडवों ने यमुना किनारे एक नगर बसाया, इन्द्रप्रस्थ।", "spoken": "पांडवों ने यमुना किनारे एक नगर बसाया, इन्द्रप्रस्थ।", "hero": "label on the board", "typed": "INDRAPRASTHA"},
+   {"id": 8, "text": "लोग मानते हैं, वो जगह आज का पुराना क़िला है।", "spoken": "लोग मानते हैं, वो जगह आज का पुराना क़िला है।", "hero": "Purana Qila photo", "typed": "PURANA QILA"},
+   {"id": 9, "text": "वहाँ खुदाई में ढाई हज़ार साल से भी पुराने बर्तन मिले हैं।", "spoken": "वहाँ खुदाई में ढाई हज़ार साल से भी पुराने बर्तन मिले हैं।", "hero": "counter 2500+ years", "typed": "2,500+ YEARS"},
+   {"id": 10, "text": "सम्राट अशोक का एक शिलालेख भी दिल्ली की ज़मीन में मिला।", "spoken": "सम्राट अशोक का एक शिलालेख भी दिल्ली की ज़मीन में मिला।", "hero": "Ashokan edict photo", "typed": "ASHOKA"},
+   {"id": 11, "text": "और मेहरौली का लोहे का खंभा, सोलह सौ साल बाद भी ज़ंग से बचा हुआ है।", "spoken": "और महरौली का लोहे का खंभा, सोलह सौ साल बाद भी ज़ंग से बचा हुआ है।", "hero": "Iron Pillar photo", "typed": "IRON PILLAR"}
+  ]},
+  {"take": "T03_lal_kot", "lines": [
+   {"id": 12, "text": "ग्यारहवीं सदी में तोमर राजाओं ने यहाँ लाल कोट बनवाया।", "spoken": "ग्यारहवीं सदी में तोमर राजाओं ने यहाँ लाल कोट बनवाया।", "hero": "Lal Kot walls; tally mark 1", "typed": "CITY 1 · LAL KOT"},
+   {"id": 13, "text": "इसे दिल्ली का पहला क़िलेबंद शहर माना जाता है।", "spoken": "इसे दिल्ली का पहला क़िलेबंद शहर माना जाता है।", "hero": "the walls", "typed": ""},
+   {"id": 14, "text": "फिर आए पृथ्वीराज चौहान, और लाल कोट बन गया क़िला राय पिथौरा।", "spoken": "फिर आए पृथ्वीराज चौहान, और लाल कोट बन गया क़िला राय पिथौरा।", "hero": "label", "typed": "QILA RAI PITHORA"},
+   {"id": 15, "text": "पर 1192 में, तराइन की लड़ाई में पृथ्वीराज हार गए।", "spoken": "पर ग्यारह सौ बानवे में, तराइन की लड़ाई में पृथ्वीराज हार गए।", "hero": "year stamp", "typed": "TARAIN · 1192"},
+   {"id": 16, "text": "और दिल्ली पर एक नई ताक़त का झंडा लहराया।", "spoken": "और दिल्ली पर एक नई ताक़त का झंडा लहराया।", "hero": "move on", "typed": ""}
+  ]},
+  {"take": "T04_qutb", "lines": [
+   {"id": 17, "text": "1206 में शुरू हुई दिल्ली सल्तनत।", "spoken": "बारह सौ छह में शुरू हुई दिल्ली सल्तनत।", "hero": "year", "typed": "DELHI SULTANATE · 1206"},
+   {"id": 18, "text": "क़ुतुबुद्दीन ऐबक ने एक मीनार की नींव रखी।", "spoken": "क़ुतुबुद्दीन ऐबक ने एक मीनार की नींव रखी।", "hero": "Qutb Minar photo", "typed": ""},
+   {"id": 19, "text": "इल्तुतमिश ने उसे पूरा किया। आज हम उसे क़ुतुब मीनार कहते हैं।", "spoken": "इल्तुतमिश ने उसे पूरा किया। आज हम उसे क़ुतुब मीनार कहते हैं।", "hero": "name bar", "typed": "QUTB MINAR"},
+   {"id": 20, "text": "क़रीब 73 मीटर ऊँची, दुनिया की सबसे ऊँची ईंटों वाली मीनार।", "spoken": "क़रीब तिहत्तर मीटर ऊँची, दुनिया की सबसे ऊँची ईंटों वाली मीनार।", "hero": "counter 73 m", "typed": "73 M"},
+   {"id": 21, "text": "पर उत्तर-पश्चिम से एक ख़तरा बढ़ रहा था। मंगोल।", "spoken": "पर उत्तर-पश्चिम से एक ख़तरा बढ़ रहा था। मंगोल।", "hero": "stamp", "typed": "MONGOLS"}
+  ]},
+  {"take": "T05_tughlaq", "lines": [
+   {"id": 22, "text": "मंगोलों से बचने के लिए अलाउद्दीन ख़िलजी ने बसाया, सीरी।", "spoken": "मंगोलों से बचने के लिए अलाउद्दीन ख़िलजी ने बसाया, सीरी।", "hero": "Siri walls; tally 2", "typed": "CITY 2 · SIRI"},
+   {"id": 23, "text": "फिर ग़यासुद्दीन तुग़लक़ ने बनवाया एक विशाल क़िला, तुग़लक़ाबाद।", "spoken": "फिर ग़यासुद्दीन तुग़लक़ ने बनवाया एक विशाल क़िला, तुग़लक़ाबाद।", "hero": "Tughlaqabad photo; tally 3", "typed": "CITY 3 · TUGHLAQABAD"},
+   {"id": 24, "text": "पर सूफ़ी संत निज़ामुद्दीन औलिया से उसकी ठन गई।", "spoken": "पर सूफ़ी संत निज़ामुद्दीन औलिया से उसकी ठन गई।", "hero": "Nizamuddin dargah", "typed": "NIZAMUDDIN AULIYA"},
+   {"id": 25, "text": "कहा जाता है, संत ने कहा था, \"हनूज़ दिल्ली दूर अस्त\", यानी दिल्ली अभी दूर है।", "spoken": "कहा जाता है, संत ने कहा था, हनूज़ दिल्ली दूर अस्त, यानी दिल्ली अभी दूर है।", "hero": "the saying, highlighted", "typed": "\"HANUZ DILLI DUR AST\""},
+   {"id": 26, "text": "और सुल्तान दिल्ली पहुँचने से पहले ही मारा गया।", "spoken": "और सुल्तान दिल्ली पहुँचने से पहले ही मारा गया।", "hero": "stamp", "typed": ""},
+   {"id": 27, "text": "उसके बेटे मुहम्मद बिन तुग़लक़ ने बसाया, जहाँपनाह।", "spoken": "उसके बेटे मुहम्मद बिन तुग़लक़ ने बसाया, जहाँपनाह।", "hero": "tally 4", "typed": "CITY 4 · JAHANPANAH"},
+   {"id": 28, "text": "फिर वो पूरी राजधानी क़रीब एक हज़ार किलोमीटर दूर, दौलताबाद ले गया।", "spoken": "फिर वो पूरी राजधानी क़रीब एक हज़ार किलोमीटर दूर, दौलताबाद ले गया।", "hero": "route Delhi to Daulatabad", "typed": "DAULATABAD"},
+   {"id": 29, "text": "फ़िरोज़ शाह तुग़लक़ ने यमुना किनारे बसाया फ़िरोज़ाबाद, और वहाँ अशोक का एक स्तंभ लाकर खड़ा कर दिया।", "spoken": "फ़िरोज़ शाह तुग़लक़ ने यमुना किनारे बसाया फ़िरोज़ाबाद, और वहाँ अशोक का एक स्तंभ लाकर खड़ा कर दिया।", "hero": "Feroz Shah Kotla pillar; tally 5", "typed": "CITY 5 · FIROZABAD"}
+  ]},
+  {"take": "T06_mughals", "lines": [
+   {"id": 30, "text": "1398। समरकंद से तैमूर आया।", "spoken": "तेरह सौ अट्ठानवे। समरकंद से तैमूर आया।", "hero": "route Samarkand to Delhi", "typed": "TIMUR · 1398"},
+   {"id": 31, "text": "कुछ ही दिनों में दिल्ली लूट ली गई।", "spoken": "कुछ ही दिनों में दिल्ली लूट ली गई।", "hero": "stamp", "typed": "SACKED"},
+   {"id": 32, "text": "1526 में पानीपत की जंग। बाबर जीता, और मुग़ल आए।", "spoken": "पंद्रह सौ छब्बीस में पानीपत की जंग। बाबर जीता, और मुग़ल आए।", "hero": "Babur portrait", "typed": "PANIPAT · 1526"},
+   {"id": 33, "text": "हुमायूँ ने दीनपनाह की नींव रखी।", "spoken": "हुमायूँ ने दीनपनाह की नींव रखी।", "hero": "tally 6", "typed": "CITY 6 · DINPANAH"},
+   {"id": 34, "text": "पर शेरशाह सूरी ने उसे हराकर, उसी जगह अपना क़िला खड़ा किया।", "spoken": "पर शेरशाह सूरी ने उसे हराकर, उसी जगह अपना क़िला खड़ा किया।", "hero": "Purana Qila again", "typed": "SHER SHAH SURI"},
+   {"id": 35, "text": "हुमायूँ लौटा, पर अपनी लाइब्रेरी की सीढ़ियों से गिरकर चल बसा।", "spoken": "हुमायूँ लौटा, पर अपनी लाइब्रेरी की सीढ़ियों से गिरकर चल बसा।", "hero": "Sher Mandal photo", "typed": ""},
+   {"id": 36, "text": "उसकी याद में बना हुमायूँ का मक़बरा, जिसे ताज महल की प्रेरणा माना जाता है।", "spoken": "उसकी याद में बना हुमायूँ का मक़बरा, जिसे ताज महल की प्रेरणा माना जाता है।", "hero": "Humayun's Tomb photo", "typed": "HUMAYUN'S TOMB"}
+  ]},
+  {"take": "T07_shahjahanabad", "lines": [
+   {"id": 37, "text": "1639। शाहजहाँ ने आगरा छोड़कर दिल्ली में नया शहर बसाया।", "spoken": "सोलह सौ उनतालीस। शाहजहाँ ने आगरा छोड़कर दिल्ली में नया शहर बसाया।", "hero": "tally 7", "typed": "CITY 7 · 1639"},
+   {"id": 38, "text": "शाहजहानाबाद। जिसे आज हम पुरानी दिल्ली कहते हैं।", "spoken": "शाहजहानाबाद। जिसे आज हम पुरानी दिल्ली कहते हैं।", "hero": "label", "typed": "SHAHJAHANABAD"},
+   {"id": 39, "text": "लाल पत्थर का वो क़िला, जिसे दुनिया लाल क़िला कहती है।", "spoken": "लाल पत्थर का वो क़िला, जिसे दुनिया लाल क़िला कहती है।", "hero": "Red Fort photo", "typed": "RED FORT"},
+   {"id": 40, "text": "सामने चाँदनी चौक, जिसके बीच से कभी एक नहर बहती थी।", "spoken": "सामने चाँदनी चौक, जिसके बीच से कभी एक नहर बहती थी।", "hero": "Chandni Chowk photo", "typed": "CHANDNI CHOWK"},
+   {"id": 41, "text": "और देश की सबसे बड़ी मस्जिदों में से एक, जामा मस्जिद।", "spoken": "और देश की सबसे बड़ी मस्जिदों में से एक, जामा मस्जिद।", "hero": "Jama Masjid photo", "typed": "JAMA MASJID"},
+   {"id": 42, "text": "पर ये रौनक़ ज़्यादा दिन नहीं टिकी।", "spoken": "पर ये रौनक़ ज़्यादा दिन नहीं टिकी।", "hero": "dim", "typed": ""}
+  ]},
+  {"take": "T08_decline", "lines": [
+   {"id": 43, "text": "1739। ईरान से नादिर शाह आया।", "spoken": "सत्रह सौ उनतालीस। ईरान से नादिर शाह आया।", "hero": "Nadir Shah portrait, route", "typed": "NADIR SHAH · 1739"},
+   {"id": 44, "text": "वो अपने साथ ले गया तख़्त-ए-ताऊस, और कोहिनूर।", "spoken": "वो अपने साथ ले गया तख़्त-ए-ताऊस, और कोहिनूर।", "hero": "label", "typed": "PEACOCK THRONE · KOH-I-NOOR"},
+   {"id": 45, "text": "1857। मेरठ के बाग़ी सिपाही दिल्ली पहुँचे, और बहादुर शाह ज़फ़र को अपना बादशाह मान लिया।", "spoken": "अठारह सौ सत्तावन। मेरठ के बाग़ी सिपाही दिल्ली पहुँचे, और बहादुर शाह ज़फ़र को अपना बादशाह मान लिया।", "hero": "Zafar photo", "typed": "1857"},
+   {"id": 46, "text": "पर अंग्रेज़ों ने दिल्ली वापस छीन ली।", "spoken": "पर अंग्रेज़ों ने दिल्ली वापस छीन ली।", "hero": "stamp", "typed": ""},
+   {"id": 47, "text": "आख़िरी मुग़ल बादशाह को रंगून भेज दिया गया, और वहीं उनकी मौत हुई।", "spoken": "आख़िरी मुग़ल बादशाह को रंगून भेज दिया गया, और वहीं उनकी मौत हुई।", "hero": "route Delhi to Rangoon", "typed": "RANGOON"},
+   {"id": 48, "text": "मुग़ल राज, यहीं ख़त्म हो गया।", "spoken": "मुग़ल राज, यहीं ख़त्म हो गया।", "hero": "stamp", "typed": "THE END OF THE MUGHALS"}
+  ]},
+  {"take": "T09_new_delhi", "lines": [
+   {"id": 49, "text": "1911। दिल्ली दरबार में किंग जॉर्ज पंचम ने एलान किया।", "spoken": "उन्नीस सौ ग्यारह। दिल्ली दरबार में किंग जॉर्ज पंचम ने एलान किया।", "hero": "Durbar photo", "typed": "DELHI DURBAR · 1911"},
+   {"id": 50, "text": "राजधानी कलकत्ता से दिल्ली आएगी।", "spoken": "राजधानी कलकत्ता से दिल्ली आएगी।", "hero": "route Calcutta to Delhi", "typed": "CALCUTTA"},
+   {"id": 51, "text": "लुटियंस और बेकर ने रायसीना की पहाड़ी पर एक नया शहर रचा।", "spoken": "लुटियंस और बेकर ने रायसीना की पहाड़ी पर एक नया शहर रचा।", "hero": "tally 8", "typed": "CITY 8 · NEW DELHI"},
+   {"id": 52, "text": "वायसराय हाउस, जो आज राष्ट्रपति भवन है।", "spoken": "वायसराय हाउस, जो आज राष्ट्रपति भवन है।", "hero": "Rashtrapati Bhavan photo", "typed": "RASHTRAPATI BHAVAN"},
+   {"id": 53, "text": "और पहले विश्व युद्ध के शहीद सैनिकों की याद में, इंडिया गेट।", "spoken": "और पहले विश्व युद्ध के शहीद सैनिकों की याद में, इंडिया गेट।", "hero": "India Gate photo", "typed": "INDIA GATE"},
+   {"id": 54, "text": "1931 में नई दिल्ली का उद्घाटन हुआ। दिल्ली का आठवाँ शहर।", "spoken": "उन्नीस सौ इकत्तीस में नई दिल्ली का उद्घाटन हुआ। दिल्ली का आठवाँ शहर।", "hero": "counter 8", "typed": "1931"}
+  ]},
+  {"take": "T10_1947", "lines": [
+   {"id": 55, "text": "और फिर, वो आधी रात आई।", "spoken": "और फिर, वो आधी रात आई।", "hero": "back to the cold open", "typed": ""},
+   {"id": 56, "text": "आज़ादी मिली, पर साथ में बँटवारा भी।", "spoken": "आज़ादी मिली, पर साथ में बँटवारा भी।", "hero": "refugee photo", "typed": "PARTITION"},
+   {"id": 57, "text": "लाखों शरणार्थी पंजाब से दिल्ली पहुँचे।", "spoken": "लाखों शरणार्थी पंजाब से दिल्ली पहुँचे।", "hero": "route Lahore to Delhi", "typed": "LAHORE"},
+   {"id": 58, "text": "लाजपत नगर, राजेंद्र नगर, पटेल नगर, ये कॉलोनियाँ उन्हीं के लिए बसीं।", "spoken": "लाजपत नगर, राजेंद्र नगर, पटेल नगर, ये कॉलोनियाँ उन्हीं के लिए बसीं।", "hero": "colony names", "typed": "LAJPAT NAGAR · RAJINDER NAGAR · PATEL NAGAR"},
+   {"id": 59, "text": "दिल्ली ने सबको अपना लिया। जैसे हर बार किया था।", "spoken": "दिल्ली ने सबको अपना लिया। जैसे हर बार किया था।", "hero": "pull back", "typed": ""}
+  ]},
+  {"take": "T11_today", "lines": [
+   {"id": 60, "text": "2002 में दिल्ली की पहली मेट्रो चली।", "spoken": "दो हज़ार दो में दिल्ली की पहली मेट्रो चली।", "hero": "Metro photo", "typed": "METRO · 2002"},
+   {"id": 61, "text": "आज दिल्ली और उसके आस-पास तीन करोड़ से ज़्यादा लोग रहते हैं।", "spoken": "आज दिल्ली और उसके आस-पास तीन करोड़ से ज़्यादा लोग रहते हैं।", "hero": "counter", "typed": "3 CRORE+"},
+   {"id": 62, "text": "तोमर, चौहान, ख़िलजी, तुग़लक़, मुग़ल, अंग्रेज़।", "spoken": "तोमर, चौहान, ख़िलजी, तुग़लक़, मुग़ल, अंग्रेज़।", "hero": "the eight tally marks", "typed": ""},
+   {"id": 63, "text": "सब आए, और सब चले गए।", "spoken": "सब आए, और सब चले गए।", "hero": "pull back", "typed": ""},
+   {"id": 64, "text": "पर दिल्ली? दिल्ली आज भी यहीं है। ज़िंदा, धड़कती हुई।", "spoken": "पर दिल्ली? दिल्ली आज भी यहीं है। ज़िंदा, धड़कती हुई।", "hero": "the whole board", "typed": "DELHI", "gap_after": 2.0}
+  ]}
+ ],
+ "fact_notes": [
+  "Constituent Assembly met at midnight 14-15 Aug 1947 in Delhi (Nehru's 'Tryst with Destiny').",
+  "Eight cities of Delhi (seven traditional cities plus New Delhi): Lal Kot/Qila Rai Pithora, Siri, Tughlaqabad, Jahanpanah, Firozabad, Dinpanah/Shergarh, Shahjahanabad, New Delhi.",
+  "Purana Qila excavations (ASI) found Painted Grey Ware sherds (c. 1st millennium BCE) and Mauryan layers; identification with Indraprastha is traditional, hence 'people believe'.",
+  "Ashokan minor rock edict found at Srinivaspuri (Bahapur), South Delhi, in 1966.",
+  "Iron Pillar at Mehrauli: Gupta era, c. 4th-5th century CE; known for corrosion resistance.",
+  "Lal Kot: built by the Tomar Rajputs, commonly dated to the 11th century (Anangpal Tomar); expanded by Prithviraj Chauhan as Qila Rai Pithora.",
+  "Second Battle of Tarain, 1192: Prithviraj defeated by Muhammad of Ghor.",
+  "Delhi Sultanate from 1206. Qutb Minar begun by Qutb-ud-din Aibak (c. 1199), completed by Iltutmish; about 72.5 m, the tallest brick minaret.",
+  "Siri built by Alauddin Khalji c. 1303 against Mongol raids.",
+  "Tughlaqabad built by Ghiyasuddin Tughlaq from 1321; the dispute with Nizamuddin Auliya and 'Hanuz Dilli dur ast' are tradition, hence 'it is said'. He died in 1325 when a pavilion collapsed at Afghanpur, before reaching Delhi.",
+  "Muhammad bin Tughlaq built Jahanpanah and moved the capital to Daulatabad c. 1327 (about 1,000 km).",
+  "Firoz Shah Tughlaq founded Firozabad (1354) and moved an Ashokan pillar from Topra to Feroz Shah Kotla.",
+  "Timur sacked Delhi in December 1398.",
+  "First Battle of Panipat, 1526: Babur defeated Ibrahim Lodi.",
+  "Humayun founded Dinpanah (1533); Sher Shah Suri took over and built Purana Qila; Humayun died in 1556 after falling on the stairs of the Sher Mandal library.",
+  "Humayun's Tomb (completed c. 1570) is widely cited as an inspiration for the Taj Mahal.",
+  "Shahjahanabad founded 1639; Red Fort completed 1648; Chandni Chowk had a canal (Nahr-i-Bihisht) down its middle; Jama Masjid completed 1656.",
+  "Nadir Shah sacked Delhi in 1739 and took the Peacock Throne and the Koh-i-Noor.",
+  "1857: sepoys from Meerut reached Delhi on 11 May and proclaimed Bahadur Shah Zafar; the British retook Delhi in September; Zafar was exiled to Rangoon and died there in 1862.",
+  "Delhi Durbar, 12 December 1911: George V announced the move of the capital from Calcutta to Delhi.",
+  "New Delhi designed by Edwin Lutyens and Herbert Baker on Raisina Hill; inaugurated 13 February 1931. Viceroy's House is now Rashtrapati Bhavan. India Gate (All India War Memorial) honours soldiers of the First World War.",
+  "Partition refugees: several lakh came to Delhi; colonies such as Lajpat Nagar, Rajinder Nagar and Patel Nagar were built for them.",
+  "Delhi Metro's first line opened 24 December 2002.",
+  "Delhi urban agglomeration population above 30 million (UN World Urbanization Prospects)."
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "maps": [{
+  "name": "india",
+  "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json",
+  "object": "countries",
+  "projection": {"type": "equirect", "lon0": 78, "lat0": 25},
+  "keep": ["India", "Pakistan", "Nepal", "Bangladesh", "Afghanistan", "Iran", "Uzbekistan", "Turkmenistan", "Tajikistan", "Myanmar", "China", "Bhutan", "Sri Lanka", "Kyrgyzstan"],
+  "frame": [50, 8, 100, 42],
+  "places": {"Delhi": [28.61, 77.21], "Daulatabad": [19.94, 75.21], "Samarkand": [39.65, 66.96], "Panipat": [29.39, 76.97],
+             "Agra": [27.18, 78.01], "Isfahan": [32.65, 51.67], "Meerut": [28.98, 77.71], "Rangoon": [16.84, 96.17],
+             "Calcutta": [22.57, 88.36], "Lahore": [31.55, 74.34], "Tarain": [29.80, 76.92]}
+ }]
+}
