@@ -1,3 +1,4 @@
+import os
 """DELHI: AATH BAAR BASI. The Hindi documentary, about 4:10.
 
 One wall: a map of India and its neighbours in the middle, the story's clusters in two rows,
@@ -36,6 +37,10 @@ def build_film(doc):
 
     film = Film(doc.duration, fps=30, look="wall")
     add, shot, cue = film.add, film.shot, film.cue
+    _rz = float(os.environ.get("REEL_ZOOM", "0") or 0)        # 9:16 reel: push the camera in
+    if _rz:
+        _cam = film.cam
+        film.cam = lambda t, x, y, zoom, rot=0.0: _cam(t, x, y, zoom * _rz, rot)
 
     def label(text, x, y, size, t, **kw):
         kw.setdefault("bar", HILITE); kw.setdefault("bar_h", 0.92); kw.setdefault("rgb", DARK); kw.setdefault("shadow", False)
@@ -326,6 +331,24 @@ def build_film(doc):
     add(BigText("DELHI", dx, dy - 600, 3400, W(64, "यहीं", 0.5, late=True), rgb=CREAM, hit=0.7))
     wide(W(64, "यहीं", 0.5, late=True) + 0.3, dx, dy - 1400, 0.11, 0.0)
     wide(film.duration, 0, 0, 0.062, 0.0)                               # the whole wall
+
+    # score-like moments
+    for i in (6, 12, 17, 22, 30, 37, 43, 49, 55, 60):
+        cue("riser", L(i) - 1.3, 0.35, dur=1.2)
+    cue("boom", W(64, "यहीं", 0.5, late=True), 0.6)
+    for k in range(4):
+        cue("heartbeat", L(45) + k * 1.0, 0.5)
+        cue("heartbeat", L(56) + k * 1.0, 0.45)
+    # beat hits on the key moments
+    cue("boom", L(4) + 1.2, 0.5)                                   # "eight times"
+    for i, word, g in ((30, "तैमूर", 0.5), (31, "लूट", 0.55), (43, "नादिर", 0.5), (44, "कोहिनूर", 0.45),
+                       (50, "दिल्ली", 0.55), (56, "बँटवारा", 0.6), (63, "चले", 0.5)):
+        try:
+            cue("impact", W(i, word, 0.2, late=True), g)
+        except Exception:
+            cue("impact", L(i) + 0.3, g)
+    cue("boom", L(49) + 0.1, 0.45)                                 # 1911
+    film.room_tone = [[0, film.duration]]
 
     film.fade_in, film.fade_out = 0.9, 2.4
     return film
