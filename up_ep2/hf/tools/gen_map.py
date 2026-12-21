@@ -60,9 +60,9 @@ for f in riv["features"]:
     rivers[WANT[n]] = d
 
 # Gomti and Saryu are not in Natural Earth 10m: approximate courses through real towns
-# (Pilibhit source area -> Lucknow -> Jaunpur -> Ganga near Saidpur; Saryu: Ayodhya reach of the Ghaghara).
-gomti = [(80.05, 28.60), (80.35, 27.95), (80.70, 27.40), (80.95, 26.85), (81.55, 26.45), (82.10, 26.20),
-         (82.68, 25.75), (83.10, 25.55), (83.20, 25.52)]
+# (Gomat Taal near Pilibhit -> Lakhimpur Kheri -> Sitapur -> Lucknow -> Sultanpur -> Jaunpur -> Ganga at Kaithi).
+gomti = [(80.10, 28.63), (80.30, 28.20), (80.52, 27.80), (80.68, 27.45), (80.86, 27.05), (80.95, 26.85), (81.30, 26.60),
+         (81.70, 26.45), (82.07, 26.26), (82.40, 26.00), (82.69, 25.75), (82.95, 25.60), (83.13, 25.49)]
 rivers["gomti"] = "M" + "L".join("%.1f,%.1f" % P(*p) for p in gomti)
 
 CITIES = {  # lon, lat

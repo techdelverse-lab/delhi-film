@@ -137,7 +137,7 @@ label('l_doab', 79.6, 27.25, 'दोआब', 16, '#ffe38a');
 label('l_ganga', 81.05, 26.12, 'गंगा', 13, RIV.ganga);
 label('l_yamuna', 78.85, 26.55, 'यमुना', 13, RIV.yamuna);
 label('l_ghaghara', 81.7, 27.55, 'घाघरा', 13, RIV.ghaghara);
-label('l_gomti', 81.75, 26.42, 'गोमती', 12, RIV.gomti);
+label('l_gomti', 81.55, 26.68, 'गोमती', 12, RIV.gomti);
 label('l_saryu', 82.65, 27.0, 'सरयू', 12, '#b9d0ff');
 label('l_sangam', 81.9, 25.16, 'संगम', 13, '#ffe38a');
 label('l_prayag', 81.85, 25.56, 'Prayagraj', 8, '#fff');
@@ -216,9 +216,10 @@ fin('#ch_bund', 50.4, .4); fout('#ch_bund', 52.4, .3); tl.set('#p_terai', {opaci
 fin('#p_plains', 52.6, .6); kb('#p_plains', 52.6, 57, {scale: 1.04}, {scale: 1.2, xPercent: 3});
 fin('#ch_doab', 56.4, .4); tl.set('#p_bund', {opacity: 0}, 53.5);
 // 9 back to map: doab + rivers (56.9-65)
-tl.set('#map', {attr: {viewBox: VB.upL}}, 56.8);
-tl.set(['#l_nepal', '#l_terai', '#l_bund'], {opacity: 1}, 56.8);
-fout('#p_plains', 56.9, .7); fout('#ch_doab', 56.9, .4);
+tl.to('#p_plains img', {filter: 'brightness(0)', duration: .45, ease: 'power1.in'}, 56.75); fout('#ch_doab', 56.75, .3);
+tl.set('#map', {attr: {viewBox: VB.upL}}, 57.2);
+tl.set(['#l_nepal', '#l_terai', '#l_bund'], {opacity: 1}, 57.2);
+tl.set('#p_plains', {opacity: 0}, 57.2); tl.fromTo('#mapL', {opacity: 0}, {opacity: 1, duration: .45, immediateRender: false}, 57.2);
 tl.to('#up', {opacity: .55, duration: .6}, 56.9);
 tl.to('#l_doab', {opacity: 1, duration: .5}, 57.2);
 const river = (n, t, lab) => { tl.to('#r_' + n, {strokeDashoffset: 0, duration: 1.6, ease: 'power1.inOut'}, t); tl.set('#r_' + n, {strokeDasharray: 'none'}, t + 1.65); lab && tl.to(lab, {opacity: 1, duration: .4}, t + .2); };
