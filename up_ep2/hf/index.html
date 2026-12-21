@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="lib/gsap.min.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/words.js"></script>
+<style>
+@font-face{font-family:Cond;src:url(assets/fonts/cond.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#070b16}
+#root{width:100%;height:100%;position:relative;overflow:hidden;font-family:"Noto Sans Devanagari",Inter,sans-serif;color:#fff}
+.layer{position:absolute;inset:0;opacity:0}
+.ph{overflow:hidden}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:50% 50%}
+.shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,8,20,.75),rgba(5,8,20,.1) 55%,rgba(5,8,20,0))}
+.ai{position:absolute;right:26px;top:22px;font:600 15px Inter;letter-spacing:.08em;color:#fff9;background:#0006;padding:4px 10px;border-radius:4px}
+.kick{position:absolute;font:700 30px Inter;letter-spacing:.22em;color:#ffd27a;text-transform:uppercase}
+.big{position:absolute;font-family:Cond,Inter;font-size:190px;line-height:.9;letter-spacing:.02em;text-shadow:0 10px 40px #000c}
+.hin{position:absolute;font-weight:700;text-shadow:0 6px 30px #000d}
+.chip{position:absolute;padding:10px 22px;border-radius:40px;font:700 34px "Noto Sans Devanagari";background:#ff8a1ff0;color:#1a0d00;box-shadow:0 8px 30px #0008}
+#cap{position:absolute;left:0;right:0;bottom:56px;text-align:center;z-index:50}
+#cap span{display:inline-block;max-width:1500px;font:700 44px/1.35 "Noto Sans Devanagari";padding:8px 26px;border-radius:10px;background:rgba(0,0,0,.55);text-shadow:0 2px 6px #000}
+#vig{position:absolute;inset:0;z-index:40;pointer-events:none;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%)}
+#bug{position:absolute;left:40px;top:34px;z-index:45;font:400 34px Cond;letter-spacing:.12em;color:#fffc;opacity:0}
+#bug b{color:#ff9f1c;font-weight:400}
+/* bars */
+.panel{position:absolute;background:rgba(10,14,32,.82);border:1px solid #ffffff22;border-radius:22px;backdrop-filter:blur(6px);padding:38px 46px}
+.row{display:flex;align-items:center;height:70px;font:700 32px "Noto Sans Devanagari"}
+.row .lab{width:330px}
+.row .bar{height:40px;border-radius:8px;transform-origin:0 50%;transform:scaleX(0)}
+.row .val{margin-left:18px;font:400 44px Cond;letter-spacing:.04em}
+.rank .row{height:74px}
+.rank .num{width:56px;font:400 40px Cond;color:#fff8}
+.rank .lab{width:300px}
+.hl{color:#ffb547}
+#map{position:absolute;inset:0;width:1920px;height:1080px}
+.stat{position:absolute;left:90px;opacity:0}
+.stat .n{font:400 120px/1 Cond;color:#ffb547;letter-spacing:.02em}
+.stat .t{font:700 38px "Noto Sans Devanagari";color:#fff}
+#title .ep{position:absolute;left:0;right:0;top:330px;text-align:center;font:400 64px Cond;letter-spacing:.5em;color:#ff9f1c}
+#title .main{position:absolute;left:0;right:0;top:420px;text-align:center;font:700 150px/1.1 "Noto Sans Devanagari";background:linear-gradient(90deg,#ffcf70,#ff7a1a 50%,#ff4f8b);-webkit-background-clip:text;color:transparent}
+#title .sub{position:absolute;left:0;right:0;top:640px;text-align:center;font:700 46px "Noto Sans Devanagari";color:#fffc}
+#title .line{position:absolute;left:760px;width:400px;top:615px;height:4px;background:#ff9f1c;transform:scaleX(0)}
+#chap .k{position:absolute;left:0;right:0;top:420px;text-align:center;font:400 54px Cond;letter-spacing:.4em;color:#ffb547}
+#chap .h{position:absolute;left:0;right:0;top:490px;text-align:center;font:700 120px "Noto Sans Devanagari"}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="70" data-width="1920" data-height="1080">
+
+  <!-- MAP (under everything photographic) -->
+  <div id="mapL" class="layer" style="background:radial-gradient(ellipse at 60% 45%,#17224a,#070b16 70%)">
+    <svg id="map" viewBox="-1500 -40 3467 1950" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <filter id="glow2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <linearGradient id="upg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb547"/><stop offset=".6" stop-color="#ff7a1a"/><stop offset="1" stop-color="#ff4f8b"/></linearGradient>
+      </defs>
+      <g id="gCountries"></g><g id="gStates"></g><g id="gUP"></g><g id="gRivers"></g><g id="gCities"></g><g id="gLabels"></g>
+    </svg>
+    <div id="s_area" class="stat" style="top:300px"><div class="n">2,40,928 KM²</div><div class="t">क्षेत्रफल</div></div>
+    <div id="s_rank" class="stat" style="top:500px"><div class="n">#4</div><div class="t">India का चौथा सबसे बड़ा state</div></div>
+    <div id="s_dist" class="stat" style="top:700px"><div class="n">75 · 18</div><div class="t">ज़िले · मंडल</div></div>
+  </div>
+
+  <!-- PHOTOS -->
+  <div id="p_kumbh" class="layer ph"><img src="assets/img/kumbh_aerial.png"><div class="shade"></div><div class="ai">AI ILLUSTRATION</div></div>
+  <div id="p_market" class="layer ph"><img src="assets/img/market.png"><div class="shade"></div><div class="ai">AI ILLUSTRATION</div></div>
+  <div id="p_terai" class="layer ph"><img src="assets/img/terai.png"><div class="shade"></div><div class="ai">AI ILLUSTRATION</div></div>
+  <div id="p_bund" class="layer ph"><img src="assets/img/bundelkhand.png"><div class="shade"></div><div class="ai">AI ILLUSTRATION</div></div>
+  <div id="p_plains" class="layer ph"><img src="assets/img/plains.png"><div class="shade"></div><div class="ai">AI ILLUSTRATION</div></div>
+
+  <!-- COLD OPEN TEXT -->
+  <div id="k1" class="kick layer" style="left:110px;top:330px;inset:auto;left:110px;top:330px">PRAYAGRAJ · 2025</div>
+  <div id="b1" class="big layer" style="inset:auto;left:100px;top:380px">MAHA<br>KUMBH</div>
+  <div id="c45" class="chip layer" style="inset:auto;left:110px;top:300px">45 दिन</div>
+  <div id="n66" class="layer" style="inset:auto;left:100px;top:370px"><div class="big" style="position:relative;color:#ffb547"><span id="n66v">0</span> <span style="font:700 120px 'Noto Sans Devanagari'">करोड़</span></div><div class="hin" style="position:relative;font-size:40px;margin-top:10px">लोग आए · सरकारी अनुमान</div></div>
+
+  <div id="cmp" class="panel layer" style="inset:auto;left:160px;top:330px;width:1600px">
+    <div class="row"><div class="lab">Maha Kumbh 2025</div><div class="bar" id="bk" style="width:1000px;background:linear-gradient(90deg,#ffb547,#ff6a1a)"></div><div class="val">66 करोड़</div></div>
+    <div class="row" style="margin-top:24px"><div class="lab">USA की आबादी</div><div class="bar" id="bu" style="width:515px;background:linear-gradient(90deg,#5fb2ff,#3a6bff)"></div><div class="val">34 करोड़</div></div>
+    <div id="x2" class="chip" style="right:60px;top:-34px;opacity:0;background:#ff4f8b;color:#fff">लगभग 2×</div>
+  </div>
+
+  <div id="rank" class="panel rank layer" style="inset:auto;left:120px;top:120px;width:1100px">
+    <div class="kick" style="position:relative;font-size:24px;margin-bottom:14px">आबादी · करोड़ में (अनुमान 2024-25)</div>
+  </div>
+
+  <div id="q1" class="hin layer" style="inset:auto;left:110px;top:380px;font-size:110px;line-height:1.2">UP बना<br><span style="color:#ffb547">कैसे?</span></div>
+  <div id="q2" class="hin layer" style="inset:auto;left:110px;top:660px;font-size:58px">1000 साल की कहानी</div>
+
+  <div id="title" class="layer" style="background:radial-gradient(ellipse at center,#1a1030,#05060d 75%)">
+    <div class="ep">EP 2</div><div class="main">उत्तर प्रदेश</div><div class="line"></div><div class="sub">1000 साल · शहर · नदियाँ · लोग</div>
+  </div>
+  <div id="chap" class="layer" style="background:#070b16"><div class="k">CHAPTER 1</div><div class="h">भूगोल</div></div>
+
+  <div id="ch_terai" class="chip layer" style="inset:auto;left:110px;top:120px">ऊपर: तराई · Nepal border</div>
+  <div id="ch_bund" class="chip layer" style="inset:auto;left:110px;top:120px">नीचे: बुंदेलखंड का पठार</div>
+  <div id="ch_doab" class="chip layer" style="inset:auto;left:110px;top:120px">बीच में: गंगा-यमुना का दोआब</div>
+
+  <div id="bug" class="clip" data-start="0" data-duration="70">EP 2 · <b>UTTAR PRADESH</b></div>
+  <div id="vig"></div>
+  <div id="cap"><span id="capt" style="opacity:0"></span></div>
+</div>
+
+<script>
+const M = window.MAP, NS = 'http://www.w3.org/2000/svg';
+const P = (lon, lat) => [(lon - M.LON0) * M.K * M.CL, (M.LAT1 - lat) * M.K];
+const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); if (tag==='path' && !(attrs.id||'').startsWith('r_')) e.setAttribute('vector-effect','non-scaling-stroke'); for (const k in attrs) e.setAttribute(k, attrs[k]); parent && parent.appendChild(e); return e; };
+const $ = id => document.getElementById(id);
+
+// ---- build map ----
+for (const [n, d] of Object.entries(M.countries)) el('path', {d, fill: n === 'Nepal' ? '#2a3a6a' : '#141b35', stroke: '#33427a', 'stroke-width': 1.2, id: 'c_' + n}, $('gCountries'));
+for (const s of M.states) {
+  if (s.name === 'Uttar Pradesh') continue;
+  el('path', {d: s.d, fill: '#1c2650', stroke: '#4a5fa8', 'stroke-width': 1.4, 'stroke-linejoin': 'round', class: 'st', id: 'st_' + s.name.replace(/\W/g, '')}, $('gStates'));
+}
+const up = M.states.find(s => s.name === 'Uttar Pradesh');
+el('path', {d: up.d, fill: 'url(#upg)', stroke: '#ffe2a8', 'stroke-width': 3, filter: 'url(#glow)', id: 'up', opacity: 0}, $('gUP'));
+const RIV = {ganga: '#6fd3ff', yamuna: '#58f0c2', ghaghara: '#8fb4ff', gomti: '#c59bff', gandak: '#5d8bd6', chambal: '#5d8bd6', betwa: '#5d8bd6', son: '#5d8bd6'};
+const rivEls = {};
+for (const [n, d] of Object.entries(M.rivers)) {
+  const p = el('path', {d, fill: 'none', stroke: RIV[n] || '#5d8bd6', 'stroke-width': ['ganga', 'yamuna', 'ghaghara', 'gomti'].includes(n) ? 2.2 : 1.1, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', filter: 'url(#glow2)', id: 'r_' + n}, $('gRivers'));
+  const L = p.getTotalLength(); p.style.strokeDasharray = L; p.style.strokeDashoffset = L; rivEls[n] = L;
+}
+function label(id, lon, lat, text, size, color, anchor) {
+  const [x, y] = P(lon, lat);
+  const t = el('text', {x, y, id, 'font-size': size, fill: color || '#fff', 'text-anchor': anchor || 'middle', 'font-family': 'Noto Sans Devanagari', 'font-weight': 700, opacity: 0, style: 'paint-order:stroke;stroke:#070b16;stroke-width:' + size * 0.16}, $('gLabels'));
+  t.textContent = text; return t;
+}
+function dot(id, name, r) { const [x, y] = M.cities[name]; return el('circle', {cx: x, cy: y, r, fill: '#fff', stroke: '#ff9f1c', 'stroke-width': r * 0.45, id, opacity: 0}, $('gCities')); }
+label('l_up_big', 80.6, 27.25, 'UTTAR PRADESH', 78, '#fff');
+$('l_up_big').setAttribute('font-family', 'Cond'); $('l_up_big').setAttribute('font-weight', 400); $('l_up_big').setAttribute('letter-spacing', 4);
+label('l_nepal', 83.2, 28.75, 'NEPAL', 15, '#a9b8ff');
+label('l_terai', 81.0, 28.45, 'तराई', 13, '#9df0b5');
+label('l_bund', 79.6, 25.0, 'बुंदेलखंड', 13, '#ffcf9a');
+label('l_doab', 79.6, 27.25, 'दोआब', 16, '#ffe38a');
+label('l_ganga', 81.05, 26.12, 'गंगा', 13, RIV.ganga);
+label('l_yamuna', 78.85, 26.55, 'यमुना', 13, RIV.yamuna);
+label('l_ghaghara', 81.7, 27.55, 'घाघरा', 13, RIV.ghaghara);
+label('l_gomti', 81.75, 26.42, 'गोमती', 12, RIV.gomti);
+label('l_saryu', 82.65, 27.0, 'सरयू', 12, '#b9d0ff');
+label('l_sangam', 81.9, 25.16, 'संगम', 13, '#ffe38a');
+label('l_prayag', 81.85, 25.56, 'Prayagraj', 8, '#fff');
+dot('d_prayag', 'Prayagraj', 2.2); dot('d_ayodhya', 'Ayodhya', 1.4);
+const ring = (() => { const [x, y] = M.cities.Prayagraj; return el('circle', {cx: x, cy: y, r: 3, fill: 'none', stroke: '#ffe38a', 'stroke-width': 1.2, id: 'ring', opacity: 0}, $('gCities')); })();
+
+// ---- ranking chart ----
+const RK = [['India', 145], ['China', 141], ['USA', 34], ['Indonesia', 28], ['Pakistan', 25], ['Uttar Pradesh', 24], ['Nigeria', 23], ['Brazil', 21]];
+RK.forEach(([n, v], i) => {
+  const r = document.createElement('div'); r.className = 'row' + (n === 'Uttar Pradesh' ? ' hl' : ''); r.id = 'rk' + i;
+  r.innerHTML = `<div class="num">${i + 1}</div><div class="lab">${n}</div><div class="bar" style="width:${v / 145 * 560}px;background:${n === 'Uttar Pradesh' ? 'linear-gradient(90deg,#ffb547,#ff4f8b)' : '#4a5fa8'}"></div><div class="val">${v}</div>`;
+  r.style.opacity = 0; $('rank').appendChild(r);
+});
+
+// ---- timeline ----
+const tl = gsap.timeline({paused: true, defaults: {ease: 'power2.out'}});
+const fin = (s, t, d = .6) => tl.to(s, {opacity: 1, duration: d}, t);
+const fout = (s, t, d = .6) => tl.to(s, {opacity: 0, duration: d}, t);
+const kb = (s, t0, t1, from, to) => tl.fromTo(s + ' img', from, {...to, duration: t1 - t0, ease: 'none'}, t0);
+const VB = {india: '-1500 -40 3467 1950', up: '200 352 853 480', upL: '120 340 960 540', sangam: '613 622 300 169'};
+
+// 1 cold open (0-13.6) kumbh aerial
+fin('#p_kumbh', 0, 1.2); kb('#p_kumbh', 0, 14, {scale: 1.05}, {scale: 1.28, xPercent: -3});
+fin('#bug', 1.0, 1);
+fin('#k1', 1.5, .5); tl.fromTo('#b1', {opacity: 0, y: 40}, {opacity: 1, y: 0, duration: .7, ease: 'power3.out'}, 2.45);
+fout('#k1', 4.3, .4); fout('#b1', 4.3, .4);
+tl.fromTo('#c45', {opacity: 0, x: -30}, {opacity: 1, x: 0, duration: .4}, 6.45);
+tl.fromTo('#n66', {opacity: 0, scale: .9}, {opacity: 1, scale: 1, duration: .5, transformOrigin: '0 50%'}, 7.6);
+fout('#c45', 9.2, .4); fout('#n66', 9.2, .4);
+// 2 comparison
+tl.to('#p_kumbh .shade', {background: 'rgba(5,8,20,.7)', duration: .6}, 9.3);
+fin('#cmp', 9.35, .4); tl.to('#bk', {scaleX: 1, duration: .9, ease: 'power3.out'}, 9.45);
+tl.to('#bu', {scaleX: 1, duration: .9, ease: 'power3.out'}, 11.25);
+tl.fromTo('#x2', {opacity: 0, scale: .6}, {opacity: 1, scale: 1, duration: .35, ease: 'back.out(2)'}, 12.7);
+fout('#cmp', 13.45, .4);
+// 3 India map -> UP
+fin('#mapL', 13.4, .8); fout('#p_kumbh', 13.5, .8);
+tl.fromTo('#gStates', {opacity: 0}, {opacity: 1, duration: 1}, 13.6);
+tl.to('#up', {opacity: 1, duration: .6}, 14.9);
+tl.fromTo('#up', {scale: 1.12, transformOrigin: '50% 50%', transformBox: 'fill-box'}, {scale: 1, duration: .8, ease: 'back.out(1.6)'}, 14.9);
+tl.to('#l_up_big', {opacity: 1, duration: .4}, 15.95);
+tl.to('#map', {attr: {viewBox: '-1200 120 2900 1631'}, duration: 3, ease: 'power1.inOut'}, 14.2);
+// 4 ranking (17.1-25)
+tl.to('#l_up_big', {opacity: 0, duration: .3}, 17.0);
+tl.to('#map', {attr: {viewBox: '-300 200 2200 1237'}, duration: 8, ease: 'none'}, 17.1);
+fin('#rank', 17.1, .5);
+RK.forEach((_, i) => { tl.fromTo('#rk' + i, {opacity: 0, x: -20}, {opacity: 1, x: 0, duration: .3}, 17.5 + i * .33); tl.to('#rk' + i + ' .bar', {scaleX: 1, duration: .5}, 17.55 + i * .33); });
+tl.fromTo('#rk5', {scale: 1}, {scale: 1.06, transformOrigin: '0 50%', duration: .3, yoyo: true, repeat: 1}, 20.55);
+tl.to('#rk5', {backgroundColor: 'rgba(255,159,28,.18)', borderRadius: 12, duration: .3}, 20.55);
+tl.fromTo('#rk5 .val', {scale: 1}, {scale: 1.5, transformOrigin: '0 50%', duration: .25, yoyo: true, repeat: 1}, 22.5);
+tl.to('#rk7', {backgroundColor: 'rgba(80,120,255,.22)', borderRadius: 12, duration: .3}, 23.6);
+fout('#rank', 24.9, .5);
+// 5 market + question
+fin('#p_market', 24.9, .8); kb('#p_market', 24.9, 33, {scale: 1.03}, {scale: 1.18, xPercent: 2});
+tl.set('#mapL', {opacity: 0}, 26);
+tl.fromTo('#q1', {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: .6}, 27.0);
+tl.fromTo('#q2', {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: .6}, 29.0);
+fout('#q1', 31.8, .5); fout('#q2', 31.8, .5);
+// 6 title + chapter
+fin('#title', 32.1, .7); tl.fromTo('#title .main', {scale: 1.15, opacity: 0}, {scale: 1, opacity: 1, duration: 1.2, ease: 'power3.out'}, 32.3);
+tl.to('#title .line', {scaleX: 1, duration: .8}, 32.9); fout('#p_market', 32.8, .1);
+fin('#chap', 34.0, .4); fout('#title', 34.5, .1);
+// 7 UP close-up with stats (35-47.3)
+tl.set('#map', {attr: {viewBox: VB.india}}, 34.9); tl.set('#gStates', {opacity: .55}, 34.9); tl.set('#l_up_big', {opacity: 0}, 34.9);
+fin('#mapL', 34.95, .1); fout('#chap', 35.0, .6);
+tl.to('#map', {attr: {viewBox: VB.up}, duration: 2.6, ease: 'power3.inOut'}, 35.2);
+const stat = (s, t) => tl.fromTo(s, {opacity: 0, x: -40}, {opacity: 1, x: 0, duration: .5}, t);
+stat('#s_area', 39.4); stat('#s_rank', 42.55); stat('#s_dist', 44.2);
+tl.to('#map', {attr: {viewBox: '180 345 873 491'}, duration: 9, ease: 'none'}, 37.8);
+fout('#s_area', 47.0, .4); fout('#s_rank', 47.0, .4); fout('#s_dist', 47.0, .4);
+// 8 terai / bundelkhand / plains photos
+fin('#p_terai', 47.2, .6); kb('#p_terai', 47.2, 50.6, {scale: 1.12, yPercent: 4}, {scale: 1.02, yPercent: 0});
+fin('#ch_terai', 47.6, .4); fout('#ch_terai', 50.0, .3);
+fin('#p_bund', 50.2, .5); kb('#p_bund', 50.2, 52.9, {scale: 1.02}, {scale: 1.14, xPercent: -3});
+fin('#ch_bund', 50.4, .4); fout('#ch_bund', 52.4, .3); tl.set('#p_terai', {opacity: 0}, 51);
+fin('#p_plains', 52.6, .6); kb('#p_plains', 52.6, 57, {scale: 1.04}, {scale: 1.2, xPercent: 3});
+fin('#ch_doab', 56.4, .4); tl.set('#p_bund', {opacity: 0}, 53.5);
+// 9 back to map: doab + rivers (56.9-65)
+tl.set('#map', {attr: {viewBox: VB.upL}}, 56.8);
+tl.set(['#l_nepal', '#l_terai', '#l_bund'], {opacity: 1}, 56.8);
+fout('#p_plains', 56.9, .7); fout('#ch_doab', 56.9, .4);
+tl.to('#up', {opacity: .55, duration: .6}, 56.9);
+tl.to('#l_doab', {opacity: 1, duration: .5}, 57.2);
+const river = (n, t, lab) => { tl.to('#r_' + n, {strokeDashoffset: 0, duration: 1.6, ease: 'power1.inOut'}, t); tl.set('#r_' + n, {strokeDasharray: 'none'}, t + 1.65); lab && tl.to(lab, {opacity: 1, duration: .4}, t + .2); };
+river('ganga', 58.3, '#l_ganga'); river('yamuna', 59.15, '#l_yamuna'); river('ghaghara', 60.0, '#l_ghaghara'); river('gomti', 60.95, '#l_gomti');
+tl.to('#l_saryu', {opacity: 1, duration: .4}, 61.95); tl.to('#d_ayodhya', {opacity: 1, duration: .3}, 61.95);
+['gandak', 'chambal', 'betwa', 'son'].forEach((n, i) => river(n, 62.6 + i * .2));
+tl.to('#l_doab', {opacity: 0, duration: .4}, 64.6);
+// 10 sangam zoom
+tl.to('#map', {attr: {viewBox: VB.sangam}, duration: 2.2, ease: 'power3.inOut'}, 65.2); tl.to(['#r_gomti','#r_ghaghara','#r_gandak','#r_son','#r_betwa','#r_chambal'], {strokeWidth: .7, duration: 1.5}, 65.2);
+tl.to(['#l_nepal', '#l_terai', '#l_bund', '#l_ghaghara', '#l_gomti', '#l_saryu', '#l_ganga', '#l_yamuna'], {opacity: 0, duration: .4}, 65.3);
+tl.to(['#d_prayag', '#l_prayag'], {opacity: 1, duration: .4}, 65.6);
+tl.to('#r_ganga', {strokeWidth: 1.6, duration: .3}, 66.55); tl.to('#r_yamuna', {strokeWidth: 1.6, duration: .3}, 67.35);
+tl.fromTo('#ring', {attr: {r: 2}, opacity: 1}, {attr: {r: 14}, opacity: 0, duration: 1.2, ease: 'power2.out'}, 68.5);
+tl.to('#l_sangam', {opacity: 1, duration: .4}, 68.55);
+tl.to('#root', {opacity: 0, duration: .8}, 69.2);
+window.__timelines = window.__timelines || {}; window.__timelines['main'] = tl;
+
+// ---- per-frame: captions + counter (pure functions of time) ----
+const capt = $('capt');
+function frame(t) {
+  const seg = window.TIMING.find(s => t >= s.start - 0.05 && t <= s.end + 0.35);
+  if (seg) { if (capt.textContent !== seg.caption) capt.textContent = seg.caption; capt.style.opacity = 1; } else capt.style.opacity = 0;
+  const k = Math.min(1, Math.max(0, (t - 7.7) / 0.9)); $('n66v').textContent = Math.round(66 * (1 - Math.pow(1 - k, 3)));
+}
+window.addEventListener('hf-seek', e => frame(e.detail.time));
+frame(0);
+</script></body></html>

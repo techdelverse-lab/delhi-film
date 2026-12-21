@@ -16,3 +16,10 @@ delhi_hi/out/
 delhi_hi/audio/sfx.wav
 delhi_hi/audio/mix_music.wav
 delhi_hi/reel/parts/
+up_ep2/out/
+up_ep2/audio/takes/*.wav
+up_ep2/audio/lines/*.wav
+up_ep2/audio/trimmed/
+up_ep2/audio/*.wav
+up_ep2/hf/.hyperframes/
+up_ep2/hf/renders/
