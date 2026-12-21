@@ -50,10 +50,10 @@ def whoosh(seed, dur=1.1):
     n = int(dur * SR); x = np.linspace(0, 1, n)
     nz = rng(seed).standard_normal((n, 2))
     # moving low-pass: blend of two smoothings, louder in the middle
-    k1 = np.convolve(nz[:, 0], np.ones(8) / 8, 'same'); k2 = np.convolve(nz[:, 1], np.ones(8) / 8, 'same')
+    k1 = np.convolve(nz[:, 0], np.ones(48) / 48, 'same'); k2 = np.convolve(nz[:, 1], np.ones(48) / 48, 'same')  # dark, soft air
     sh = np.sin(np.pi * x) ** 2.2
     pan = 0.5 + 0.45 * np.sin(np.pi * (x - .5))
-    return np.stack([k1 * sh * (1 - pan) * 2, k2 * sh * pan * 2], 1) * .35
+    return np.stack([k1 * sh * (1 - pan) * 2, k2 * sh * pan * 2], 1) * .3
 
 
 def tick(seed):
