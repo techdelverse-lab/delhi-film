@@ -14,7 +14,7 @@ SCORE = HERE.parent / "delhi_hi/audio/score.mp3"
 
 SHORTS = {
     "cities": dict(kick="EP 2 · UTTAR PRADESH", title="UP के शहर<br><span>और उनकी पहचान</span>",
-                   parts=[(376.15, 444.7)], lines=[str(i) for i in range(77, 94)], audio="mix"),
+                   parts=[(SEG["77"]["start"] - .11, SEG["93"]["end"] + .32)], lines=[str(i) for i in range(77, 94)], audio="mix"),
     "history": dict(kick="EP 2 · UTTAR PRADESH", title="UP के 1000 साल<br><span>60 सेकंड में</span>",
                     lines=["21", "23", "26", "35", "43", "48", "56", "61", "63", "71", "72", "76", "97", "98"], audio="voice"),
 }

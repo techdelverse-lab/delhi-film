@@ -10,7 +10,7 @@ Built in code: HyperFrames composition in `up_ep2/hf/` (GSAP + SVG map), narrati
 | | Full film | Short 1 | Short 2 |
 |---|---|---|---|
 | Title | उत्तर प्रदेश: 1000 साल की कहानी | UP के शहर और उनकी पहचान | UP के 1000 साल, 60 सेकंड में |
-| Length | 7:59 (479 s) | ~1:08 | ~1:05 |
+| Length | 8:25 (504.6 s) | ~1:12 | ~1:14 |
 | Format | 16:9, 1920×1080, 30 fps, H.264 + AAC | 9:16, 1080×1920, 30 fps | 9:16, 1080×1920, 30 fps |
 | Captions | Hindi, burned in | Hindi, large, burned in | Hindi, large, burned in |
 | Loudness | −15 LUFS | −15 LUFS (film mix) | −14 LUFS |
@@ -33,8 +33,9 @@ MP4s are not in git (too large). Re-render from the repo (section 7).
 
 ## 4. Sound
 
-- Narration: ElevenLabs, voice “Aman”, eleven_multilingual_v2 — Delhi-style Hinglish.
-- Music: the EP1 score, extended to 8 min with a crossfade; −23 dB under the voice (raised 20% after review), ducked 10 dB more while he speaks.
+- Narration: ElevenLabs **eleven_v4**, voice “Viraj – Dramatic, Powerful and Epic” — expressive Delhi-style Hinglish. The spoken script (`script.json` → `spoken`) writes every name in Devanagari (कन्नौज, आसफ़ुद्दौला, शर्क़ी, शीराज़-ए-हिंद, बेगम हज़रत महल, अशफ़ाक़ उल्ला …) so they are said the Hindi/Urdu way, with v4 audio tags ([dramatically], [excited], [mischievously], [softly] …) for delivery. On-screen captions keep the Roman spellings.
+- No pause at chapter changes: takes are joined with a 0.6 s gap, and each chapter card plays for ~2 s over the start of the next line instead of holding the voice.
+- Music: the EP1 score, extended to 8:25 with a crossfade; −23 dB under the voice (raised 20% after review), ducked 10 dB more while he speaks.
 - Effects: synthesised soft whooshes, hits, ticks and low booms on chapter cards, year stamps and map moves (no starting whoosh). Master: −15 LUFS.
 
 ## 5. YouTube chapters
@@ -42,15 +43,15 @@ MP4s are not in git (too large). Re-render from the repo (section 7).
 ```
 0:00 Cold open — Maha Kumbh 2025, UP in numbers
 0:34 Chapter 1 · भूगोल (geography, rivers, sangam)
-1:28 Chapter 2 · Kannauj की लड़ाई (1000–1194)
-2:07 Chapter 3 · सल्तनत (1194–1526)
-2:40 Chapter 4 · Mughal (1526–1720)
-3:33 Chapter 5 · Awadh के Nawab (1722–1856)
-4:26 Chapter 6 · 1857
-4:56 Chapter 7 · United Provinces (1902–1947)
-5:40 Chapter 8 · Uttar Pradesh (1947–आज)
-6:13 Chapter 9 · UP के शहर
-7:24 अंत — गंगा बहती रही
+1:34 Chapter 2 · Kannauj की लड़ाई (1000–1194)
+2:18 Chapter 3 · सल्तनत (1194–1526)
+2:54 Chapter 4 · Mughal (1526–1720)
+3:51 Chapter 5 · Awadh के Nawab (1722–1856)
+4:49 Chapter 6 · 1857
+5:20 Chapter 7 · United Provinces (1902–1947)
+6:06 Chapter 8 · Uttar Pradesh (1947–आज)
+6:38 Chapter 9 · UP के शहर
+7:51 अंत — गंगा बहती रही
 ```
 
 ## 6. Narration, line by line
@@ -58,110 +59,110 @@ MP4s are not in git (too large). Re-render from the repo (section 7).
 | # | Time | Line |
 |---|---|---|
 | 1 | 0:01 | 2025, Prayagraj. Maha Kumbh. |
-| 2 | 0:04 | सरकारी आँकड़ों के हिसाब से, 45 दिन में करीब 66 करोड़ लोग आए। |
-| 3 | 0:09 | 66 करोड़, यार! ये तो America की आबादी का लगभग दोगुना है। |
-| 4 | 0:13 | और ये सब हुआ एक ही state में। Uttar Pradesh. |
-| 5 | 0:17 | अगर UP एक अलग देश होता, तो आबादी में दुनिया के top six में आता। |
-| 6 | 0:22 | करीब 24 करोड़ लोग। Brazil से भी ज़्यादा। |
-| 7 | 0:25 | तो चलो, आज समझते हैं, UP बना कैसे। पिछले एक हज़ार साल की कहानी, बिल्कुल सीधी भाषा में। |
-| 8 | 0:35 | पहले थोड़ी geography. Map देखो। |
-| 9 | 0:37 | UP का area है करीब 2 लाख 41 हज़ार square kilometre। India का चौथा सबसे बड़ा state। |
-| 10 | 0:44 | 75 districts, 18 divisions। |
-| 11 | 0:47 | ऊपर Nepal का border और Himalaya की तराई। |
-| 12 | 0:50 | नीचे Bundelkhand का पथरीला पठार। |
-| 13 | 0:52 | और बीच में? दुनिया की सबसे उपजाऊ ज़मीनों में से एक। गंगा-यमुना का दोआब। |
-| 14 | 0:58 | गंगा, यमुना, घाघरा, गोमती, सरयू, सब नदियाँ यहीं से होकर बहती हैं। |
-| 15 | 1:05 | और Prayagraj में गंगा और यमुना मिलती हैं। संगम। |
-| 16 | 1:09 | इसीलिए UP देश में सबसे ज़्यादा गेहूँ और गन्ना उगाता है। |
-| 17 | 1:13 | और UP के पड़ोस में? Delhi और आठ states, ऊपर से Nepal। |
-| 18 | 1:17 | अंदर भी अलग-अलग इलाके हैं। पश्चिमी UP, Braj, Rohilkhand, Awadh, Purvanchal, Bundelkhand। |
-| 19 | 1:25 | हर इलाके की बोली अलग, खाना अलग, अंदाज़ अलग। |
-| 20 | 1:31 | अब चलते हैं एक हज़ार साल पीछे। सन 1000 के आसपास। |
-| 21 | 1:35 | उस time North India का सबसे बड़ा prize था, Kannauj। |
-| 22 | 1:39 | सदियों तक तीन बड़ी ताक़तें Kannauj के लिए लड़ती रहीं। History की books इसे कहती हैं, triangular struggle। |
-| 23 | 1:46 | फिर 1018 में Ghazni से आया Mahmud। |
-| 24 | 1:49 | Mathura लूटा, Kannauj लूटा, और खज़ाना लेकर वापस चला गया। |
-| 25 | 1:54 | उसके बाद Gahadavala राजाओं ने Kannauj और Varanasi को फिर से संभाला। |
-| 26 | 1:58 | पर 1194 में, Chandawar की लड़ाई में, Muhammad Ghori ने राजा Jaichand को हरा दिया। |
-| 27 | 2:03 | और यहाँ से, ये पूरा इलाका Delhi के sultans के हाथ में चला गया। |
-| 28 | 2:10 | अगले दो सौ साल UP, Delhi Sultanate का हिस्सा रहा। |
-| 29 | 2:14 | पर 1394 में Jaunpur में एक अलग सल्तनत खड़ी हो गई। Sharqi Sultanate। |
-| 30 | 2:19 | Jaunpur इतना शानदार बना कि उसे कहा गया, Shiraz-e-Hind। |
-| 31 | 2:24 | वहाँ की Atala Masjid आज भी खड़ी है, 1408 से। |
-| 32 | 2:27 | इसी दौर में Varanasi में एक जुलाहा, दोहे लिख रहा था। Kabir। |
-| 33 | 2:32 | Kabir ने कहा, पोथी पढ़ि पढ़ि जग मुआ, पंडित भया न कोय। |
-| 34 | 2:36 | सीधी बात, no filter। बिल्कुल UP वाला style। |
-| 35 | 2:42 | 1526, Panipat। Babur जीता, और Mughal आ गए। |
-| 36 | 2:47 | और Mughals का असली power centre बना, Agra। |
-| 37 | 2:50 | Akbar ने Agra में लाल पत्थर का क़िला बनवाया। |
-| 38 | 2:53 | फिर Agra के पास एक पूरा नया शहर बसा दिया, Fatehpur Sikri। |
-| 39 | 2:57 | और Prayag में गंगा-यमुना के संगम पर एक क़िला बनवाया, और शहर का नाम पड़ा Ilahabad। |
-| 40 | 3:04 | उसी दौर में, 1574 में, Tulsidas ने Ramcharitmanas लिखनी शुरू की। Awadhi में, आम लोगों की भाषा में। |
-| 41 | 3:11 | आज भी उत्तर भारत के लाखों घरों में वही चौपाइयाँ गाई जाती हैं। |
-| 42 | 3:15 | फिर आए Shah Jahan। उनकी बेगम Mumtaz Mahal की मौत 1631 में हुई। |
-| 43 | 3:21 | और उनकी याद में Yamuna किनारे बना, Taj Mahal। |
-| 44 | 3:24 | करीब बीस साल लगे। आज दुनिया इसे सात अजूबों में गिनती है। |
-| 45 | 3:29 | पर Aurangzeb के बाद Mughal कमज़ोर हुए, और UP में नई ताक़तें उठीं। |
-| 46 | 3:36 | 1722 में Saadat Khan को Awadh का governor बनाया गया। |
-| 47 | 3:40 | धीरे-धीरे Awadh के Nawab, लगभग आज़ाद हो गए। |
-| 48 | 3:44 | पहले capital थी Faizabad। फिर 1775 में Nawab Asaf-ud-Daula, capital ले आए Lucknow। |
-| 49 | 3:52 | 1784 में भयंकर अकाल पड़ा। Nawab ने काम देने के लिए बनवाया, Bara Imambara। |
-| 50 | 3:57 | कहते हैं, दिन में लोग बनाते थे, और रात में दूसरे लोग उसे तोड़ते थे, ताकि काम चलता रहे। |
-| 51 | 4:03 | तभी से कहावत बनी, जिसको न दे मौला, उसको दे Asaf-ud-Daula। |
-| 52 | 4:08 | Lucknow की पहचान बनी तहज़ीब। पहले आप, पहले आप। |
-| 53 | 4:11 | कबाब, chikankari, kathak, thumri। सब इसी दरबार में फले-फूले। |
-| 54 | 4:16 | पर 1856 में British ने Awadh पर कब्ज़ा कर लिया, और आख़िरी Nawab Wajid Ali Shah को Calcutta भेज दिया। |
-| 55 | 4:24 | और ठीक एक साल बाद, सब फट पड़ा। |
-| 56 | 4:29 | 10 May 1857। Meerut। |
-| 57 | 4:32 | सिपाहियों ने बगावत कर दी। और आग पूरे UP में फैल गई। |
-| 58 | 4:36 | वैसे, Mangal Pandey भी UP के ही थे। Ballia के। |
-| 59 | 4:40 | Kanpur में Nana Sahib ने मोर्चा संभाला। |
-| 60 | 4:42 | Lucknow में Begum Hazrat Mahal ने अंग्रेज़ों को महीनों घेर कर रखा। |
-| 61 | 4:47 | और Jhansi में? Rani Lakshmibai। ख़ूब लड़ी मर्दानी, वो तो झाँसी वाली रानी थी। |
-| 62 | 4:52 | बगावत दबा दी गई। पर अब India सीधे British Crown के हाथ में था। |
-| 63 | 4:59 | British ने इलाकों को जोड़ा, और 1902 में नाम रखा, United Provinces of Agra and Oudh। |
-| 64 | 5:06 | short में, U.P.। नाम आज तक वही चल रहा है। |
-| 65 | 5:09 | Kanpur में mills लगीं, इतनी कि उसे Manchester of the East कहा जाने लगा। |
-| 66 | 5:14 | Allahabad बना politics का centre। Nehru family का घर, Anand Bhawan, यहीं था। |
-| 67 | 5:20 | 1922 में Gorakhpur के Chauri Chaura में हिंसा हुई, और Gandhi जी ने पूरा Non-Cooperation movement रोक दिया। |
-| 68 | 5:27 | 1925 में Kakori के पास, Bismil और Ashfaqulla ने British खज़ाने वाली train रोक ली। |
-| 69 | 5:34 | और 1931 में, Allahabad के Alfred Park में, Chandrashekhar Azad आख़िरी दम तक लड़े। |
-| 70 | 5:43 | 1947 में आज़ादी मिली। |
-| 71 | 5:45 | और 24 January 1950 को United Provinces का नया नाम हुआ, Uttar Pradesh। |
-| 72 | 5:51 | मज़े की बात देखो, short form वही रहा। U.P.! |
-| 73 | 5:55 | Capital बनी Lucknow, और पहले Chief Minister बने Govind Ballabh Pant। |
-| 74 | 6:00 | और Delhi की गद्दी का रास्ता? वो UP से होकर जाता है। |
-| 75 | 6:03 | अब तक नौ Prime Ministers, UP की seats से जीतकर Parliament पहुँचे हैं। |
-| 76 | 6:07 | फिर साल 2000 में, पहाड़ी इलाका अलग हुआ, और बना नया state, Uttarakhand। |
-| 77 | 6:16 | अब असली मज़ा। UP के शहर। हर शहर की अपनी एक पहचान है। |
-| 78 | 6:20 | Lucknow, capital। नवाबी अंदाज़, और Tunday के कबाब। |
-| 79 | 6:24 | Kanpur, industry का शहर। Leather और mills। |
-| 80 | 6:28 | Varanasi, दुनिया के सबसे पुराने ज़िंदा शहरों में से एक। Ghats, Ganga aarti, और Banarasi saree। |
-| 81 | 6:36 | Prayagraj, संगम और Kumbh का शहर। |
-| 82 | 6:39 | Agra, Taj Mahal, और Agra का पेठा। |
-| 83 | 6:43 | Ayodhya, भगवान राम की नगरी। |
-| 84 | 6:45 | Mathura और Vrindavan, Krishna की नगरी, और यहाँ की Holi तो world famous है। |
-| 85 | 6:50 | Kannauj, जहाँ से हमने कहानी शुरू की थी, आज India की perfume capital है। इत्र का शहर। |
-| 86 | 6:56 | Firozabad की चूड़ियाँ। इसे कहते हैं सुहाग नगरी। |
-| 87 | 7:00 | Moradabad का पीतल। पीतल नगरी। |
-| 88 | 7:03 | Aligarh के ताले, और Aligarh Muslim University। |
-| 89 | 7:06 | Meerut, cricket bats और sports goods। |
-| 90 | 7:09 | Bhadohi के carpets, जो पूरी दुनिया में जाते हैं। |
-| 91 | 7:13 | और Bareilly? अरे, वहीं तो झुमका गिरा था! |
-| 92 | 7:16 | Malihabad का दशहरी आम, Saharanpur की लकड़ी की नक्काशी। |
-| 93 | 7:20 | और Noida? दुनिया की सबसे बड़ी mobile phone factories में से एक यहीं है। |
-| 94 | 7:27 | तो ये है UP। एक हज़ार साल में Kannauj से Lucknow तक। |
-| 95 | 7:31 | Sultans आए, Mughals आए, Nawab आए, अंग्रेज़ आए। |
-| 96 | 7:35 | राजा बदले, नाम बदले, capital बदली, border भी बदले। |
-| 97 | 7:40 | पर गंगा? वो वैसे ही बहती रही। |
-| 98 | 7:42 | और UP भी, बस वैसे ही चलता रहा। अपने style में। |
-| 99 | 7:45 | अगले episode में, किस state की कहानी सुनना चाहोगे? Comment में बताओ। |
+| 2 | 0:05 | सरकारी आँकड़ों के हिसाब से, 45 दिन में करीब 66 करोड़ लोग आए। |
+| 3 | 0:11 | 66 करोड़, यार! ये तो America की आबादी का लगभग दोगुना है। |
+| 4 | 0:16 | और ये सब हुआ एक ही state में। Uttar Pradesh. |
+| 5 | 0:20 | अगर UP एक अलग देश होता, तो आबादी में दुनिया के top six में आता। |
+| 6 | 0:25 | करीब 24 करोड़ लोग। Brazil से भी ज़्यादा। |
+| 7 | 0:28 | तो चलो, आज समझते हैं, UP बना कैसे। पिछले एक हज़ार साल की कहानी, बिल्कुल सीधी भाषा में। |
+| 8 | 0:36 | पहले थोड़ी geography. Map देखो। |
+| 9 | 0:39 | UP का area है करीब 2 लाख 41 हज़ार square kilometre। India का चौथा सबसे बड़ा state। |
+| 10 | 0:46 | 75 districts, 18 divisions। |
+| 11 | 0:49 | ऊपर Nepal का border और Himalaya की तराई। |
+| 12 | 0:52 | नीचे Bundelkhand का पथरीला पठार। |
+| 13 | 0:55 | और बीच में? दुनिया की सबसे उपजाऊ ज़मीनों में से एक। गंगा-यमुना का दोआब। |
+| 14 | 1:01 | गंगा, यमुना, घाघरा, गोमती, सरयू, सब नदियाँ यहीं से होकर बहती हैं। |
+| 15 | 1:08 | और Prayagraj में गंगा और यमुना मिलती हैं। संगम। |
+| 16 | 1:13 | इसीलिए UP देश में सबसे ज़्यादा गेहूँ और गन्ना उगाता है। |
+| 17 | 1:17 | और UP के पड़ोस में? Delhi और आठ states, ऊपर से Nepal। |
+| 18 | 1:23 | अंदर भी अलग-अलग इलाके हैं। पश्चिमी UP, Braj, Rohilkhand, Awadh, Purvanchal, Bundelkhand। |
+| 19 | 1:30 | हर इलाके की बोली अलग, खाना अलग, अंदाज़ अलग। |
+| 20 | 1:35 | अब चलते हैं एक हज़ार साल पीछे। सन 1000 के आसपास। |
+| 21 | 1:41 | उस time North India का सबसे बड़ा prize था, Kannauj। |
+| 22 | 1:46 | सदियों तक तीन बड़ी ताक़तें Kannauj के लिए लड़ती रहीं। History की books इसे कहती हैं, triangular struggle। |
+| 23 | 1:54 | फिर 1018 में Ghazni से आया Mahmud। |
+| 24 | 1:58 | Mathura लूटा, Kannauj लूटा, और खज़ाना लेकर वापस चला गया। |
+| 25 | 2:02 | उसके बाद Gahadavala राजाओं ने Kannauj और Varanasi को फिर से संभाला। |
+| 26 | 2:07 | पर 1194 में, Chandawar की लड़ाई में, Muhammad Ghori ने राजा Jaichand को हरा दिया। |
+| 27 | 2:13 | और यहाँ से, ये पूरा इलाका Delhi के sultans के हाथ में चला गया। |
+| 28 | 2:18 | अगले दो सौ साल UP, Delhi Sultanate का हिस्सा रहा। |
+| 29 | 2:22 | पर 1394 में Jaunpur में एक अलग सल्तनत खड़ी हो गई। Sharqi Sultanate। |
+| 30 | 2:29 | Jaunpur इतना शानदार बना कि उसे कहा गया, Shiraz-e-Hind। |
+| 31 | 2:35 | वहाँ की Atala Masjid आज भी खड़ी है, 1408 से। |
+| 32 | 2:39 | इसी दौर में Varanasi में एक जुलाहा, दोहे लिख रहा था। Kabir। |
+| 33 | 2:44 | Kabir ने कहा, पोथी पढ़ि पढ़ि जग मुआ, पंडित भया न कोय। |
+| 34 | 2:50 | सीधी बात, no filter। बिल्कुल UP वाला style। |
+| 35 | 2:55 | 1526, Panipat। Babur जीता, और Mughal आ गए। |
+| 36 | 3:00 | और Mughals का असली power centre बना, Agra। |
+| 37 | 3:04 | Akbar ने Agra में लाल पत्थर का क़िला बनवाया। |
+| 38 | 3:07 | फिर Agra के पास एक पूरा नया शहर बसा दिया, Fatehpur Sikri। |
+| 39 | 3:13 | और Prayag में गंगा-यमुना के संगम पर एक क़िला बनवाया, और शहर का नाम पड़ा Ilahabad। |
+| 40 | 3:19 | उसी दौर में, 1574 में, Tulsidas ने Ramcharitmanas लिखनी शुरू की। Awadhi में, आम लोगों की भाषा में। |
+| 41 | 3:27 | आज भी उत्तर भारत के लाखों घरों में वही चौपाइयाँ गाई जाती हैं। |
+| 42 | 3:32 | फिर आए Shah Jahan। उनकी बेगम Mumtaz Mahal की मौत 1631 में हुई। |
+| 43 | 3:38 | और उनकी याद में Yamuna किनारे बना, Taj Mahal। |
+| 44 | 3:42 | करीब बीस साल लगे। आज दुनिया इसे सात अजूबों में गिनती है। |
+| 45 | 3:47 | पर Aurangzeb के बाद Mughal कमज़ोर हुए, और UP में नई ताक़तें उठीं। |
+| 46 | 3:52 | 1722 में Saadat Khan को Awadh का governor बनाया गया। |
+| 47 | 3:56 | धीरे-धीरे Awadh के Nawab, लगभग आज़ाद हो गए। |
+| 48 | 4:00 | पहले capital थी Faizabad। फिर 1775 में Nawab Asaf-ud-Daula, capital ले आए Lucknow। |
+| 49 | 4:08 | 1784 में भयंकर अकाल पड़ा। Nawab ने काम देने के लिए बनवाया, Bara Imambara। |
+| 50 | 4:16 | कहते हैं, दिन में लोग बनाते थे, और रात में दूसरे लोग उसे तोड़ते थे, ताकि काम चलता रहे। |
+| 51 | 4:23 | तभी से कहावत बनी, जिसको न दे मौला, उसको दे Asaf-ud-Daula। |
+| 52 | 4:28 | Lucknow की पहचान बनी तहज़ीब। पहले आप, पहले आप। |
+| 53 | 4:33 | कबाब, chikankari, kathak, thumri। सब इसी दरबार में फले-फूले। |
+| 54 | 4:38 | पर 1856 में British ने Awadh पर कब्ज़ा कर लिया, और आख़िरी Nawab Wajid Ali Shah को Calcutta भेज दिया। |
+| 55 | 4:46 | और ठीक एक साल बाद, सब फट पड़ा। |
+| 56 | 4:50 | 10 May 1857। Meerut। |
+| 57 | 4:54 | सिपाहियों ने बगावत कर दी। और आग पूरे UP में फैल गई। |
+| 58 | 4:58 | वैसे, Mangal Pandey भी UP के ही थे। Ballia के। |
+| 59 | 5:02 | Kanpur में Nana Sahib ने मोर्चा संभाला। |
+| 60 | 5:05 | Lucknow में Begum Hazrat Mahal ने अंग्रेज़ों को महीनों घेर कर रखा। |
+| 61 | 5:09 | और Jhansi में? Rani Lakshmibai। ख़ूब लड़ी मर्दानी, वो तो झाँसी वाली रानी थी। |
+| 62 | 5:16 | बगावत दबा दी गई। पर अब India सीधे British Crown के हाथ में था। |
+| 63 | 5:21 | British ने इलाकों को जोड़ा, और 1902 में नाम रखा, United Provinces of Agra and Oudh। |
+| 64 | 5:28 | short में, U.P.। नाम आज तक वही चल रहा है। |
+| 65 | 5:33 | Kanpur में mills लगीं, इतनी कि उसे Manchester of the East कहा जाने लगा। |
+| 66 | 5:39 | Allahabad बना politics का centre। Nehru family का घर, Anand Bhawan, यहीं था। |
+| 67 | 5:45 | 1922 में Gorakhpur के Chauri Chaura में हिंसा हुई, और Gandhi जी ने पूरा Non-Cooperation movement रोक दिया। |
+| 68 | 5:52 | 1925 में Kakori के पास, Bismil और Ashfaqulla ने British खज़ाने वाली train रोक ली। |
+| 69 | 5:59 | और 1931 में, Allahabad के Alfred Park में, Chandrashekhar Azad आख़िरी दम तक लड़े। |
+| 70 | 6:06 | 1947 में आज़ादी मिली। |
+| 71 | 6:09 | और 24 January 1950 को United Provinces का नया नाम हुआ, Uttar Pradesh। |
+| 72 | 6:16 | मज़े की बात देखो, short form वही रहा। U.P.! |
+| 73 | 6:19 | Capital बनी Lucknow, और पहले Chief Minister बने Govind Ballabh Pant। |
+| 74 | 6:24 | और Delhi की गद्दी का रास्ता? वो UP से होकर जाता है। |
+| 75 | 6:28 | अब तक नौ Prime Ministers, UP की seats से जीतकर Parliament पहुँचे हैं। |
+| 76 | 6:33 | फिर साल 2000 में, पहाड़ी इलाका अलग हुआ, और बना नया state, Uttarakhand। |
+| 77 | 6:39 | अब असली मज़ा। UP के शहर। हर शहर की अपनी एक पहचान है। |
+| 78 | 6:44 | Lucknow, capital। नवाबी अंदाज़, और Tunday के कबाब। |
+| 79 | 6:49 | Kanpur, industry का शहर। Leather और mills। |
+| 80 | 6:54 | Varanasi, दुनिया के सबसे पुराने ज़िंदा शहरों में से एक। Ghats, Ganga aarti, और Banarasi saree। |
+| 81 | 7:01 | Prayagraj, संगम और Kumbh का शहर। |
+| 82 | 7:04 | Agra, Taj Mahal, और Agra का पेठा। |
+| 83 | 7:07 | Ayodhya, भगवान राम की नगरी। |
+| 84 | 7:09 | Mathura और Vrindavan, Krishna की नगरी, और यहाँ की Holi तो world famous है। |
+| 85 | 7:15 | Kannauj, जहाँ से हमने कहानी शुरू की थी, आज India की perfume capital है। इत्र का शहर। |
+| 86 | 7:21 | Firozabad की चूड़ियाँ। इसे कहते हैं सुहाग नगरी। |
+| 87 | 7:25 | Moradabad का पीतल। पीतल नगरी। |
+| 88 | 7:28 | Aligarh के ताले, और Aligarh Muslim University। |
+| 89 | 7:31 | Meerut, cricket bats और sports goods। |
+| 90 | 7:34 | Bhadohi के carpets, जो पूरी दुनिया में जाते हैं। |
+| 91 | 7:38 | और Bareilly? अरे, वहीं तो झुमका गिरा था! |
+| 92 | 7:41 | Malihabad का दशहरी आम, Saharanpur की लकड़ी की नक्काशी। |
+| 93 | 7:45 | और Noida? दुनिया की सबसे बड़ी mobile phone factories में से एक यहीं है। |
+| 94 | 7:51 | तो ये है UP। एक हज़ार साल में Kannauj से Lucknow तक। |
+| 95 | 7:57 | Sultans आए, Mughals आए, Nawab आए, अंग्रेज़ आए। |
+| 96 | 8:01 | राजा बदले, नाम बदले, capital बदली, border भी बदले। |
+| 97 | 8:05 | पर गंगा? वो वैसे ही बहती रही। |
+| 98 | 8:08 | और UP भी, बस वैसे ही चलता रहा। अपने style में। |
+| 99 | 8:12 | अगले episode में, किस state की कहानी सुनना चाहोगे? Comment में बताओ। |
 
 ## 7. Shorts
 
-**Short 1 — UP के शहर और उनकी पहचान (~68 s).** The city montage (lines 77–93): Lucknow, Kanpur, Varanasi, Prayagraj, Agra, Ayodhya, Mathura-Vrindavan, Kannauj, Firozabad, Moradabad, Aligarh, Meerut, Bhadohi, Bareilly, Malihabad, Saharanpur, Noida. Film audio, continuous music.
+**Short 1 — UP के शहर और उनकी पहचान (~72 s).** The city montage (lines 77–93): Lucknow, Kanpur, Varanasi, Prayagraj, Agra, Ayodhya, Mathura-Vrindavan, Kannauj, Firozabad, Moradabad, Aligarh, Meerut, Bhadohi, Bareilly, Malihabad, Saharanpur, Noida. Film audio, continuous music.
 
-**Short 2 — UP के 1000 साल, 60 सेकंड में (~65 s).** Lines 21, 23, 26, 35, 43, 48, 56, 61, 63, 71, 72, 76, 97, 98: Kannauj → Mahmud 1018 → 1194 → Panipat 1526 → Taj → Lucknow 1775 → Meerut 1857 → Jhansi → United Provinces 1902 → Uttar Pradesh 1950 → U.P. = U.P. → Uttarakhand 2000 → “पर गंगा…”. Narration re-cut over a continuous score.
+**Short 2 — UP के 1000 साल, 60 सेकंड में (~74 s).** Lines 21, 23, 26, 35, 43, 48, 56, 61, 63, 71, 72, 76, 97, 98: Kannauj → Mahmud 1018 → 1194 → Panipat 1526 → Taj → Lucknow 1775 → Meerut 1857 → Jhansi → United Provinces 1902 → Uttar Pradesh 1950 → U.P. = U.P. → Uttarakhand 2000 → “पर गंगा…”. Narration re-cut over a continuous score.
 
 Layout for both: title on top, the film's picture (cropped above its captions) in the middle on a blurred copy of itself, large Hindi captions below, credit line at the foot. Built by `tools/make_short.py`.
 
@@ -184,15 +185,15 @@ Kannauj की लड़ाई से लेकर Delhi Sultanate, Jaunpur, Mug
 
 0:00 Cold open — Maha Kumbh 2025, UP in numbers
 0:34 Chapter 1 · भूगोल (geography, rivers, sangam)
-1:28 Chapter 2 · Kannauj की लड़ाई (1000–1194)
-2:07 Chapter 3 · सल्तनत (1194–1526)
-2:40 Chapter 4 · Mughal (1526–1720)
-3:33 Chapter 5 · Awadh के Nawab (1722–1856)
-4:26 Chapter 6 · 1857
-4:56 Chapter 7 · United Provinces (1902–1947)
-5:40 Chapter 8 · Uttar Pradesh (1947–आज)
-6:13 Chapter 9 · UP के शहर
-7:24 अंत — गंगा बहती रही
+1:34 Chapter 2 · Kannauj की लड़ाई (1000–1194)
+2:18 Chapter 3 · सल्तनत (1194–1526)
+2:54 Chapter 4 · Mughal (1526–1720)
+3:51 Chapter 5 · Awadh के Nawab (1722–1856)
+4:49 Chapter 6 · 1857
+5:20 Chapter 7 · United Provinces (1902–1947)
+6:06 Chapter 8 · Uttar Pradesh (1947–आज)
+6:38 Chapter 9 · UP के शहर
+7:51 अंत — गंगा बहती रही
 
 अगला episode किस state पर? Comment में बताओ 👇
 
@@ -230,7 +231,7 @@ See `up_ep2/CREDITS.md`.
 ```bash
 cd up_ep2/hf
 node ~/.claude/skills/hyperframes/scripts/plugin-cli.mjs render -o ../out/ep2_video.mp4 --quality delivery --fps 30 .
-cd .. && python3 tools/mix_audio.py --music <EP1 score extended to 479 s> --cues audio/cues.json --t1 479 \
+cd .. && python3 tools/mix_audio.py --music <EP1 score extended to 504.6 s> --cues audio/cues.json --t1 504.6 \
         --out audio/ep2_mix.wav --music-db -23 --duck-db -10
 ffmpeg -i out/ep2_video.mp4 -i audio/ep2_mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k out/ep2_uttar_pradesh_1080p.mp4
 python3 tools/make_short.py cities  out/ep2_uttar_pradesh_1080p.mp4 out/ep2_short_cities_9x16.mp4

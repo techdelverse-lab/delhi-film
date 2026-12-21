@@ -1,6 +1,7 @@
 // EP2 beats for lines 16-99 (69 s → end). Loaded after the main script: uses tl, el, $, P, M, label, VB.
 (() => {
-const WD = window.WORDS || [];
+const WD = window.WORDS_V1 || window.WORDS || [];
+window.__chapNew = window.__chapNew || []; window.__late = window.__late || [];
 const W = (id, sub, fb) => { const w = WD.find(x => String(x.id) === String(id) && x.w.includes(sub)); return w ? w.t : fb; };
 const phL = $('phL'), txL = $('txL');
 
@@ -113,10 +114,13 @@ chip('बोली अलग · खाना अलग · अंदाज़ अ
 
 // ---------- chapter cards ----------
 function chapter(n, k, h, t, d = 2.6) {
-  const c = div('chapc', `<div class="k">CHAPTER ${n}</div><div class="h">${h}</div><div class="s">${k}</div>`, 'position:absolute;inset:0');
-  tl.fromTo(c, {autoAlpha: 0}, {autoAlpha: 1, duration: .35, immediateRender: false}, t);
-  tl.fromTo(c.querySelector('.h'), {scale: 1.12, opacity: 0}, {scale: 1, opacity: 1, duration: .9, ease: 'power3.out', immediateRender: false}, t + .1);
-  tl.to(c, {autoAlpha: 0, duration: .4}, t + d);
+  // card plays on the overlay timeline in new time, over the start of the next line: no pause in the narration
+  const c = div('chapc', `<div class="k">CHAPTER ${n}</div><div class="h">${h}</div><div class="s">${k}</div>`, 'position:absolute;inset:0;z-index:5');
+  window.__late.push((T, f) => { const a = f(t) - .15, D = 2.1;
+    T.fromTo(c, {autoAlpha: 0}, {autoAlpha: 1, duration: .25, immediateRender: false}, a);
+    T.fromTo(c.querySelector('.h'), {scale: 1.12, opacity: 0}, {scale: 1, opacity: 1, duration: .7, ease: 'power3.out', immediateRender: false}, a + .05);
+    T.to(c, {autoAlpha: 0, duration: .35}, a + D);
+    window.__chapNew.push([a, a + D + .35]); });
 }
 chapter(2, '1000 – 1194', 'Kannauj की लड़ाई', 88.1, 3.0);
 // ========== 20 rewind to 1000 (91.1) ==========
@@ -537,15 +541,36 @@ mapOut(466.6);
 tl.to('#root', {opacity: 0, duration: 1.4}, 477.4);
 tl.set({}, {}, 479);
 
+
+// ---------- re-time: old (v1 voice) timeline -> new voice timeline ----------
+{
+  const O = window.TIMING_V1, N = window.TIMING, OLD_END = 479, NEW_END = 504.6;
+  const nb = new Map(N.map(s => [s.id, s]));
+  const pts = [[0, 0]];
+  O.forEach(o => { const n = nb.get(o.id); if (n) { pts.push([o.start, n.start]); pts.push([o.end, n.end]); } });
+  pts.push([OLD_END, NEW_END]); pts.sort((a, b) => a[0] - b[0]);
+  const lerp = (P, x, i, j) => { if (x <= P[0][i]) return P[0][j] + (x - P[0][i]); for (let q = 1; q < P.length; q++) if (x <= P[q][i]) { const [a, b] = [P[q - 1], P[q]]; const d = b[i] - a[i]; return d <= 1e-6 ? b[j] : a[j] + (x - a[i]) / d * (b[j] - a[j]); } const L = P[P.length - 1]; return L[j] + (x - L[i]); };
+  const f = x => lerp(pts, x, 0, 1), finv = x => lerp(pts, x, 1, 0);
+  window.__f = f; window.__finv = finv;
+  tl.getChildren(false, true, true).forEach(c => {
+    const s = c.startTime(), D = c.totalDuration(), ns = f(s);
+    if (D > 0) { const nd = f(s + D) - ns; if (nd > 0.02) c.timeScale(c.timeScale() * D / nd); }
+    c.startTime(ns);
+  });
+  const T = gsap.timeline();
+  window.__late.forEach(fn => fn(T, f));
+  tl.add(T, 0);
+  tl.set({}, {}, NEW_END);
+}
 // year badge + counters (called from frame())
 const YEARS = [[91.1, 'सन ~1000'], [106.1, 'सन 1018'], [114.0, 'सन ~1090'], [118.1, 'सन 1194'], [130.6, '1200s'], [134.0, 'सन 1394'], [144.0, 'सन 1408'], [147.7, '1400s'],
   [163.0, 'सन 1526'], [170.8, '1560s'], [173.7, 'सन 1571'], [184.2, 'सन 1574'], [195.9, 'सन 1631'], [209.1, '1700s'], [216.8, 'सन 1722'], [224.4, 'सन 1775'], [232.0, 'सन 1784'],
   [248.1, '1800s'], [256.9, 'सन 1856'], [269.4, 'सन 1857'], [292.9, 'सन 1858'], [299.9, 'सन 1902'], [310.0, '1900s'], [320.8, 'सन 1922'], [327.8, 'सन 1925'], [334.2, 'सन 1931'],
   [343.4, 'सन 1947'], [345.7, 'सन 1950'], [368.0, 'सन 2000'], [373.3, null]];
 const yb = $('yr'), rew = $('rewv'), pmv = $('pmv');
-window.__extraFrame = t => {
+window.__extraFrame = (t, tn = t) => {
   let y = null; for (const [a, s] of YEARS) if (t >= a) y = s;
-  const chap = [[88.1, 91.1], [127.6, 130.4], [160.0, 162.8], [213.8, 216.6], [266.4, 269.2], [296.9, 299.8], [340.4, 343.3], [373.3, 376.2], [91.0, 95.3], [345.6, 355.2], [363.4, 367.8], [292.9, 296.9]].some(([a, b]) => t >= a && t <= b);
+  const chap = [[91.0, 95.3], [345.6, 355.2], [363.4, 367.8], [292.9, 296.9]].some(([a, b]) => t >= a && t <= b) || window.__chapNew.some(([a, b]) => tn >= a && tn <= b);
   if (y && !chap) { if (yb.textContent !== y) yb.textContent = y; yb.style.opacity = 1; } else yb.style.opacity = 0;
   const k = Math.min(1, Math.max(0, (t - 91.6) / 2.6)); rew.textContent = Math.round(2025 - 1025 * (1 - Math.pow(1 - k, 2.2)));
   const k2 = Math.min(1, Math.max(0, (t - 363.8) / 1.2)); pmv.textContent = Math.round(9 * k2);

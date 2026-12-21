@@ -1,0 +1,777 @@
+{
+ "title": "UP — 1000 साल की कहानी (EP 2)",
+ "takes": [
+  {
+   "take": "T01_cold_open",
+   "lines": [
+    {
+     "id": 1,
+     "text": "2025, Prayagraj. Maha Kumbh.",
+     "spoken": "दो हज़ार पच्चीस, Prayagraj. Maha Kumbh.",
+     "hero": "sangam crowd photo",
+     "typed": "MAHA KUMBH 2025"
+    },
+    {
+     "id": 2,
+     "text": "सरकारी आँकड़ों के हिसाब से, 45 दिन में करीब 66 करोड़ लोग आए।",
+     "spoken": "सरकारी आँकड़ों के हिसाब से, पैंतालीस दिन में करीब छियासठ करोड़ लोग आए।",
+     "hero": "66 crore counter",
+     "typed": "66 CRORE"
+    },
+    {
+     "id": 3,
+     "text": "66 करोड़, यार! ये तो America की आबादी का लगभग दोगुना है।",
+     "spoken": "छियासठ करोड़, यार! ये तो America की आबादी का लगभग दोगुना है।",
+     "hero": "3D bars: Kumbh vs USA",
+     "typed": ""
+    },
+    {
+     "id": 4,
+     "text": "और ये सब हुआ एक ही state में। Uttar Pradesh.",
+     "spoken": "और ये सब हुआ एक ही state में। Uttar Pradesh.",
+     "hero": "UP map rises in 3D",
+     "typed": "UTTAR PRADESH"
+    },
+    {
+     "id": 5,
+     "text": "अगर UP एक अलग देश होता, तो आबादी में दुनिया के top six में आता।",
+     "spoken": "अगर UP एक अलग देश होता, तो आबादी में दुनिया के top six में आता।",
+     "hero": "3D population bars",
+     "typed": "24 CRORE"
+    },
+    {
+     "id": 6,
+     "text": "करीब 24 करोड़ लोग। Brazil से भी ज़्यादा।",
+     "spoken": "करीब चौबीस करोड़ लोग। Brazil से भी ज़्यादा।",
+     "hero": "bars",
+     "typed": ""
+    },
+    {
+     "id": 7,
+     "text": "तो चलो, आज समझते हैं, UP बना कैसे। पिछले एक हज़ार साल की कहानी, बिल्कुल सीधी भाषा में।",
+     "spoken": "तो चलो, आज समझते हैं, UP बना कैसे। पिछले एक हज़ार साल की कहानी, बिल्कुल सीधी भाषा में।",
+     "hero": "title EP 2",
+     "typed": "EP 2 · UTTAR PRADESH"
+    }
+   ]
+  },
+  {
+   "take": "T02_geography",
+   "lines": [
+    {
+     "id": 8,
+     "text": "पहले थोड़ी geography. Map देखो।",
+     "spoken": "पहले थोड़ी geography. Map देखो।",
+     "hero": "UP 3D map",
+     "typed": ""
+    },
+    {
+     "id": 9,
+     "text": "UP का area है करीब 2 लाख 41 हज़ार square kilometre। India का चौथा सबसे बड़ा state।",
+     "spoken": "UP का area है करीब दो लाख इकतालीस हज़ार square kilometre। India का चौथा सबसे बड़ा state।",
+     "hero": "area number",
+     "typed": "2,40,928 KM²"
+    },
+    {
+     "id": 10,
+     "text": "75 districts, 18 divisions।",
+     "spoken": "पचहत्तर districts, अठारह divisions।",
+     "hero": "district grid",
+     "typed": "75 DISTRICTS"
+    },
+    {
+     "id": 11,
+     "text": "ऊपर Nepal का border और Himalaya की तराई।",
+     "spoken": "ऊपर Nepal का border और Himalaya की तराई।",
+     "hero": "north edge, Nepal",
+     "typed": "NEPAL · TERAI"
+    },
+    {
+     "id": 12,
+     "text": "नीचे Bundelkhand का पथरीला पठार।",
+     "spoken": "नीचे Bundelkhand का पथरीला पठार।",
+     "hero": "south, Bundelkhand raised plateau",
+     "typed": "BUNDELKHAND"
+    },
+    {
+     "id": 13,
+     "text": "और बीच में? दुनिया की सबसे उपजाऊ ज़मीनों में से एक। गंगा-यमुना का दोआब।",
+     "spoken": "और बीच में? दुनिया की सबसे उपजाऊ ज़मीनों में से एक। गंगा-यमुना का दोआब।",
+     "hero": "doab glows",
+     "typed": "GANGA-YAMUNA DOAB"
+    },
+    {
+     "id": 14,
+     "text": "गंगा, यमुना, घाघरा, गोमती, सरयू, सब नदियाँ यहीं से होकर बहती हैं।",
+     "spoken": "गंगा, यमुना, घाघरा, गोमती, सरयू, सब नदियाँ यहीं से होकर बहती हैं।",
+     "hero": "rivers draw on, glowing",
+     "typed": ""
+    },
+    {
+     "id": 15,
+     "text": "और Prayagraj में गंगा और यमुना मिलती हैं। संगम।",
+     "spoken": "और Prayagraj में गंगा और यमुना मिलती हैं। संगम।",
+     "hero": "sangam point",
+     "typed": "SANGAM"
+    },
+    {
+     "id": 16,
+     "text": "इसीलिए UP देश में सबसे ज़्यादा गेहूँ और गन्ना उगाता है।",
+     "spoken": "इसीलिए UP देश में सबसे ज़्यादा गेहूँ और गन्ना उगाता है।",
+     "hero": "wheat & sugarcane icons",
+     "typed": "NO. 1 · WHEAT · SUGARCANE"
+    },
+    {
+     "id": 17,
+     "text": "और UP के पड़ोस में? Delhi और आठ states, ऊपर से Nepal।",
+     "spoken": "और UP के पड़ोस में? Delhi और आठ states, ऊपर से Nepal।",
+     "hero": "neighbours light up",
+     "typed": "8 STATES + DELHI + NEPAL"
+    },
+    {
+     "id": 18,
+     "text": "अंदर भी अलग-अलग इलाके हैं। पश्चिमी UP, Braj, Rohilkhand, Awadh, Purvanchal, Bundelkhand।",
+     "spoken": "अंदर भी अलग-अलग इलाके हैं। पश्चिमी UP, Braj, Rohilkhand, Awadh, Purvanchal, Bundelkhand।",
+     "hero": "region names",
+     "typed": ""
+    },
+    {
+     "id": 19,
+     "text": "हर इलाके की बोली अलग, खाना अलग, अंदाज़ अलग।",
+     "spoken": "हर इलाके की बोली अलग, खाना अलग, अंदाज़ अलग।",
+     "hero": "",
+     "typed": ""
+    }
+   ]
+  },
+  {
+   "take": "T03_kannauj",
+   "lines": [
+    {
+     "id": 20,
+     "text": "अब चलते हैं एक हज़ार साल पीछे। सन 1000 के आसपास।",
+     "spoken": "अब चलते हैं एक हज़ार साल पीछे। सन एक हज़ार के आसपास।",
+     "hero": "timeline 1000",
+     "typed": "1000 AD"
+    },
+    {
+     "id": 21,
+     "text": "उस time North India का सबसे बड़ा prize था, Kannauj।",
+     "spoken": "उस time North India का सबसे बड़ा prize था, Kannauj।",
+     "hero": "Kannauj pin",
+     "typed": "KANNAUJ"
+    },
+    {
+     "id": 22,
+     "text": "सदियों तक तीन बड़ी ताक़तें Kannauj के लिए लड़ती रहीं। History की books इसे कहती हैं, triangular struggle।",
+     "spoken": "सदियों तक तीन बड़ी ताक़तें Kannauj के लिए लड़ती रहीं। History की books इसे कहती हैं, triangular struggle।",
+     "hero": "3 arrows converge",
+     "typed": "TRIANGULAR STRUGGLE"
+    },
+    {
+     "id": 23,
+     "text": "फिर 1018 में Ghazni से आया Mahmud।",
+     "spoken": "फिर एक हज़ार अठारह में Ghazni से आया Mahmud।",
+     "hero": "route Ghazni → Mathura",
+     "typed": "MAHMUD OF GHAZNI · 1018"
+    },
+    {
+     "id": 24,
+     "text": "Mathura लूटा, Kannauj लूटा, और खज़ाना लेकर वापस चला गया।",
+     "spoken": "Mathura लूटा, Kannauj लूटा, और खज़ाना लेकर वापस चला गया।",
+     "hero": "route",
+     "typed": "LOOTED"
+    },
+    {
+     "id": 25,
+     "text": "उसके बाद Gahadavala राजाओं ने Kannauj और Varanasi को फिर से संभाला।",
+     "spoken": "उसके बाद Gahadavala राजाओं ने Kannauj और Varanasi को फिर से संभाला।",
+     "hero": "Varanasi pin",
+     "typed": "GAHADAVALAS"
+    },
+    {
+     "id": 26,
+     "text": "पर 1194 में, Chandawar की लड़ाई में, Muhammad Ghori ने राजा Jaichand को हरा दिया।",
+     "spoken": "पर ग्यारह सौ चौरानवे में, Chandawar की लड़ाई में, Muhammad Ghori ने राजा Jaichand को हरा दिया।",
+     "hero": "battle marker",
+     "typed": "CHANDAWAR · 1194"
+    },
+    {
+     "id": 27,
+     "text": "और यहाँ से, ये पूरा इलाका Delhi के sultans के हाथ में चला गया।",
+     "spoken": "और यहाँ से, ये पूरा इलाका Delhi के sultans के हाथ में चला गया।",
+     "hero": "Delhi → UP arrow",
+     "typed": ""
+    }
+   ]
+  },
+  {
+   "take": "T04_sultanate",
+   "lines": [
+    {
+     "id": 28,
+     "text": "अगले दो सौ साल UP, Delhi Sultanate का हिस्सा रहा।",
+     "spoken": "अगले दो सौ साल UP, Delhi Sultanate का हिस्सा रहा।",
+     "hero": "",
+     "typed": "DELHI SULTANATE"
+    },
+    {
+     "id": 29,
+     "text": "पर 1394 में Jaunpur में एक अलग सल्तनत खड़ी हो गई। Sharqi Sultanate।",
+     "spoken": "पर तेरह सौ चौरानवे में Jaunpur में एक अलग सल्तनत खड़ी हो गई। Sharqi Sultanate।",
+     "hero": "Jaunpur pin",
+     "typed": "JAUNPUR · 1394"
+    },
+    {
+     "id": 30,
+     "text": "Jaunpur इतना शानदार बना कि उसे कहा गया, Shiraz-e-Hind।",
+     "spoken": "Jaunpur इतना शानदार बना कि उसे कहा गया, Shiraz-e-Hind।",
+     "hero": "Atala Masjid photo",
+     "typed": "SHIRAZ-E-HIND"
+    },
+    {
+     "id": 31,
+     "text": "वहाँ की Atala Masjid आज भी खड़ी है, 1408 से।",
+     "spoken": "वहाँ की Atala Masjid आज भी खड़ी है, चौदह सौ आठ से।",
+     "hero": "photo",
+     "typed": "ATALA MASJID · 1408"
+    },
+    {
+     "id": 32,
+     "text": "इसी दौर में Varanasi में एक जुलाहा, दोहे लिख रहा था। Kabir।",
+     "spoken": "इसी दौर में Varanasi में एक जुलाहा, दोहे लिख रहा था। Kabir।",
+     "hero": "Kabir painting",
+     "typed": "KABIR"
+    },
+    {
+     "id": 33,
+     "text": "Kabir ने कहा, पोथी पढ़ि पढ़ि जग मुआ, पंडित भया न कोय।",
+     "spoken": "Kabir ने कहा, पोथी पढ़ि पढ़ि जग मुआ, पंडित भया न कोय।",
+     "hero": "quote card",
+     "typed": ""
+    },
+    {
+     "id": 34,
+     "text": "सीधी बात, no filter। बिल्कुल UP वाला style।",
+     "spoken": "सीधी बात, no filter। बिल्कुल UP वाला style।",
+     "hero": "",
+     "typed": ""
+    }
+   ]
+  },
+  {
+   "take": "T05_mughals",
+   "lines": [
+    {
+     "id": 35,
+     "text": "1526, Panipat। Babur जीता, और Mughal आ गए।",
+     "spoken": "पंद्रह सौ छब्बीस, Panipat। Babur जीता, और Mughal आ गए।",
+     "hero": "Babur painting",
+     "typed": "1526 · MUGHALS"
+    },
+    {
+     "id": 36,
+     "text": "और Mughals का असली power centre बना, Agra।",
+     "spoken": "और Mughals का असली power centre बना, Agra।",
+     "hero": "Agra pin",
+     "typed": "AGRA"
+    },
+    {
+     "id": 37,
+     "text": "Akbar ने Agra में लाल पत्थर का क़िला बनवाया।",
+     "spoken": "Akbar ने Agra में लाल पत्थर का क़िला बनवाया।",
+     "hero": "Agra Fort photo",
+     "typed": "AGRA FORT"
+    },
+    {
+     "id": 38,
+     "text": "फिर Agra के पास एक पूरा नया शहर बसा दिया, Fatehpur Sikri।",
+     "spoken": "फिर Agra के पास एक पूरा नया शहर बसा दिया, Fatehpur Sikri।",
+     "hero": "Fatehpur Sikri photo",
+     "typed": "FATEHPUR SIKRI"
+    },
+    {
+     "id": 39,
+     "text": "और Prayag में गंगा-यमुना के संगम पर एक क़िला बनवाया, और शहर का नाम पड़ा Ilahabad।",
+     "spoken": "और Prayag में गंगा-यमुना के संगम पर एक क़िला बनवाया, और शहर का नाम पड़ा Ilahabad।",
+     "hero": "Allahabad fort",
+     "typed": "ILAHABAD · 1583"
+    },
+    {
+     "id": 40,
+     "text": "उसी दौर में, 1574 में, Tulsidas ने Ramcharitmanas लिखनी शुरू की। Awadhi में, आम लोगों की भाषा में।",
+     "spoken": "उसी दौर में, पंद्रह सौ चौहत्तर में, Tulsidas ने Ramcharitmanas लिखनी शुरू की। Awadhi में, आम लोगों की भाषा में।",
+     "hero": "manuscript",
+     "typed": "RAMCHARITMANAS"
+    },
+    {
+     "id": 41,
+     "text": "आज भी उत्तर भारत के लाखों घरों में वही चौपाइयाँ गाई जाती हैं।",
+     "spoken": "आज भी उत्तर भारत के लाखों घरों में वही चौपाइयाँ गाई जाती हैं।",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 42,
+     "text": "फिर आए Shah Jahan। उनकी बेगम Mumtaz Mahal की मौत 1631 में हुई।",
+     "spoken": "फिर आए Shah Jahan। उनकी बेगम Mumtaz Mahal की मौत सोलह सौ इकतीस में हुई।",
+     "hero": "Shah Jahan painting",
+     "typed": ""
+    },
+    {
+     "id": 43,
+     "text": "और उनकी याद में Yamuna किनारे बना, Taj Mahal।",
+     "spoken": "और उनकी याद में Yamuna किनारे बना, Taj Mahal।",
+     "hero": "Taj Mahal photo, 3D reveal",
+     "typed": "TAJ MAHAL"
+    },
+    {
+     "id": 44,
+     "text": "करीब बीस साल लगे। आज दुनिया इसे सात अजूबों में गिनती है।",
+     "spoken": "करीब बीस साल लगे। आज दुनिया इसे सात अजूबों में गिनती है।",
+     "hero": "",
+     "typed": "NEW 7 WONDERS"
+    },
+    {
+     "id": 45,
+     "text": "पर Aurangzeb के बाद Mughal कमज़ोर हुए, और UP में नई ताक़तें उठीं।",
+     "spoken": "पर Aurangzeb के बाद Mughal कमज़ोर हुए, और UP में नई ताक़तें उठीं।",
+     "hero": "",
+     "typed": ""
+    }
+   ]
+  },
+  {
+   "take": "T06_awadh",
+   "lines": [
+    {
+     "id": 46,
+     "text": "1722 में Saadat Khan को Awadh का governor बनाया गया।",
+     "spoken": "सत्रह सौ बाईस में Saadat Khan को Awadh का governor बनाया गया।",
+     "hero": "Awadh region glows",
+     "typed": "AWADH · 1722"
+    },
+    {
+     "id": 47,
+     "text": "धीरे-धीरे Awadh के Nawab, लगभग आज़ाद हो गए।",
+     "spoken": "धीरे-धीरे Awadh के Nawab, लगभग आज़ाद हो गए।",
+     "hero": "",
+     "typed": "NAWABS OF AWADH"
+    },
+    {
+     "id": 48,
+     "text": "पहले capital थी Faizabad। फिर 1775 में Nawab Asaf-ud-Daula, capital ले आए Lucknow।",
+     "spoken": "पहले capital थी Faizabad। फिर सत्रह सौ पचहत्तर में Nawab Asaf-ud-Daula, capital ले आए Lucknow।",
+     "hero": "route Faizabad → Lucknow",
+     "typed": "LUCKNOW · 1775"
+    },
+    {
+     "id": 49,
+     "text": "1784 में भयंकर अकाल पड़ा। Nawab ने काम देने के लिए बनवाया, Bara Imambara।",
+     "spoken": "सत्रह सौ चौरासी में भयंकर अकाल पड़ा। Nawab ने काम देने के लिए बनवाया, Bara Imambara।",
+     "hero": "Bara Imambara photo",
+     "typed": "BARA IMAMBARA · 1784"
+    },
+    {
+     "id": 50,
+     "text": "कहते हैं, दिन में लोग बनाते थे, और रात में दूसरे लोग उसे तोड़ते थे, ताकि काम चलता रहे।",
+     "spoken": "कहते हैं, दिन में लोग बनाते थे, और रात में दूसरे लोग उसे तोड़ते थे, ताकि काम चलता रहे।",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 51,
+     "text": "तभी से कहावत बनी, जिसको न दे मौला, उसको दे Asaf-ud-Daula।",
+     "spoken": "तभी से कहावत बनी, जिसको न दे मौला, उसको दे Asaf-ud-Daula।",
+     "hero": "quote card",
+     "typed": ""
+    },
+    {
+     "id": 52,
+     "text": "Lucknow की पहचान बनी तहज़ीब। पहले आप, पहले आप।",
+     "spoken": "Lucknow की पहचान बनी तहज़ीब। पहले आप, पहले आप।",
+     "hero": "Lucknow card",
+     "typed": "TEHZEEB"
+    },
+    {
+     "id": 53,
+     "text": "कबाब, chikankari, kathak, thumri। सब इसी दरबार में फले-फूले।",
+     "spoken": "कबाब, chikankari, kathak, thumri। सब इसी दरबार में फले-फूले।",
+     "hero": "colour icons",
+     "typed": ""
+    },
+    {
+     "id": 54,
+     "text": "पर 1856 में British ने Awadh पर कब्ज़ा कर लिया, और आख़िरी Nawab Wajid Ali Shah को Calcutta भेज दिया।",
+     "spoken": "पर अठारह सौ छप्पन में British ने Awadh पर कब्ज़ा कर लिया, और आख़िरी Nawab Wajid Ali Shah को Calcutta भेज दिया।",
+     "hero": "Wajid Ali Shah",
+     "typed": "1856 · ANNEXED"
+    },
+    {
+     "id": 55,
+     "text": "और ठीक एक साल बाद, सब फट पड़ा।",
+     "spoken": "और ठीक एक साल बाद, सब फट पड़ा।",
+     "hero": "",
+     "typed": ""
+    }
+   ]
+  },
+  {
+   "take": "T07_1857",
+   "lines": [
+    {
+     "id": 56,
+     "text": "10 May 1857। Meerut।",
+     "spoken": "दस May, अठारह सौ सत्तावन। Meerut।",
+     "hero": "Meerut pin, flash",
+     "typed": "MEERUT · 10 MAY 1857"
+    },
+    {
+     "id": 57,
+     "text": "सिपाहियों ने बगावत कर दी। और आग पूरे UP में फैल गई।",
+     "spoken": "सिपाहियों ने बगावत कर दी। और आग पूरे UP में फैल गई।",
+     "hero": "fire spreads across map",
+     "typed": "1857"
+    },
+    {
+     "id": 58,
+     "text": "वैसे, Mangal Pandey भी UP के ही थे। Ballia के।",
+     "spoken": "वैसे, Mangal Pandey भी UP के ही थे। Ballia के।",
+     "hero": "Ballia pin",
+     "typed": "MANGAL PANDEY · BALLIA"
+    },
+    {
+     "id": 59,
+     "text": "Kanpur में Nana Sahib ने मोर्चा संभाला।",
+     "spoken": "Kanpur में Nana Sahib ने मोर्चा संभाला।",
+     "hero": "Kanpur pin",
+     "typed": "KANPUR"
+    },
+    {
+     "id": 60,
+     "text": "Lucknow में Begum Hazrat Mahal ने अंग्रेज़ों को महीनों घेर कर रखा।",
+     "spoken": "Lucknow में Begum Hazrat Mahal ने अंग्रेज़ों को महीनों घेर कर रखा।",
+     "hero": "Residency photo",
+     "typed": "LUCKNOW SIEGE"
+    },
+    {
+     "id": 61,
+     "text": "और Jhansi में? Rani Lakshmibai। ख़ूब लड़ी मर्दानी, वो तो झाँसी वाली रानी थी।",
+     "spoken": "और Jhansi में? Rani Lakshmibai। ख़ूब लड़ी मर्दानी, वो तो झाँसी वाली रानी थी।",
+     "hero": "Jhansi pin",
+     "typed": "JHANSI"
+    },
+    {
+     "id": 62,
+     "text": "बगावत दबा दी गई। पर अब India सीधे British Crown के हाथ में था।",
+     "spoken": "बगावत दबा दी गई। पर अब India सीधे British Crown के हाथ में था।",
+     "hero": "",
+     "typed": "BRITISH CROWN · 1858"
+    }
+   ]
+  },
+  {
+   "take": "T08_british",
+   "lines": [
+    {
+     "id": 63,
+     "text": "British ने इलाकों को जोड़ा, और 1902 में नाम रखा, United Provinces of Agra and Oudh।",
+     "spoken": "British ने इलाकों को जोड़ा, और उन्नीस सौ दो में नाम रखा, United Provinces of Agra and Oudh।",
+     "hero": "map label",
+     "typed": "UNITED PROVINCES · 1902"
+    },
+    {
+     "id": 64,
+     "text": "short में, U.P.। नाम आज तक वही चल रहा है।",
+     "spoken": "short में, U.P.। नाम आज तक वही चल रहा है।",
+     "hero": "",
+     "typed": "U.P."
+    },
+    {
+     "id": 65,
+     "text": "Kanpur में mills लगीं, इतनी कि उसे Manchester of the East कहा जाने लगा।",
+     "spoken": "Kanpur में mills लगीं, इतनी कि उसे Manchester of the East कहा जाने लगा।",
+     "hero": "Kanpur factory",
+     "typed": "MANCHESTER OF THE EAST"
+    },
+    {
+     "id": 66,
+     "text": "Allahabad बना politics का centre। Nehru family का घर, Anand Bhawan, यहीं था।",
+     "spoken": "Allahabad बना politics का centre। Nehru family का घर, Anand Bhawan, यहीं था।",
+     "hero": "Anand Bhawan",
+     "typed": "ANAND BHAWAN"
+    },
+    {
+     "id": 67,
+     "text": "1922 में Gorakhpur के Chauri Chaura में हिंसा हुई, और Gandhi जी ने पूरा Non-Cooperation movement रोक दिया।",
+     "spoken": "उन्नीस सौ बाईस में Gorakhpur के Chauri Chaura में हिंसा हुई, और Gandhi जी ने पूरा Non-Cooperation movement रोक दिया।",
+     "hero": "Chauri Chaura pin",
+     "typed": "CHAURI CHAURA · 1922"
+    },
+    {
+     "id": 68,
+     "text": "1925 में Kakori के पास, Bismil और Ashfaqulla ने British खज़ाने वाली train रोक ली।",
+     "spoken": "उन्नीस सौ पच्चीस में Kakori के पास, Bismil और Ashfaqulla ने British खज़ाने वाली train रोक ली।",
+     "hero": "train",
+     "typed": "KAKORI · 1925"
+    },
+    {
+     "id": 69,
+     "text": "और 1931 में, Allahabad के Alfred Park में, Chandrashekhar Azad आख़िरी दम तक लड़े।",
+     "spoken": "और उन्नीस सौ इकतीस में, Allahabad के Alfred Park में, Chandrashekhar Azad आख़िरी दम तक लड़े।",
+     "hero": "Azad",
+     "typed": "AZAD · 1931"
+    }
+   ]
+  },
+  {
+   "take": "T09_independence",
+   "lines": [
+    {
+     "id": 70,
+     "text": "1947 में आज़ादी मिली।",
+     "spoken": "उन्नीस सौ सैंतालीस में आज़ादी मिली।",
+     "hero": "",
+     "typed": "1947"
+    },
+    {
+     "id": 71,
+     "text": "और 24 January 1950 को United Provinces का नया नाम हुआ, Uttar Pradesh।",
+     "spoken": "और चौबीस January, उन्नीस सौ पचास को United Provinces का नया नाम हुआ, Uttar Pradesh।",
+     "hero": "name morph",
+     "typed": "UTTAR PRADESH · 1950"
+    },
+    {
+     "id": 72,
+     "text": "मज़े की बात देखो, short form वही रहा। U.P.!",
+     "spoken": "मज़े की बात देखो, short form वही रहा। U.P.!",
+     "hero": "",
+     "typed": "U.P. = U.P."
+    },
+    {
+     "id": 73,
+     "text": "Capital बनी Lucknow, और पहले Chief Minister बने Govind Ballabh Pant।",
+     "spoken": "Capital बनी Lucknow, और पहले Chief Minister बने Govind Ballabh Pant।",
+     "hero": "",
+     "typed": "LUCKNOW · G.B. PANT"
+    },
+    {
+     "id": 74,
+     "text": "और Delhi की गद्दी का रास्ता? वो UP से होकर जाता है।",
+     "spoken": "और Delhi की गद्दी का रास्ता? वो UP से होकर जाता है।",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 75,
+     "text": "अब तक नौ Prime Ministers, UP की seats से जीतकर Parliament पहुँचे हैं।",
+     "spoken": "अब तक नौ Prime Ministers, UP की seats से जीतकर Parliament पहुँचे हैं।",
+     "hero": "9 pillars rise",
+     "typed": "9 PMs"
+    },
+    {
+     "id": 76,
+     "text": "फिर साल 2000 में, पहाड़ी इलाका अलग हुआ, और बना नया state, Uttarakhand।",
+     "spoken": "फिर साल दो हज़ार में, पहाड़ी इलाका अलग हुआ, और बना नया state, Uttarakhand।",
+     "hero": "Uttarakhand splits off in 3D",
+     "typed": "UTTARAKHAND · 2000"
+    }
+   ]
+  },
+  {
+   "take": "T10_cities",
+   "lines": [
+    {
+     "id": 77,
+     "text": "अब असली मज़ा। UP के शहर। हर शहर की अपनी एक पहचान है।",
+     "spoken": "अब असली मज़ा। UP के शहर। हर शहर की अपनी एक पहचान है।",
+     "hero": "map overview with pillars",
+     "typed": "UP KE SHEHAR"
+    },
+    {
+     "id": 78,
+     "text": "Lucknow, capital। नवाबी अंदाज़, और Tunday के कबाब।",
+     "spoken": "Lucknow, capital। नवाबी अंदाज़, और Tunday के कबाब।",
+     "hero": "Lucknow pillar",
+     "typed": "LUCKNOW"
+    },
+    {
+     "id": 79,
+     "text": "Kanpur, industry का शहर। Leather और mills।",
+     "spoken": "Kanpur, industry का शहर। Leather और mills।",
+     "hero": "Kanpur",
+     "typed": "KANPUR"
+    },
+    {
+     "id": 80,
+     "text": "Varanasi, दुनिया के सबसे पुराने ज़िंदा शहरों में से एक। Ghats, Ganga aarti, और Banarasi saree।",
+     "spoken": "Varanasi, दुनिया के सबसे पुराने ज़िंदा शहरों में से एक। Ghats, Ganga aarti, और Banarasi saree।",
+     "hero": "Varanasi ghats photo",
+     "typed": "VARANASI"
+    },
+    {
+     "id": 81,
+     "text": "Prayagraj, संगम और Kumbh का शहर।",
+     "spoken": "Prayagraj, संगम और Kumbh का शहर।",
+     "hero": "Prayagraj",
+     "typed": "PRAYAGRAJ"
+    },
+    {
+     "id": 82,
+     "text": "Agra, Taj Mahal, और Agra का पेठा।",
+     "spoken": "Agra, Taj Mahal, और Agra का पेठा।",
+     "hero": "Agra",
+     "typed": "AGRA"
+    },
+    {
+     "id": 83,
+     "text": "Ayodhya, भगवान राम की नगरी।",
+     "spoken": "Ayodhya, भगवान राम की नगरी।",
+     "hero": "Ayodhya",
+     "typed": "AYODHYA"
+    },
+    {
+     "id": 84,
+     "text": "Mathura और Vrindavan, Krishna की नगरी, और यहाँ की Holi तो world famous है।",
+     "spoken": "Mathura और Vrindavan, Krishna की नगरी, और यहाँ की Holi तो world famous है।",
+     "hero": "Mathura",
+     "typed": "MATHURA · VRINDAVAN"
+    },
+    {
+     "id": 85,
+     "text": "Kannauj, जहाँ से हमने कहानी शुरू की थी, आज India की perfume capital है। इत्र का शहर।",
+     "spoken": "Kannauj, जहाँ से हमने कहानी शुरू की थी, आज India की perfume capital है। इत्र का शहर।",
+     "hero": "Kannauj callback",
+     "typed": "KANNAUJ · ITR"
+    },
+    {
+     "id": 86,
+     "text": "Firozabad की चूड़ियाँ। इसे कहते हैं सुहाग नगरी।",
+     "spoken": "Firozabad की चूड़ियाँ। इसे कहते हैं सुहाग नगरी।",
+     "hero": "Firozabad",
+     "typed": "FIROZABAD · CHOODIYAN"
+    },
+    {
+     "id": 87,
+     "text": "Moradabad का पीतल। पीतल नगरी।",
+     "spoken": "Moradabad का पीतल। पीतल नगरी।",
+     "hero": "Moradabad",
+     "typed": "MORADABAD · BRASS"
+    },
+    {
+     "id": 88,
+     "text": "Aligarh के ताले, और Aligarh Muslim University।",
+     "spoken": "Aligarh के ताले, और Aligarh Muslim University।",
+     "hero": "Aligarh",
+     "typed": "ALIGARH · LOCKS"
+    },
+    {
+     "id": 89,
+     "text": "Meerut, cricket bats और sports goods।",
+     "spoken": "Meerut, cricket bats और sports goods।",
+     "hero": "Meerut",
+     "typed": "MEERUT · SPORTS"
+    },
+    {
+     "id": 90,
+     "text": "Bhadohi के carpets, जो पूरी दुनिया में जाते हैं।",
+     "spoken": "Bhadohi के carpets, जो पूरी दुनिया में जाते हैं।",
+     "hero": "Bhadohi",
+     "typed": "BHADOHI · CARPETS"
+    },
+    {
+     "id": 91,
+     "text": "और Bareilly? अरे, वहीं तो झुमका गिरा था!",
+     "spoken": "और Bareilly? अरे, वहीं तो झुमका गिरा था!",
+     "hero": "Bareilly",
+     "typed": "BAREILLY · JHUMKA"
+    },
+    {
+     "id": 92,
+     "text": "Malihabad का दशहरी आम, Saharanpur की लकड़ी की नक्काशी।",
+     "spoken": "Malihabad का दशहरी आम, Saharanpur की लकड़ी की नक्काशी।",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 93,
+     "text": "और Noida? दुनिया की सबसे बड़ी mobile phone factories में से एक यहीं है।",
+     "spoken": "और Noida? दुनिया की सबसे बड़ी mobile phone factories में से एक यहीं है।",
+     "hero": "Noida",
+     "typed": "NOIDA · MOBILES"
+    }
+   ]
+  },
+  {
+   "take": "T11_today",
+   "lines": [
+    {
+     "id": 94,
+     "text": "तो ये है UP। एक हज़ार साल में Kannauj से Lucknow तक।",
+     "spoken": "तो ये है UP। एक हज़ार साल में Kannauj से Lucknow तक।",
+     "hero": "pull back",
+     "typed": ""
+    },
+    {
+     "id": 95,
+     "text": "Sultans आए, Mughals आए, Nawab आए, अंग्रेज़ आए।",
+     "spoken": "Sultans आए, Mughals आए, Nawab आए, अंग्रेज़ आए।",
+     "hero": "timeline",
+     "typed": ""
+    },
+    {
+     "id": 96,
+     "text": "राजा बदले, नाम बदले, capital बदली, border भी बदले।",
+     "spoken": "राजा बदले, नाम बदले, capital बदली, border भी बदले।",
+     "hero": "",
+     "typed": ""
+    },
+    {
+     "id": 97,
+     "text": "पर गंगा? वो वैसे ही बहती रही।",
+     "spoken": "पर गंगा? वो वैसे ही बहती रही।",
+     "hero": "Ganga glow",
+     "typed": ""
+    },
+    {
+     "id": 98,
+     "text": "और UP भी, बस वैसे ही चलता रहा। अपने style में।",
+     "spoken": "और UP भी, बस वैसे ही चलता रहा। अपने style में।",
+     "hero": "UP map final",
+     "typed": "UTTAR PRADESH"
+    },
+    {
+     "id": 99,
+     "text": "अगले episode में, किस state की कहानी सुनना चाहोगे? Comment में बताओ।",
+     "spoken": "अगले episode में, किस state की कहानी सुनना चाहोगे? Comment में बताओ।",
+     "hero": "end card",
+     "typed": "EP 3 ?"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Maha Kumbh 2025 (13 Jan-26 Feb, 45 days): UP government figure ~66.21-66.30 crore; an official estimate, not independently verified, hence 'सरकारी आँकड़ों के हिसाब से'. US population ~34 crore -> 66 crore is ~2x.",
+  "UP population projected ~24.1 crore (Technical Group projections, July 2025). Pakistan ~24 crore, Brazil ~21 crore, so UP would rank about 5th-6th; 'top six' is safe.",
+  "UP area 240,928 sq km, 4th largest state after Rajasthan, MP, Maharashtra. 75 districts, 18 divisions.",
+  "UP borders Uttarakhand, Himachal Pradesh, Haryana, Delhi, Rajasthan, MP, Chhattisgarh, Jharkhand, Bihar (8 states + Delhi) and Nepal.",
+  "UP is India's largest producer of wheat and sugarcane.",
+  "Tripartite struggle for Kannauj: Pratiharas, Palas, Rashtrakutas (8th-10th c.).",
+  "Mahmud of Ghazni raided Mathura and Kannauj in 1018 (some sources 1018-19).",
+  "Gahadavala dynasty ruled Kannauj and Varanasi (c. 1090-1194). Battle of Chandawar 1194: Muhammad of Ghor defeated Jaichand.",
+  "Sharqi Sultanate of Jaunpur 1394-1479 (Malik Sarwar). Atala Masjid completed 1408. 'Shiraz-e-Hind' epithet for Jaunpur (traditionally attributed to Shah Jahan).",
+  "Kabir, 15th c. weaver-poet of Varanasi. Doha: 'Pothi padhi padhi jag mua, pandit bhaya na koy'.",
+  "Panipat 1526. Akbar built Agra Fort (1565-73), Fatehpur Sikri (from 1571), fort at Prayag (1583) and named the city Ilahabad/Illahabas.",
+  "Tulsidas began Ramcharitmanas in 1574 (Ayodhya), in Awadhi.",
+  "Mumtaz Mahal died 1631; Taj Mahal built c. 1632-1653 (about 20 years). Named one of the New 7 Wonders (2007).",
+  "Saadat Khan appointed governor of Awadh 1722. Asaf-ud-Daula moved the capital from Faizabad to Lucknow in 1775. Bara Imambara built 1784 as famine relief; the 'build by day, demolish by night' story is tradition, hence 'कहते हैं'.",
+  "Awadh annexed February 1856; Wajid Ali Shah exiled to Calcutta (Metiabruz).",
+  "1857: revolt began in Meerut on 10 May. Mangal Pandey was born in Nagwa, Ballia district. Nana Sahib (Kanpur), Begum Hazrat Mahal (Lucknow, siege of the Residency), Rani Lakshmibai (Jhansi). Line from Subhadra Kumari Chauhan's poem 'Jhansi ki Rani'.",
+  "1858 Government of India Act: rule passed to the Crown.",
+  "United Provinces of Agra and Oudh named in 1902. Kanpur called 'Manchester of the East' for its textile mills.",
+  "Anand Bhawan, Allahabad, Nehru family home. Chauri Chaura incident 4 Feb 1922 (Gorakhpur), Gandhi withdrew Non-Cooperation. Kakori train action 9 Aug 1925. Chandrashekhar Azad died in Alfred Park, Allahabad, 27 Feb 1931.",
+  "Renamed Uttar Pradesh 24 Jan 1950 (UP Day). Govind Ballabh Pant first CM. Nine PMs have been elected from UP Lok Sabha seats (ETV Bharat count incl. Modi from Varanasi).",
+  "Uttarakhand (as Uttaranchal) formed 9 Nov 2000 from UP's hill districts.",
+  "City identities: Kannauj perfume (itr) capital; Firozabad glass bangles 'Suhag Nagri'; Moradabad brass 'Peetal Nagri'; Aligarh locks and AMU; Meerut sports goods; Bhadohi carpets; Bareilly 'Jhumka gira re' (song, film Mera Saaya 1966); Malihabad Dasheri mangoes; Saharanpur wood carving; Noida hosts Samsung's large mobile factory (inaugurated 2018, billed as one of the world's largest)."
+ ]
+}

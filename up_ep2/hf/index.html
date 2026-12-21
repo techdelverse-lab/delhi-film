@@ -4,6 +4,7 @@
 <script src="lib/gsap.min.js"></script>
 <script src="assets/data.js"></script>
 <script src="assets/words.js"></script>
+<script src="assets/timing_v1.js"></script>
 <style>
 @font-face{font-family:Cond;src:url(assets/fonts/cond.ttf)}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -62,7 +63,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:#070b16}
 #yr{position:absolute;left:40px;top:80px;z-index:45;font:400 40px Cond;letter-spacing:.1em;color:#ffb547;opacity:0;text-shadow:0 2px 10px #000}
 </style></head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="479" data-width="1920" data-height="1080">
+<div id="root" data-composition-id="main" data-start="0" data-duration="504.6" data-width="1920" data-height="1080">
 
   <!-- MAP (under everything photographic) -->
   <div id="mapL" class="layer" style="background:radial-gradient(ellipse at 60% 45%,#17224a,#070b16 70%)">
@@ -117,7 +118,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:#070b16}
   <div id="ch_bund" class="chip layer" style="inset:auto;left:110px;top:120px">नीचे: बुंदेलखंड का पठार</div>
   <div id="ch_doab" class="chip layer" style="inset:auto;left:110px;top:120px">बीच में: गंगा-यमुना का दोआब</div>
 
-  <div id="bug" class="clip" data-start="0" data-duration="479">EP 2 · <b>UTTAR PRADESH</b></div>
+  <div id="bug" class="clip" data-start="0" data-duration="504.6">EP 2 · <b>UTTAR PRADESH</b></div>
   <div id="yr"></div>
   <div id="vig"></div>
   <div id="cap"><span id="capt" style="opacity:0"></span></div>
@@ -219,12 +220,19 @@ tl.fromTo('#q1', {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: .6}, 27.0);
 tl.fromTo('#q2', {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: .6}, 29.0);
 fout('#q1', 31.8, .5); fout('#q2', 31.8, .5);
 // 6 title + chapter
-fin('#title', 32.1, .7); tl.fromTo('#title .main', {scale: 1.15, opacity: 0}, {scale: 1, opacity: 1, duration: 1.2, ease: 'power3.out'}, 32.3);
-tl.to('#title .line', {scaleX: 1, duration: .8}, 32.9); fout('#p_market', 32.8, .1);
-fin('#chap', 34.0, .4); fout('#title', 34.5, .1);
+fout('#p_market', 32.8, .1);
+// title + chapter 1 run on the overlay timeline (new-time), so the narration never waits for them
+window.__late = window.__late || [];
+window.__late.push((T, f) => { const a = f(31.938) - 1.6;
+  T.to('#title', {opacity: 1, duration: .5}, a); T.fromTo('#title .main', {scale: 1.15, opacity: 0}, {scale: 1, opacity: 1, duration: 1.0, ease: 'power3.out', immediateRender: false}, a + .15);
+  T.to('#title .line', {scaleX: 1, duration: .7}, a + .6);
+  T.to('#chap', {opacity: 1, duration: .3}, a + 2.0); T.set('#title', {opacity: 0}, a + 2.35);
+  T.to('#chap', {opacity: 0, duration: .45}, a + 3.5);
+  window.__chapNew.push([a, a + 3.9]);
+});
 // 7 UP close-up with stats (35-47.3)
 tl.set('#map', {attr: {viewBox: VB.india}}, 34.9); tl.set('#gStates', {opacity: .55}, 34.9); tl.set('#l_up_big', {opacity: 0}, 34.9);
-fin('#mapL', 34.95, .1); fout('#chap', 35.0, .6);
+fin('#mapL', 34.95, .1);
 tl.to('#map', {attr: {viewBox: VB.up}, duration: 2.6, ease: 'power3.inOut'}, 35.2);
 const stat = (s, t) => tl.fromTo(s, {opacity: 0, x: -40}, {opacity: 1, x: 0, duration: .5}, t);
 stat('#s_area', 39.4); stat('#s_rank', 42.55); stat('#s_dist', 44.2);
@@ -263,8 +271,9 @@ const capt = $('capt');
 function frame(t) {
   const seg = window.TIMING.find(s => t >= s.start - 0.05 && t <= s.end + 0.35);
   if (seg && !(window.__hideCap && window.__hideCap.has(String(seg.id)))) { if (capt.textContent !== seg.caption) capt.textContent = seg.caption; capt.style.opacity = 1; } else capt.style.opacity = 0;
-  const k = Math.min(1, Math.max(0, (t - 7.7) / 0.9)); $('n66v').textContent = Math.round(66 * (1 - Math.pow(1 - k, 3)));
-  window.__extraFrame && window.__extraFrame(t);
+  const to = window.__finv ? window.__finv(t) : t;
+  const k = Math.min(1, Math.max(0, (to - 7.7) / 0.9)); $('n66v').textContent = Math.round(66 * (1 - Math.pow(1 - k, 3)));
+  window.__extraFrame && window.__extraFrame(to, t);
 }
 window.addEventListener('hf-seek', e => frame(e.detail.time));
 </script>
