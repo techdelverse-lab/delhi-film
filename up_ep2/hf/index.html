@@ -110,6 +110,7 @@ const $ = id => document.getElementById(id);
 
 // ---- build map ----
 for (const [n, d] of Object.entries(M.countries)) el('path', {d, fill: n === 'Nepal' ? '#2a3a6a' : '#141b35', stroke: '#33427a', 'stroke-width': 1.2, id: 'c_' + n}, $('gCountries'));
+el('path', {d: M.india, fill: '#1c2650', stroke: '#6b82d6', 'stroke-width': 2, 'stroke-linejoin': 'round', id: 'india'}, $('gStates'));
 for (const s of M.states) {
   if (s.name === 'Uttar Pradesh') continue;
   el('path', {d: s.d, fill: '#1c2650', stroke: '#4a5fa8', 'stroke-width': 1.4, 'stroke-linejoin': 'round', class: 'st', id: 'st_' + s.name.replace(/\W/g, '')}, $('gStates'));
@@ -179,7 +180,7 @@ tl.fromTo('#gStates', {opacity: 0}, {opacity: 1, duration: 1}, 13.6);
 tl.to('#up', {opacity: 1, duration: .6}, 14.9);
 tl.fromTo('#up', {scale: 1.12, transformOrigin: '50% 50%', transformBox: 'fill-box'}, {scale: 1, duration: .8, ease: 'back.out(1.6)'}, 14.9);
 tl.to('#l_up_big', {opacity: 1, duration: .4}, 15.95);
-tl.to('#map', {attr: {viewBox: '-1200 120 2900 1631'}, duration: 3, ease: 'power1.inOut'}, 14.2);
+tl.to('#map', {attr: {viewBox: '-1150 -30 2900 1631'}, duration: 3, ease: 'power1.inOut'}, 14.2);
 // 4 ranking (17.1-25)
 tl.to('#l_up_big', {opacity: 0, duration: .3}, 17.0);
 tl.to('#map', {attr: {viewBox: '-300 200 2200 1237'}, duration: 8, ease: 'none'}, 17.1);

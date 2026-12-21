@@ -36,12 +36,16 @@ for f in adm1["features"]:
         continue
     states.append({"name": p["name"], "d": geom_d(f["geometry"], 1 if p["name"] == "Uttar Pradesh" else 2)})
 
-adm0 = json.load(open(f"{GEO}/ne_10m_admin_0_countries.geojson"))
-countries = {}
+# Country outlines from Natural Earth's India point-of-view file, so India is drawn with its official
+# boundary: all of Jammu & Kashmir and Ladakh (including the areas under Pakistani and Chinese control).
+adm0 = json.load(open(f"{GEO}/ne_10m_admin_0_countries_ind.geojson"))
+countries, india = {}, ""
 for f in adm0["features"]:
     n = f["properties"]["ADMIN"]
     if n in ("Nepal", "China", "Pakistan", "Bangladesh", "Bhutan"):
         countries[n] = geom_d(f["geometry"], 2)
+    if n == "India":
+        india = geom_d(f["geometry"], 1)
 
 riv = json.load(open(f"{GEO}/ne_10m_rivers_lake_centerlines.geojson"))
 WANT = {"Ganges": "ganga", "Yamuna": "yamuna", "Ghäghara": "ghaghara", "Gandak": "gandak",
@@ -78,6 +82,6 @@ CITIES = {  # lon, lat
 cities = {k: P(*v) for k, v in CITIES.items()}
 
 json.dump({"K": K, "CL": CL, "LON0": LON0, "LAT1": LAT1, "w": round((97.6 - LON0) * K * CL), "h": round((LAT1 - 6) * K),
-           "states": states, "countries": countries, "rivers": rivers, "cities": cities},
+           "states": states, "countries": countries, "india": india, "rivers": rivers, "cities": cities},
           open(OUT, "w"), ensure_ascii=False)
 print("states", len(states), "rivers", list(rivers), "bytes", sum(len(s["d"]) for s in states))
