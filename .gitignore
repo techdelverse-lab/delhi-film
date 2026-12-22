@@ -30,3 +30,8 @@ bihar_ep3/audio/takes_aman/
 bihar_ep3/audio/takes_medium/
 bihar_ep3/audio/takes_orig/
 bihar_ep3/audio/takes/*.wav
+bihar_ep3/out/
+bihar_ep3/audio/*.wav
+bihar_ep3/hf/assets/ai/
+bihar_ep3/hf/.hyperframes/
+bihar_ep3/hf/assets/real/

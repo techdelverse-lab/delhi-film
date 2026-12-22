@@ -3,7 +3,7 @@
 
   python3 gen_map.py <geo_dir> <out_json>
 
-Writes JSON with: viewBox, India states (UP flagged), Nepal, rivers, and city points, all in one
+Writes JSON with: viewBox, India states (Bihar flagged), Nepal, rivers, and city points, all in one
 projected space (equirectangular with cos(lat0) scaling), so HTML can place labels on top.
 """
 import json, math, sys
@@ -34,7 +34,7 @@ for f in adm1["features"]:
     p = f["properties"]
     if p.get("admin") != "India":
         continue
-    states.append({"name": p["name"], "d": geom_d(f["geometry"], 1 if p["name"] == "Uttar Pradesh" else 2)})
+    states.append({"name": p["name"], "d": geom_d(f["geometry"], 1 if p["name"] in ("Bihar", "Jharkhand") else 2)})
 
 # Country outlines from Natural Earth's India point-of-view file, so India is drawn with its official
 # boundary: all of Jammu & Kashmir and Ladakh (including the areas under Pakistani and Chinese control).
@@ -49,7 +49,7 @@ for f in adm0["features"]:
 
 riv = json.load(open(f"{GEO}/ne_10m_rivers_lake_centerlines.geojson"))
 WANT = {"Ganges": "ganga", "Yamuna": "yamuna", "Ghäghara": "ghaghara", "Gandak": "gandak",
-        "Chambal": "chambal", "Betwa": "betwa", "Son": "son"}
+        "Son": "son", "Kosi": "kosi", "Bagmati": "bagmati", "Kosi (Saptakosi)": "kosi", "Sapt Kosi": "kosi"}
 rivers = {}
 for f in riv["features"]:
     n = f["properties"].get("name")
@@ -63,21 +63,26 @@ for f in riv["features"]:
         d += "M" + "L".join(f"{x:.1f},{y:.1f}" for x, y in pts)
     rivers[WANT[n]] = d
 
-# Gomti and Saryu are not in Natural Earth 10m: approximate courses through real towns
-# (Gomat Taal near Pilibhit -> Lakhimpur Kheri -> Sitapur -> Lucknow -> Sultanpur -> Jaunpur -> Ganga at Kaithi).
-gomti = [(80.10, 28.63), (80.30, 28.20), (80.52, 27.80), (80.68, 27.45), (80.86, 27.05), (80.95, 26.85), (81.30, 26.60),
-         (81.70, 26.45), (82.07, 26.26), (82.40, 26.00), (82.69, 25.75), (82.95, 25.60), (83.13, 25.49)]
-rivers["gomti"] = "M" + "L".join("%.1f,%.1f" % P(*p) for p in gomti)
+# Rivers missing from Natural Earth 10m: approximate courses through real towns.
+FALLBACK = {
+ "kosi": [(86.93, 26.85), (86.95, 26.55), (86.85, 26.25), (86.75, 25.95), (86.80, 25.70), (87.05, 25.45), (87.25, 25.35)],
+ "bagmati": [(85.35, 27.30), (85.45, 26.85), (85.60, 26.50), (85.90, 26.10), (86.20, 25.75), (86.45, 25.55)],
+ "gandak": [(84.05, 27.45), (84.25, 27.05), (84.60, 26.60), (84.95, 26.20), (85.10, 25.90), (85.18, 25.65)],
+ "son": [(81.70, 22.70), (82.30, 23.60), (82.80, 24.20), (83.60, 24.50), (84.10, 24.70), (84.50, 25.10), (84.85, 25.55)],
+}
+for k, pts in FALLBACK.items():
+    if k not in rivers:
+        rivers[k] = "M" + "L".join("%.1f,%.1f" % P(*p) for p in pts)
 
 CITIES = {  # lon, lat
-    "Delhi": (77.21, 28.61), "Lucknow": (80.95, 26.85), "Kanpur": (80.33, 26.45), "Varanasi": (82.97, 25.32),
-    "Prayagraj": (81.85, 25.44), "Agra": (78.01, 27.18), "Ayodhya": (82.20, 26.80), "Mathura": (77.67, 27.49),
-    "Kannauj": (79.92, 27.06), "Jaunpur": (82.69, 25.75), "Meerut": (77.71, 28.98), "Jhansi": (78.57, 25.45),
-    "Gorakhpur": (83.37, 26.76), "Bareilly": (79.43, 28.37), "Aligarh": (78.08, 27.88), "Moradabad": (78.77, 28.84),
-    "Firozabad": (78.39, 27.15), "Noida": (77.39, 28.54), "Saharanpur": (77.55, 29.96), "Ballia": (84.15, 25.76),
-    "Faizabad": (82.14, 26.78), "Bhadohi": (82.57, 25.40), "Malihabad": (80.71, 26.92), "Chauri Chaura": (83.58, 26.64),
-    "Kakori": (80.80, 26.87), "Fatehpur Sikri": (77.66, 27.09), "Panipat": (76.97, 29.39), "Ghazni": (68.42, 33.55),
-    "Kathmandu": (85.32, 27.72),
+    "Patna": (85.14, 25.61), "Gaya": (85.00, 24.79), "Bodh Gaya": (84.99, 24.70), "Rajgir": (85.42, 25.03),
+    "Nalanda": (85.44, 25.14), "Vaishali": (85.13, 25.99), "Bhagalpur": (86.98, 25.24), "Vikramshila": (87.28, 25.32),
+    "Muzaffarpur": (85.39, 26.12), "Darbhanga": (85.90, 26.15), "Madhubani": (86.08, 26.35), "Sitamarhi": (85.49, 26.59),
+    "Sasaram": (84.03, 24.95), "Buxar": (83.98, 25.56), "Chausa": (83.90, 25.52), "Munger": (86.47, 25.37),
+    "Hajipur": (85.21, 25.69), "Sonepur": (85.18, 25.70), "Jagdishpur": (84.42, 25.47), "Champaran": (84.78, 27.0),
+    "Ziradei": (84.20, 26.12), "Lauriya": (84.40, 27.03), "Kathmandu": (85.32, 27.72), "Delhi": (77.21, 28.61),
+    "Lucknow": (80.95, 26.85), "Varanasi": (82.97, 25.32), "Kolkata": (88.36, 22.57), "Ranchi": (85.33, 23.34),
+    "Kannauj": (79.92, 27.06), "Purnia": (87.47, 25.78),
 }
 cities = {k: P(*v) for k, v in CITIES.items()}
 
