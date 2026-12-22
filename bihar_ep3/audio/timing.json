@@ -1,0 +1,917 @@
+{
+  "total_duration": 565.047,
+  "lead_in": 1.5,
+  "tail_out": 8.0,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_cold_open",
+      "caption": "San 1193 ke aaspaas. Nalanda, Bihar.",
+      "vo": "[curious] \u0938\u0928 \u0917\u094d\u092f\u093e\u0930\u0939 \u0938\u094c \u0924\u093f\u0930\u093e\u0928\u0935\u0947 \u0915\u0947 \u0906\u0938\u092a\u093e\u0938\u0964 \u0928\u093e\u0932\u0902\u0926\u093e\u0964 \u092c\u093f\u0939\u093e\u0930\u0964",
+      "start": 1.5,
+      "end": 5.339,
+      "duration": 3.839
+    },
+    {
+      "id": 2,
+      "scene": "T01_cold_open",
+      "caption": "Duniya ki sabse purani universities mein se ek. Hazaaron students, anginat kitaabein.",
+      "vo": "[warmly] \u0926\u0941\u0928\u093f\u092f\u093e \u0915\u0940 \u0938\u092c\u0938\u0947 \u092a\u0941\u0930\u093e\u0928\u0940 universities \u092e\u0947\u0902 \u0938\u0947 \u090f\u0915! \u0939\u091c\u093c\u093e\u0930\u094b\u0902 students\u2026 \u0905\u0928\u0917\u093f\u0928\u0924 \u0915\u093f\u0924\u093e\u092c\u0947\u0902\u0964",
+      "start": 5.739,
+      "end": 11.141,
+      "duration": 5.401
+    },
+    {
+      "id": 3,
+      "scene": "T01_cold_open",
+      "caption": "Phir hamla hua. Aur kehte hain, uski library ki aag mahinon tak jalti rahi.",
+      "vo": "[serious] \u0914\u0930 \u092b\u093f\u0930\u2026 \u0939\u092e\u0932\u093e \u0939\u0941\u0906\u0964 [whispers] \u0915\u0939\u0924\u0947 \u0939\u0948\u0902, \u0909\u0938\u0915\u0940 library \u0915\u0940 \u0906\u0917\u2026 \u092e\u0939\u0940\u0928\u094b\u0902 \u0924\u0915 \u091c\u0932\u0924\u0940 \u0930\u0939\u0940\u0964",
+      "start": 11.541,
+      "end": 17.058,
+      "duration": 5.517
+    },
+    {
+      "id": 4,
+      "scene": "T01_cold_open",
+      "caption": "Par Bihar ki kahaani is aag se bahut, bahut purani hai.",
+      "vo": "[softly] \u092a\u0930 \u0926\u094b\u0938\u094d\u0924\u094b\u0902, \u092c\u093f\u0939\u093e\u0930 \u0915\u0940 \u0915\u0939\u093e\u0928\u0940\u2026 \u0907\u0938 \u0906\u0917 \u0938\u0947 \u092c\u0939\u0941\u0924, \u092c\u0939\u0941\u0924 \u092a\u0941\u0930\u093e\u0928\u0940 \u0939\u0948\u0964",
+      "start": 17.458,
+      "end": 22.103,
+      "duration": 4.645
+    },
+    {
+      "id": 5,
+      "scene": "T01_cold_open",
+      "caption": "Buddha ko gyaan yahin mila. Mahavira yahin paida hue.",
+      "vo": "[excited] \u092c\u0941\u0926\u094d\u0927 \u0915\u094b \u091c\u094d\u091e\u093e\u0928 \u092f\u0939\u0940\u0902 \u092e\u093f\u0932\u093e! \u092e\u0939\u093e\u0935\u0940\u0930 \u092f\u0939\u0940\u0902 \u092a\u0948\u0926\u093e \u0939\u0941\u090f!",
+      "start": 22.503,
+      "end": 25.592,
+      "duration": 3.089
+    },
+    {
+      "id": 6,
+      "scene": "T01_cold_open",
+      "caption": "Chanakya, Chandragupta, Ashoka, Aryabhata, Guru Gobind Singh... sabki kahaani isi zameen se judi hai.",
+      "vo": "\u091a\u093e\u0923\u0915\u094d\u092f, \u091a\u0902\u0926\u094d\u0930\u0917\u0941\u092a\u094d\u0924, \u0905\u0936\u094b\u0915, \u0906\u0930\u094d\u092f\u092d\u091f, \u0917\u0941\u0930\u0941 \u0917\u094b\u092c\u093f\u0902\u0926 \u0938\u093f\u0902\u0939\u2026 [proudly] \u0938\u092c\u0915\u0940 \u0915\u0939\u093e\u0928\u0940, \u0907\u0938\u0940 \u091c\u093c\u092e\u0940\u0928 \u0938\u0947 \u091c\u0941\u0921\u093c\u0940 \u0939\u0948\u0964",
+      "start": 25.992,
+      "end": 32.212,
+      "duration": 6.22
+    },
+    {
+      "id": 7,
+      "scene": "T01_cold_open",
+      "caption": "Toh chalo, aaj samajhte hain Bihar ki kahaani. Dhai hazaar saal, bilkul seedhi bhasha mein.",
+      "vo": "[warmly] \u0924\u094b \u091a\u0932\u093f\u090f, \u0906\u091c \u092e\u0947\u0930\u0947 \u0938\u093e\u0925 \u0938\u092e\u091d\u0924\u0947 \u0939\u0948\u0902 \u092c\u093f\u0939\u093e\u0930 \u0915\u0940 \u0915\u0939\u093e\u0928\u0940\u0964 \u0922\u093e\u0908 \u0939\u091c\u093c\u093e\u0930 \u0938\u093e\u0932\u2026 \u092c\u093f\u0932\u094d\u0915\u0941\u0932 \u0938\u0940\u0927\u0940 \u092d\u093e\u0937\u093e \u092e\u0947\u0902\u0964",
+      "start": 32.612,
+      "end": 38.744,
+      "duration": 6.132
+    },
+    {
+      "id": 8,
+      "scene": "T02_geography",
+      "caption": "Pehle thodi geography. Map dekho.",
+      "vo": "[warmly] \u0924\u094b \u092a\u0939\u0932\u0947, \u0925\u094b\u0921\u093c\u0940 \u0938\u0940 geography\u0964 \u091c\u093c\u0930\u093e Map \u0926\u0947\u0916\u093f\u090f\u0964",
+      "start": 39.344,
+      "end": 42.576,
+      "duration": 3.232
+    },
+    {
+      "id": 9,
+      "scene": "T02_geography",
+      "caption": "Bihar, UP ke theek poorab mein hai. Aur Ganga UP se nikal kar seedhe Bihar mein aati hai.",
+      "vo": "\u092c\u093f\u0939\u093e\u0930, \u092f\u0942\u092a\u0940 \u0915\u0947 \u0920\u0940\u0915 \u092a\u0942\u0930\u092c \u092e\u0947\u0902 \u0939\u0948\u0964 \u0914\u0930 \u0917\u0902\u0917\u093e, \u092f\u0942\u092a\u0940 \u0938\u0947 \u0928\u093f\u0915\u0932\u0915\u0930\u2026 \u0938\u0940\u0927\u0947 \u092c\u093f\u0939\u093e\u0930 \u092e\u0947\u0902 \u0906\u0924\u0940 \u0939\u0948\u0964",
+      "start": 42.976,
+      "end": 48.855,
+      "duration": 5.879
+    },
+    {
+      "id": 10,
+      "scene": "T02_geography",
+      "caption": "Aur Bihar ko beech se do hisson mein baant deti hai. Uttar Bihar, Dakshin Bihar.",
+      "vo": "\u0914\u0930 \u092c\u093f\u0939\u093e\u0930 \u0915\u094b \u092c\u0940\u091a \u0938\u0947 \u0926\u094b \u0939\u093f\u0938\u094d\u0938\u094b\u0902 \u092e\u0947\u0902 \u092c\u093e\u0901\u091f \u0926\u0947\u0924\u0940 \u0939\u0948\u0964 \u0909\u0924\u094d\u0924\u0930 \u092c\u093f\u0939\u093e\u0930\u2026 \u0914\u0930 \u0926\u0915\u094d\u0937\u093f\u0923 \u092c\u093f\u0939\u093e\u0930\u0964",
+      "start": 49.255,
+      "end": 54.165,
+      "duration": 4.91
+    },
+    {
+      "id": 11,
+      "scene": "T02_geography",
+      "caption": "Area kareeb 94 hazaar square kilometre. 38 districts.",
+      "vo": "Area? \u0915\u0930\u0940\u092c \u091a\u094c\u0930\u093e\u0928\u0935\u0947 \u0939\u091c\u093c\u093e\u0930 square kilometre\u0964 \u0905\u0921\u093c\u0924\u0940\u0938 districts\u0964",
+      "start": 54.565,
+      "end": 58.731,
+      "duration": 4.167
+    },
+    {
+      "id": 12,
+      "scene": "T02_geography",
+      "caption": "Par aabaadi? Kareeb 13 crore! Desh ke top three states mein.",
+      "vo": "[excited] \u092a\u0930 \u0906\u092c\u093e\u0926\u0940? \u0915\u0930\u0940\u092c \u0924\u0947\u0930\u0939 \u0915\u0930\u094b\u0921\u093c! \u0926\u0947\u0936 \u0915\u0947 top three states \u092e\u0947\u0902!",
+      "start": 59.131,
+      "end": 63.362,
+      "duration": 4.23
+    },
+    {
+      "id": 13,
+      "scene": "T02_geography",
+      "caption": "Upar Nepal, neeche Jharkhand, poorab mein Bengal, pashchim mein UP.",
+      "vo": "\u090a\u092a\u0930 \u0928\u0947\u092a\u093e\u0932, \u0928\u0940\u091a\u0947 \u091d\u093e\u0930\u0916\u0902\u0921, \u092a\u0942\u0930\u092c \u092e\u0947\u0902 \u092c\u0902\u0917\u093e\u0932\u2026 \u0914\u0930 \u092a\u0936\u094d\u091a\u093f\u092e \u092e\u0947\u0902 \u092f\u0942\u092a\u0940\u0964",
+      "start": 63.762,
+      "end": 68.397,
+      "duration": 4.635
+    },
+    {
+      "id": 14,
+      "scene": "T02_geography",
+      "caption": "Nepal ki pahadiyon se utarti hain Gandak, Bagmati aur Kosi. Aur dakshin se aati hai Son.",
+      "vo": "\u0928\u0947\u092a\u093e\u0932 \u0915\u0940 \u092a\u0939\u093e\u0921\u093c\u093f\u092f\u094b\u0902 \u0938\u0947 \u0909\u0924\u0930\u0924\u0940 \u0939\u0948\u0902 \u0917\u0902\u0921\u0915, \u092c\u093e\u0917\u092e\u0924\u0940, \u0914\u0930 \u0915\u094b\u0938\u0940\u0964 \u0914\u0930 \u0926\u0915\u094d\u0937\u093f\u0923 \u0938\u0947 \u0906\u0924\u0940 \u0939\u0948\u2026 \u0938\u094b\u0928\u0964",
+      "start": 68.797,
+      "end": 74.866,
+      "duration": 6.07
+    },
+    {
+      "id": 15,
+      "scene": "T02_geography",
+      "caption": "Kosi baar-baar raasta badalti hai, baadh laati hai. Isiliye ise kehte hain, Bihar ka Shok.",
+      "vo": "[serious] \u0915\u094b\u0938\u0940 \u092c\u093e\u0930-\u092c\u093e\u0930 \u0905\u092a\u0928\u093e \u0930\u093e\u0938\u094d\u0924\u093e \u092c\u0926\u0932\u0924\u0940 \u0939\u0948, \u092c\u093e\u0922\u093c \u0932\u093e\u0924\u0940 \u0939\u0948\u0964 \u0907\u0938\u0940\u0932\u093f\u090f \u0907\u0938\u0947 \u0915\u0939\u0924\u0947 \u0939\u0948\u0902\u2026 \u092c\u093f\u0939\u093e\u0930 \u0915\u093e \u0936\u094b\u0915\u0964",
+      "start": 75.266,
+      "end": 81.493,
+      "duration": 6.227
+    },
+    {
+      "id": 16,
+      "scene": "T02_geography",
+      "caption": "Par yahi nadiyaan zameen ko upjaau bhi banati hain. Dhaan, gehun, makka, litchi aur makhana.",
+      "vo": "[warmly] \u092a\u0930 \u092f\u0939\u0940 \u0928\u0926\u093f\u092f\u093e\u0901, \u091c\u093c\u092e\u0940\u0928 \u0915\u094b \u0909\u092a\u091c\u093e\u090a \u092d\u0940 \u092c\u0928\u093e\u0924\u0940 \u0939\u0948\u0902\u0964 \u0927\u093e\u0928, \u0917\u0947\u0939\u0942\u0901, \u092e\u0915\u094d\u0915\u093e\u2026 \u0932\u0940\u091a\u0940, \u0914\u0930 \u092e\u0916\u093e\u0928\u093e\u0964",
+      "start": 81.893,
+      "end": 88.537,
+      "duration": 6.643
+    },
+    {
+      "id": 17,
+      "scene": "T02_geography",
+      "caption": "Aur naam? Bihar shabd aaya hai 'Vihara' se. Yaani Bauddh math.",
+      "vo": "[curious] \u0914\u0930 \u092f\u0947 \u0928\u093e\u092e? \u092c\u093f\u0939\u093e\u0930 \u0936\u092c\u094d\u0926 \u0906\u092f\u093e \u0939\u0948\u2026 \u0935\u093f\u0939\u093e\u0930 \u0938\u0947\u0964 \u092f\u093e\u0928\u0940, \u092c\u094c\u0926\u094d\u0927 \u092e\u0920\u0964",
+      "start": 88.937,
+      "end": 93.239,
+      "duration": 4.303
+    },
+    {
+      "id": 18,
+      "scene": "T02_geography",
+      "caption": "Kabhi yahan itne vihara the, ki poore ilaake ka naam hi pad gaya... Bihar.",
+      "vo": "\u0938\u094b\u091a\u093f\u090f, \u0915\u092d\u0940 \u092f\u0939\u093e\u0901 \u0907\u0924\u0928\u0947 \u0935\u093f\u0939\u093e\u0930 \u0925\u0947, \u0915\u093f \u092a\u0942\u0930\u0947 \u0907\u0932\u093e\u0915\u0947 \u0915\u093e \u0928\u093e\u092e \u0939\u0940 \u092a\u0921\u093c \u0917\u092f\u093e\u2026 \u092c\u093f\u0939\u093e\u0930!",
+      "start": 93.639,
+      "end": 98.706,
+      "duration": 5.066
+    },
+    {
+      "id": 19,
+      "scene": "T03_magadh",
+      "caption": "Ab chalte hain dhai hazaar saal peechhe.",
+      "vo": "[curious] \u0924\u094b \u0905\u092c \u091a\u0932\u093f\u090f\u2026 \u0922\u093e\u0908 \u0939\u091c\u093c\u093e\u0930 \u0938\u093e\u0932 \u092a\u0940\u091b\u0947\u0964",
+      "start": 99.306,
+      "end": 102.107,
+      "duration": 2.801
+    },
+    {
+      "id": 20,
+      "scene": "T03_magadh",
+      "caption": "Us time Ganga ke maidaan mein solah bade rajya the. Mahajanapada.",
+      "vo": "\u0909\u0938 time, \u0917\u0902\u0917\u093e \u0915\u0947 \u092e\u0948\u0926\u093e\u0928 \u092e\u0947\u0902 \u0938\u094b\u0932\u0939 \u092c\u0921\u093c\u0947 \u0930\u093e\u091c\u094d\u092f \u0925\u0947\u0964 \u0907\u0928\u094d\u0939\u0947\u0902 \u0915\u0939\u0924\u0947 \u0925\u0947\u2026 \u092e\u0939\u093e\u091c\u0928\u092a\u0926\u0964",
+      "start": 102.507,
+      "end": 107.842,
+      "duration": 5.335
+    },
+    {
+      "id": 21,
+      "scene": "T03_magadh",
+      "caption": "Aur inmein sabse taaqatwar nikla, Magadh. Capital thi Rajgir, paanch pahadiyon se ghira shehar.",
+      "vo": "[proudly] \u0914\u0930 \u0907\u0928\u092e\u0947\u0902 \u0938\u092c\u0938\u0947 \u0924\u093e\u0915\u093c\u0924\u0935\u0930 \u0928\u093f\u0915\u0932\u093e\u2026 \u092e\u0917\u0927! Capital \u0925\u0940 \u0930\u093e\u091c\u0917\u0940\u0930, \u092a\u093e\u0901\u091a \u092a\u0939\u093e\u0921\u093c\u093f\u092f\u094b\u0902 \u0938\u0947 \u0918\u093f\u0930\u093e \u090f\u0915 \u0936\u0939\u0930\u0964",
+      "start": 108.242,
+      "end": 114.835,
+      "duration": 6.593
+    },
+    {
+      "id": 22,
+      "scene": "T03_magadh",
+      "caption": "Aur uttar mein, Vaishali ke Licchavi, raja se nahin, sabha se raaj chalaate the.",
+      "vo": "\u0914\u0930 \u0909\u0924\u094d\u0924\u0930 \u092e\u0947\u0902, \u0935\u0948\u0936\u093e\u0932\u0940 \u0915\u0947 \u0932\u093f\u091a\u094d\u091b\u0935\u0940\u2026 [curious] \u0930\u093e\u091c\u093e \u0938\u0947 \u0928\u0939\u0940\u0902, \u0938\u092d\u093e \u0938\u0947 \u0930\u093e\u091c \u091a\u0932\u093e\u0924\u0947 \u0925\u0947!",
+      "start": 115.235,
+      "end": 119.723,
+      "duration": 4.488
+    },
+    {
+      "id": 23,
+      "scene": "T03_magadh",
+      "caption": "Isiliye Vaishali ko duniya ke sabse purane republics mein gina jaata hai.",
+      "vo": "\u0907\u0938\u0940\u0932\u093f\u090f \u0935\u0948\u0936\u093e\u0932\u0940 \u0915\u094b, \u0926\u0941\u0928\u093f\u092f\u093e \u0915\u0947 \u0938\u092c\u0938\u0947 \u092a\u0941\u0930\u093e\u0928\u0947 \u0917\u0923\u0930\u093e\u091c\u094d\u092f\u094b\u0902 \u092e\u0947\u0902 \u0917\u093f\u0928\u093e \u091c\u093e\u0924\u093e \u0939\u0948\u0964",
+      "start": 120.123,
+      "end": 124.036,
+      "duration": 3.913
+    },
+    {
+      "id": 24,
+      "scene": "T03_magadh",
+      "caption": "Vaishali ke paas hi paida hue Mahavira, Jain dharm ke 24th Tirthankara.",
+      "vo": "\u0935\u0948\u0936\u093e\u0932\u0940 \u0915\u0947 \u092a\u093e\u0938 \u0939\u0940 \u092a\u0948\u0926\u093e \u0939\u0941\u090f \u092e\u0939\u093e\u0935\u0940\u0930\u0964 \u091c\u0948\u0928 \u0927\u0930\u094d\u092e \u0915\u0947 \u091a\u094c\u092c\u0940\u0938\u0935\u0947\u0902 \u0924\u0940\u0930\u094d\u0925\u0902\u0915\u0930\u0964",
+      "start": 124.436,
+      "end": 128.926,
+      "duration": 4.489
+    },
+    {
+      "id": 25,
+      "scene": "T03_magadh",
+      "caption": "Aur Gaya ke paas, ek peepal ke ped ke neeche, Siddhartha ko gyaan mila. Aur woh ban gaye, Buddha.",
+      "vo": "[softly] \u0914\u0930 \u0917\u092f\u093e \u0915\u0947 \u092a\u093e\u0938, \u090f\u0915 \u092a\u0940\u092a\u0932 \u0915\u0947 \u092a\u0947\u0921\u093c \u0915\u0947 \u0928\u0940\u091a\u0947\u2026 \u0938\u093f\u0926\u094d\u0927\u093e\u0930\u094d\u0925 \u0915\u094b \u091c\u094d\u091e\u093e\u0928 \u092e\u093f\u0932\u093e\u0964 \u0914\u0930 \u0935\u094b \u092c\u0928 \u0917\u090f\u2026 \u092c\u0941\u0926\u094d\u0927\u0964",
+      "start": 129.326,
+      "end": 135.577,
+      "duration": 6.251
+    },
+    {
+      "id": 26,
+      "scene": "T03_magadh",
+      "caption": "Woh jagah aaj Bodh Gaya hai. Aur Mahabodhi Temple, ek UNESCO World Heritage Site.",
+      "vo": "\u0935\u094b \u091c\u0917\u0939 \u0906\u091c \u092c\u094b\u0927\u0917\u092f\u093e \u0939\u0948\u0964 \u0914\u0930 \u092e\u0939\u093e\u092c\u094b\u0927\u093f \u092e\u0902\u0926\u093f\u0930, \u090f\u0915 UNESCO World Heritage Site\u0964",
+      "start": 135.977,
+      "end": 141.044,
+      "duration": 5.067
+    },
+    {
+      "id": 27,
+      "scene": "T03_magadh",
+      "caption": "Socho, do bade dharm, ek hi zameen par, lagbhag ek hi daur mein.",
+      "vo": "[curious] \u091c\u093c\u0930\u093e \u0938\u094b\u091a\u093f\u090f\u2026 \u0926\u094b \u092c\u0921\u093c\u0947 \u0927\u0930\u094d\u092e, \u090f\u0915 \u0939\u0940 \u091c\u093c\u092e\u0940\u0928 \u092a\u0930, \u0932\u0917\u092d\u0917 \u090f\u0915 \u0939\u0940 \u0926\u094c\u0930 \u092e\u0947\u0902!",
+      "start": 141.444,
+      "end": 145.816,
+      "duration": 4.372
+    },
+    {
+      "id": 28,
+      "scene": "T04_maurya",
+      "caption": "Phir Magadh ki nayi capital bani, Ganga kinaare, Pataliputra. Aaj ka Patna.",
+      "vo": "\u092b\u093f\u0930 \u092e\u0917\u0927 \u0915\u0940 \u0928\u0908 capital \u092c\u0928\u0940, \u0917\u0902\u0917\u093e \u0915\u093f\u0928\u093e\u0930\u0947\u2026 \u092a\u093e\u091f\u0932\u093f\u092a\u0941\u0924\u094d\u0930\u0964 \u092f\u093e\u0928\u0940, \u0906\u091c \u0915\u093e \u092a\u091f\u0928\u093e\u0964",
+      "start": 146.416,
+      "end": 152.169,
+      "duration": 5.753
+    },
+    {
+      "id": 29,
+      "scene": "T04_maurya",
+      "caption": "Kareeb 321 BC mein, ek guru ne ek naujawaan ko taiyaar kiya. Guru the Chanakya, aur shishya, Chandragupta Maurya.",
+      "vo": "\u0915\u0930\u0940\u092c \u0924\u0940\u0928 \u0938\u094c \u0907\u0915\u094d\u0915\u0940\u0938 BC \u092e\u0947\u0902, \u090f\u0915 \u0917\u0941\u0930\u0941 \u0928\u0947 \u090f\u0915 \u0928\u094c\u091c\u0935\u093e\u0928 \u0915\u094b \u0924\u0948\u092f\u093e\u0930 \u0915\u093f\u092f\u093e\u0964 [proudly] \u0917\u0941\u0930\u0941 \u0925\u0947 \u091a\u093e\u0923\u0915\u094d\u092f\u2026 \u0914\u0930 \u0936\u093f\u0937\u094d\u092f, \u091a\u0902\u0926\u094d\u0930\u0917\u0941\u092a\u094d\u0924 \u092e\u094c\u0930\u094d\u092f!",
+      "start": 152.569,
+      "end": 160.839,
+      "duration": 8.27
+    },
+    {
+      "id": 30,
+      "scene": "T04_maurya",
+      "caption": "Dono ne milkar Nanda raaj khatam kiya, aur khada kiya Maurya Empire.",
+      "vo": "\u0926\u094b\u0928\u094b\u0902 \u0928\u0947 \u092e\u093f\u0932\u0915\u0930 \u0928\u0902\u0926 \u0930\u093e\u091c \u0916\u093c\u0924\u094d\u092e \u0915\u093f\u092f\u093e, \u0914\u0930 \u0916\u0921\u093c\u093e \u0915\u093f\u092f\u093e\u2026 \u092e\u094c\u0930\u094d\u092f \u0938\u093e\u092e\u094d\u0930\u093e\u091c\u094d\u092f\u0964",
+      "start": 161.239,
+      "end": 165.556,
+      "duration": 4.317
+    },
+    {
+      "id": 31,
+      "scene": "T04_maurya",
+      "caption": "Greek raajdoot Megasthenes ne likha, Pataliputra ki lakdi ki deewar mein 570 burj aur 64 darwaaze hain.",
+      "vo": "[curious] \u092f\u0942\u0928\u093e\u0928 \u0938\u0947 \u0906\u090f \u0930\u093e\u091c\u0926\u0942\u0924, \u092e\u0947\u0917\u0938\u094d\u0925\u0928\u0940\u091c\u093c \u0928\u0947 \u0932\u093f\u0916\u093e\u2026 \u092a\u093e\u091f\u0932\u093f\u092a\u0941\u0924\u094d\u0930 \u0915\u0940 \u0932\u0915\u0921\u093c\u0940 \u0915\u0940 \u0926\u0940\u0935\u093e\u0930 \u092e\u0947\u0902 \u092a\u093e\u0901\u091a \u0938\u094c \u0938\u0924\u094d\u0924\u0930 \u092c\u0941\u0930\u094d\u091c \u0939\u0948\u0902\u2026 \u0914\u0930 \u091a\u094c\u0902\u0938\u0920 \u0926\u0930\u0935\u093e\u091c\u093c\u0947!",
+      "start": 165.956,
+      "end": 173.623,
+      "duration": 7.667
+    },
+    {
+      "id": 32,
+      "scene": "T04_maurya",
+      "caption": "Phir aaye Chandragupta ke pote, Ashoka.",
+      "vo": "\u092b\u093f\u0930 \u0906\u090f, \u091a\u0902\u0926\u094d\u0930\u0917\u0941\u092a\u094d\u0924 \u0915\u0947 \u092a\u094b\u0924\u0947\u2026 \u0905\u0936\u094b\u0915\u0964",
+      "start": 174.023,
+      "end": 176.298,
+      "duration": 2.275
+    },
+    {
+      "id": 33,
+      "scene": "T04_maurya",
+      "caption": "Ashoka ke time, yeh empire Afghanistan se Bengal tak, aur neeche Karnataka tak phail gaya.",
+      "vo": "\u0905\u0936\u094b\u0915 \u0915\u0947 time, \u092f\u0947 \u0938\u093e\u092e\u094d\u0930\u093e\u091c\u094d\u092f \u0905\u092b\u093c\u0917\u093c\u093e\u0928\u093f\u0938\u094d\u0924\u093e\u0928 \u0938\u0947 \u092c\u0902\u0917\u093e\u0932 \u0924\u0915\u2026 \u0914\u0930 \u0928\u0940\u091a\u0947 \u0915\u0930\u094d\u0928\u093e\u091f\u0915 \u0924\u0915 \u092b\u0948\u0932 \u0917\u092f\u093e\u0964",
+      "start": 176.698,
+      "end": 181.803,
+      "duration": 5.105
+    },
+    {
+      "id": 34,
+      "scene": "T04_maurya",
+      "caption": "Par Kalinga ki ladaai mein itna khoon baha, ki Ashoka ne talwaar hi chhod di.",
+      "vo": "[serious] \u092a\u0930 \u0915\u0932\u093f\u0902\u0917 \u0915\u0940 \u0932\u0921\u093c\u093e\u0908 \u092e\u0947\u0902 \u0907\u0924\u0928\u093e \u0916\u093c\u0942\u0928 \u092c\u0939\u093e\u2026 \u0915\u093f \u0905\u0936\u094b\u0915 \u0928\u0947 \u0924\u0932\u0935\u093e\u0930 \u0939\u0940 \u091b\u094b\u0921\u093c \u0926\u0940\u0964",
+      "start": 182.203,
+      "end": 186.29,
+      "duration": 4.087
+    },
+    {
+      "id": 35,
+      "scene": "T04_maurya",
+      "caption": "Usne patthar ke khambhon par Dhamma ke sandesh likhwaaye. Vaishali aur Lauriya mein yeh khambhe aaj bhi khade hain.",
+      "vo": "\u0909\u0938\u0928\u0947 \u092a\u0924\u094d\u0925\u0930 \u0915\u0947 \u0916\u0902\u092d\u094b\u0902 \u092a\u0930, \u0927\u092e\u094d\u092e \u0915\u0947 \u0938\u0902\u0926\u0947\u0936 \u0932\u093f\u0916\u0935\u093e\u090f\u0964 \u0935\u0948\u0936\u093e\u0932\u0940 \u0914\u0930 \u0932\u094c\u0930\u093f\u092f\u093e \u092e\u0947\u0902\u2026 \u092f\u0947 \u0916\u0902\u092d\u0947 \u0906\u091c \u092d\u0940 \u0916\u0921\u093c\u0947 \u0939\u0948\u0902\u0964",
+      "start": 186.69,
+      "end": 193.098,
+      "duration": 6.408
+    },
+    {
+      "id": 36,
+      "scene": "T04_maurya",
+      "caption": "Aur Ashoka ke sheron waala chinh? Woh aaj Bharat ka National Emblem hai.",
+      "vo": "[warmly] \u0914\u0930 \u0905\u0936\u094b\u0915 \u0915\u0947 \u0936\u0947\u0930\u094b\u0902 \u0935\u093e\u0932\u093e \u091a\u093f\u0939\u094d\u0928? \u0935\u094b \u0906\u091c\u2026 \u092d\u093e\u0930\u0924 \u0915\u093e \u0930\u093e\u0937\u094d\u091f\u094d\u0930\u0940\u092f \u092a\u094d\u0930\u0924\u0940\u0915 \u0939\u0948!",
+      "start": 193.498,
+      "end": 197.683,
+      "duration": 4.185
+    },
+    {
+      "id": 37,
+      "scene": "T05_knowledge",
+      "caption": "Maurya ke baad, kareeb 320 AD mein, Pataliputra se phir utha ek bada raaj. Gupta Empire.",
+      "vo": "\u092e\u094c\u0930\u094d\u092f \u0915\u0947 \u092c\u093e\u0926, \u0915\u0930\u0940\u092c \u0924\u0940\u0928 \u0938\u094c \u092c\u0940\u0938 AD \u092e\u0947\u0902, \u092a\u093e\u091f\u0932\u093f\u092a\u0941\u0924\u094d\u0930 \u0938\u0947 \u092b\u093f\u0930 \u0909\u0920\u093e \u090f\u0915 \u092c\u0921\u093c\u093e \u0930\u093e\u091c\u2026 \u0917\u0941\u092a\u094d\u0924 \u0938\u093e\u092e\u094d\u0930\u093e\u091c\u094d\u092f\u0964",
+      "start": 198.283,
+      "end": 205.125,
+      "duration": 6.842
+    },
+    {
+      "id": 38,
+      "scene": "T05_knowledge",
+      "caption": "Is daur ko kehte hain Bharat ka Golden Age. Science, maths, kala, sab mein.",
+      "vo": "[proudly] \u0907\u0938 \u0926\u094c\u0930 \u0915\u094b \u0915\u0939\u0924\u0947 \u0939\u0948\u0902, \u092d\u093e\u0930\u0924 \u0915\u093e golden age\u0964 Science, maths, \u0915\u0932\u093e\u2026 \u0938\u092c \u092e\u0947\u0902!",
+      "start": 205.525,
+      "end": 211.001,
+      "duration": 5.476
+    },
+    {
+      "id": 39,
+      "scene": "T05_knowledge",
+      "caption": "Pataliputra ke paas, Kusumapura mein, 23 saal ke ek naujawaan ne ek kitaab likhi. Aryabhatiya.",
+      "vo": "\u092a\u093e\u091f\u0932\u093f\u092a\u0941\u0924\u094d\u0930 \u0915\u0947 \u092a\u093e\u0938, \u0915\u0941\u0938\u0941\u092e\u092a\u0941\u0930 \u092e\u0947\u0902\u2026 [curious] \u0938\u093f\u0930\u094d\u092b\u093c \u0924\u0947\u0908\u0938 \u0938\u093e\u0932 \u0915\u0947 \u090f\u0915 \u0928\u094c\u091c\u0935\u093e\u0928 \u0928\u0947 \u090f\u0915 \u0915\u093f\u0924\u093e\u092c \u0932\u093f\u0916\u0940\u2026 \u0906\u0930\u094d\u092f\u092d\u091f\u0940\u092f\u0964",
+      "start": 211.401,
+      "end": 217.542,
+      "duration": 6.141
+    },
+    {
+      "id": 40,
+      "scene": "T05_knowledge",
+      "caption": "Aryabhata ne bataaya, dharti apni dhuri par ghoomti hai. Aur pi ki value nikaali, lagbhag 3.1416.",
+      "vo": "\u0906\u0930\u094d\u092f\u092d\u091f \u0928\u0947 \u092c\u0924\u093e\u092f\u093e, \u0927\u0930\u0924\u0940 \u0905\u092a\u0928\u0940 \u0927\u0941\u0930\u0940 \u092a\u0930 \u0918\u0942\u092e\u0924\u0940 \u0939\u0948\u0964 \u0914\u0930 pi \u0915\u0940 value \u0928\u093f\u0915\u093e\u0932\u0940\u2026 \u0932\u0917\u092d\u0917 \u0924\u0940\u0928 \u0926\u0936\u092e\u0932\u0935 \u090f\u0915 \u091a\u093e\u0930 \u090f\u0915 \u091b\u0939!",
+      "start": 217.942,
+      "end": 225.674,
+      "duration": 7.732
+    },
+    {
+      "id": 41,
+      "scene": "T05_knowledge",
+      "caption": "Phir kareeb paanchvi sadi mein, Gupta rajaon ke time shuru hua Nalanda Mahavihara.",
+      "vo": "\u092b\u093f\u0930 \u0915\u0930\u0940\u092c \u092a\u093e\u0901\u091a\u0935\u0940\u0902 \u0938\u0926\u0940 \u092e\u0947\u0902, \u0917\u0941\u092a\u094d\u0924 \u0930\u093e\u091c\u093e\u0913\u0902 \u0915\u0947 time \u0936\u0941\u0930\u0942 \u0939\u0941\u0906\u2026 \u0928\u093e\u0932\u0902\u0926\u093e \u092e\u0939\u093e\u0935\u093f\u0939\u093e\u0930\u0964",
+      "start": 226.074,
+      "end": 230.864,
+      "duration": 4.79
+    },
+    {
+      "id": 42,
+      "scene": "T05_knowledge",
+      "caption": "China, Korea, Tibet... door-door se students aate the. Aur kehte hain, entrance itna tough tha ki zyaadatar gate se hi laut jaate the!",
+      "vo": "\u091a\u0940\u0928, \u0915\u094b\u0930\u093f\u092f\u093e, \u0924\u093f\u092c\u094d\u092c\u0924\u2026 \u0926\u0942\u0930-\u0926\u0942\u0930 \u0938\u0947 students \u0906\u0924\u0947 \u0925\u0947\u0964 [chuckles] \u0914\u0930 \u0915\u0939\u0924\u0947 \u0939\u0948\u0902, entrance \u0907\u0924\u0928\u093e tough \u0925\u093e, \u0915\u093f \u091c\u093c\u094d\u092f\u093e\u0926\u093e\u0924\u0930 \u0924\u094b gate \u0938\u0947 \u0939\u0940 \u0932\u094c\u091f \u091c\u093e\u0924\u0947 \u0925\u0947!",
+      "start": 231.264,
+      "end": 239.847,
+      "duration": 8.583
+    },
+    {
+      "id": 43,
+      "scene": "T05_knowledge",
+      "caption": "China se aaye Xuanzang ne yahan saalon padhaai ki, aur sab kuchh likh kar gaye.",
+      "vo": "\u091a\u0940\u0928 \u0938\u0947 \u0906\u090f \u0939\u094d\u0935\u0947\u0928\u0938\u093e\u0902\u0917 \u0928\u0947 \u092f\u0939\u093e\u0901 \u0938\u093e\u0932\u094b\u0902 \u092a\u0922\u093c\u093e\u0908 \u0915\u0940\u2026 \u0914\u0930 \u0938\u092c \u0915\u0941\u091b \u0932\u093f\u0916 \u0915\u0930 \u0917\u090f\u0964",
+      "start": 240.247,
+      "end": 244.49,
+      "duration": 4.243
+    },
+    {
+      "id": 44,
+      "scene": "T05_knowledge",
+      "caption": "Baad mein Pala rajaon ne Bhagalpur ke paas banwaaya Vikramshila. Ek aur bada Mahavihara.",
+      "vo": "\u092c\u093e\u0926 \u092e\u0947\u0902 \u092a\u093e\u0932 \u0930\u093e\u091c\u093e\u0913\u0902 \u0928\u0947, \u092d\u093e\u0917\u0932\u092a\u0941\u0930 \u0915\u0947 \u092a\u093e\u0938 \u092c\u0928\u0935\u093e\u092f\u093e\u2026 \u0935\u093f\u0915\u094d\u0930\u092e\u0936\u093f\u0932\u093e\u0964 \u090f\u0915 \u0914\u0930 \u092c\u0921\u093c\u093e \u092e\u0939\u093e\u0935\u093f\u0939\u093e\u0930\u0964",
+      "start": 244.89,
+      "end": 250.84,
+      "duration": 5.95
+    },
+    {
+      "id": 45,
+      "scene": "T05_knowledge",
+      "caption": "Ek waqt tha, jab duniya padhne ke liye Bihar aati thi.",
+      "vo": "[warmly] \u0938\u094b\u091a\u093f\u090f \u0926\u094b\u0938\u094d\u0924\u094b\u0902\u2026 \u090f\u0915 \u0935\u0915\u093c\u094d\u0924 \u0925\u093e, \u091c\u092c \u0926\u0941\u0928\u093f\u092f\u093e \u092a\u0922\u093c\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u092c\u093f\u0939\u093e\u0930 \u0906\u0924\u0940 \u0925\u0940\u0964",
+      "start": 251.24,
+      "end": 255.792,
+      "duration": 4.551
+    },
+    {
+      "id": 46,
+      "scene": "T06_sher_shah",
+      "caption": "Phir baarahvi sadi ke aakhir mein, Bakhtiyar Khalji ki fauj aayi.",
+      "vo": "[serious] \u092b\u093f\u0930 \u092c\u093e\u0930\u0939\u0935\u0940\u0902 \u0938\u0926\u0940 \u0915\u0947 \u0906\u0916\u093c\u093f\u0930 \u092e\u0947\u0902\u2026 \u092c\u0916\u093c\u094d\u0924\u093f\u092f\u093e\u0930 \u0916\u093c\u093f\u0932\u091c\u0940 \u0915\u0940 \u092b\u093c\u094c\u091c \u0906\u0908\u0964",
+      "start": 256.392,
+      "end": 259.753,
+      "duration": 3.361
+    },
+    {
+      "id": 47,
+      "scene": "T06_sher_shah",
+      "caption": "Nalanda aur Vikramshila, dono tabaah ho gaye. Aur Bihar, Delhi ke Sultans ke haath mein chala gaya.",
+      "vo": "\u0928\u093e\u0932\u0902\u0926\u093e \u0914\u0930 \u0935\u093f\u0915\u094d\u0930\u092e\u0936\u093f\u0932\u093e, \u0926\u094b\u0928\u094b\u0902 \u0924\u092c\u093e\u0939 \u0939\u094b \u0917\u090f\u0964 \u0914\u0930 \u092c\u093f\u0939\u093e\u0930, \u0926\u093f\u0932\u094d\u0932\u0940 \u0915\u0947 \u0938\u0941\u0932\u094d\u0924\u093e\u0928\u094b\u0902 \u0915\u0947 \u0939\u093e\u0925 \u092e\u0947\u0902 \u091a\u0932\u093e \u0917\u092f\u093e\u0964",
+      "start": 260.153,
+      "end": 265.952,
+      "duration": 5.8
+    },
+    {
+      "id": 48,
+      "scene": "T06_sher_shah",
+      "caption": "Phir Sasaram se ek Afghan naujawaan utha. Naam tha Farid. Duniya use jaanti hai, Sher Shah Suri ke naam se.",
+      "vo": "[curious] \u092b\u093f\u0930 \u0938\u093e\u0938\u093e\u0930\u093e\u092e \u0938\u0947 \u090f\u0915 \u0905\u092b\u093c\u0917\u093c\u093e\u0928 \u0928\u094c\u091c\u0935\u093e\u0928 \u0909\u0920\u093e\u0964 \u0928\u093e\u092e \u0925\u093e \u092b\u093c\u0930\u0940\u0926\u2026 \u0926\u0941\u0928\u093f\u092f\u093e \u0909\u0938\u0947 \u091c\u093e\u0928\u0924\u0940 \u0939\u0948, \u0936\u0947\u0930\u0936\u093e\u0939 \u0938\u0942\u0930\u0940 \u0915\u0947 \u0928\u093e\u092e \u0938\u0947!",
+      "start": 266.352,
+      "end": 273.183,
+      "duration": 6.83
+    },
+    {
+      "id": 49,
+      "scene": "T06_sher_shah",
+      "caption": "Kehte hain, usne akele ek sher maar diya tha... isiliye naam pada, Sher Khan.",
+      "vo": "[chuckles] \u0915\u0939\u0924\u0947 \u0939\u0948\u0902, \u0909\u0938\u0928\u0947 \u0905\u0915\u0947\u0932\u0947 \u090f\u0915 \u0936\u0947\u0930 \u092e\u093e\u0930 \u0926\u093f\u092f\u093e \u0925\u093e\u2026 \u0907\u0938\u0940\u0932\u093f\u090f \u0928\u093e\u092e \u092a\u0921\u093c\u093e, \u0936\u0947\u0930 \u0916\u093c\u093e\u0928\u0964",
+      "start": 273.583,
+      "end": 278.933,
+      "duration": 5.35
+    },
+    {
+      "id": 50,
+      "scene": "T06_sher_shah",
+      "caption": "1539 mein Chausa mein, aur phir Kannauj mein, usne Mughal baadshah Humayun ko hara kar bhaga diya.",
+      "vo": "\u092a\u0902\u0926\u094d\u0930\u0939 \u0938\u094c \u0909\u0928\u0924\u093e\u0932\u0940\u0938 \u092e\u0947\u0902 \u091a\u094c\u0938\u093e \u092e\u0947\u0902, \u0914\u0930 \u092b\u093f\u0930 \u0915\u0928\u094d\u0928\u094c\u091c \u092e\u0947\u0902\u2026 [excited] \u0909\u0938\u0928\u0947 \u092e\u0941\u0917\u093c\u0932 \u092c\u093e\u0926\u0936\u093e\u0939 \u0939\u0941\u092e\u093e\u092f\u0942\u0901 \u0915\u094b \u0939\u0930\u093e\u0915\u0930 \u092d\u0917\u093e \u0926\u093f\u092f\u093e!",
+      "start": 279.333,
+      "end": 285.199,
+      "duration": 5.866
+    },
+    {
+      "id": 51,
+      "scene": "T06_sher_shah",
+      "caption": "Sirf paanch saal raaj kiya, par diya chaandi ka Rupiya. Aur Grand Trunk Road ko phir se banwaaya.",
+      "vo": "\u0938\u093f\u0930\u094d\u092b\u093c \u092a\u093e\u0901\u091a \u0938\u093e\u0932 \u0930\u093e\u091c \u0915\u093f\u092f\u093e\u2026 \u092a\u0930 \u0926\u093f\u092f\u093e \u091a\u093e\u0901\u0926\u0940 \u0915\u093e \u0930\u0941\u092a\u092f\u093e\u0964 \u0914\u0930 \u0917\u094d\u0930\u0948\u0902\u0921 \u091f\u094d\u0930\u0902\u0915 \u0930\u094b\u0921 \u0915\u094b \u092b\u093f\u0930 \u0938\u0947 \u092c\u0928\u0935\u093e\u092f\u093e\u0964",
+      "start": 285.599,
+      "end": 291.051,
+      "duration": 5.452
+    },
+    {
+      "id": 52,
+      "scene": "T06_sher_shah",
+      "caption": "Aaj jo rupaya aapki jeb mein hai na, uska naam wahin se chala.",
+      "vo": "[warmly] \u0906\u091c \u091c\u094b \u0930\u0941\u092a\u092f\u093e \u0906\u092a\u0915\u0940 \u091c\u0947\u092c \u092e\u0947\u0902 \u0939\u0948 \u0928\u093e\u2026 \u0909\u0938\u0915\u093e \u0928\u093e\u092e \u0935\u0939\u0940\u0902 \u0938\u0947 \u091a\u0932\u093e!",
+      "start": 291.451,
+      "end": 294.375,
+      "duration": 2.924
+    },
+    {
+      "id": 53,
+      "scene": "T06_sher_shah",
+      "caption": "Aur uska maqbara, Sasaram mein, ek jheel ke beechon-beech khada hai.",
+      "vo": "\u0914\u0930 \u0909\u0938\u0915\u093e \u092e\u0915\u093c\u092c\u0930\u093e, \u0938\u093e\u0938\u093e\u0930\u093e\u092e \u092e\u0947\u0902, \u090f\u0915 \u091d\u0940\u0932 \u0915\u0947 \u092c\u0940\u091a\u094b\u0902-\u092c\u0940\u091a \u0916\u0921\u093c\u093e \u0939\u0948\u0964",
+      "start": 294.775,
+      "end": 298.445,
+      "duration": 3.671
+    },
+    {
+      "id": 54,
+      "scene": "T06_sher_shah",
+      "caption": "Sher Shah ne hi Patna ko phir se basaaya, Ganga kinaare ek qile ke saath.",
+      "vo": "\u0936\u0947\u0930\u0936\u093e\u0939 \u0928\u0947 \u0939\u0940 \u092a\u091f\u0928\u093e \u0915\u094b \u092b\u093f\u0930 \u0938\u0947 \u092c\u0938\u093e\u092f\u093e, \u0917\u0902\u0917\u093e \u0915\u093f\u0928\u093e\u0930\u0947\u2026 \u090f\u0915 \u0915\u093c\u093f\u0932\u0947 \u0915\u0947 \u0938\u093e\u0925\u0964",
+      "start": 298.845,
+      "end": 303.026,
+      "duration": 4.181
+    },
+    {
+      "id": 55,
+      "scene": "T06_sher_shah",
+      "caption": "Aur 1666 mein, isi Patna mein paida hue Sikhon ke dasve Guru, Guru Gobind Singh ji.",
+      "vo": "[softly] \u0914\u0930 \u0938\u094b\u0932\u0939 \u0938\u094c \u091b\u093f\u092f\u093e\u0938\u0920 \u092e\u0947\u0902, \u0907\u0938\u0940 \u092a\u091f\u0928\u093e \u092e\u0947\u0902 \u092a\u0948\u0926\u093e \u0939\u0941\u090f\u2026 \u0938\u093f\u0916\u094b\u0902 \u0915\u0947 \u0926\u0938\u0935\u0947\u0902 \u0917\u0941\u0930\u0941, \u0917\u0941\u0930\u0941 \u0917\u094b\u092c\u093f\u0902\u0926 \u0938\u093f\u0902\u0939 \u091c\u0940\u0964",
+      "start": 303.426,
+      "end": 309.336,
+      "duration": 5.909
+    },
+    {
+      "id": 56,
+      "scene": "T06_sher_shah",
+      "caption": "Aaj wahan hai Takht Sri Patna Sahib. Sikhon ke paanch Takhton mein se ek.",
+      "vo": "\u0906\u091c \u0935\u0939\u093e\u0901 \u0939\u0948 \u0924\u0916\u093c\u094d\u0924 \u0936\u094d\u0930\u0940 \u092a\u091f\u0928\u093e \u0938\u093e\u0939\u093f\u092c\u0964 \u0938\u093f\u0916\u094b\u0902 \u0915\u0947 \u092a\u093e\u0901\u091a \u0924\u0916\u093c\u094d\u0924\u094b\u0902 \u092e\u0947\u0902 \u0938\u0947 \u090f\u0915\u0964",
+      "start": 309.736,
+      "end": 314.231,
+      "duration": 4.496
+    },
+    {
+      "id": 57,
+      "scene": "T07_company_1857",
+      "caption": "1764, Buxar. Ek taraf East India Company, doosri taraf Mir Qasim, Awadh ke Nawab aur Mughal baadshah.",
+      "vo": "[serious] \u0938\u0924\u094d\u0930\u0939 \u0938\u094c \u091a\u094c\u0902\u0938\u0920\u2026 \u092c\u0915\u094d\u0938\u0930\u0964 \u090f\u0915 \u0924\u0930\u092b\u093c East India Company\u2026 \u0926\u0942\u0938\u0930\u0940 \u0924\u0930\u092b\u093c \u092e\u0940\u0930 \u0915\u093c\u093e\u0938\u093f\u092e, \u0905\u0935\u0927 \u0915\u0947 \u0928\u0935\u093e\u092c, \u0914\u0930 \u092e\u0941\u0917\u093c\u0932 \u092c\u093e\u0926\u0936\u093e\u0939\u0964",
+      "start": 314.831,
+      "end": 323.738,
+      "duration": 8.907
+    },
+    {
+      "id": 58,
+      "scene": "T07_company_1857",
+      "caption": "Company jeet gayi. Aur Bengal, Bihar, Orissa ka poora lagaan Angrezon ke haath aa gaya.",
+      "vo": "Company \u091c\u0940\u0924 \u0917\u0908\u0964 \u0914\u0930 \u092c\u0902\u0917\u093e\u0932, \u092c\u093f\u0939\u093e\u0930, \u0909\u0921\u093c\u0940\u0938\u093e \u0915\u093e \u092a\u0942\u0930\u093e \u0932\u0917\u093e\u0928\u2026 \u0905\u0902\u0917\u094d\u0930\u0947\u091c\u093c\u094b\u0902 \u0915\u0947 \u0939\u093e\u0925 \u0906 \u0917\u092f\u093e\u0964",
+      "start": 324.138,
+      "end": 329.693,
+      "duration": 5.555
+    },
+    {
+      "id": 59,
+      "scene": "T07_company_1857",
+      "caption": "1770 mein bhayankar akaal pada. Bengal aur Bihar mein laakhon log mare.",
+      "vo": "[softly] \u0938\u0924\u094d\u0930\u0939 \u0938\u094c \u0938\u0924\u094d\u0924\u0930 \u092e\u0947\u0902 \u092d\u092f\u0902\u0915\u0930 \u0905\u0915\u093e\u0932 \u092a\u0921\u093c\u093e\u0964 \u092c\u0902\u0917\u093e\u0932 \u0914\u0930 \u092c\u093f\u0939\u093e\u0930 \u092e\u0947\u0902\u2026 \u0932\u093e\u0916\u094b\u0902 \u0932\u094b\u0917 \u092e\u0930\u0947\u0964",
+      "start": 330.093,
+      "end": 335.305,
+      "duration": 5.211
+    },
+    {
+      "id": 60,
+      "scene": "T07_company_1857",
+      "caption": "Uske baad Angrezon ne Patna mein banwaaya anaaj ka ek vishaal godaam, Golghar.",
+      "vo": "\u0909\u0938\u0915\u0947 \u092c\u093e\u0926 \u0905\u0902\u0917\u094d\u0930\u0947\u091c\u093c\u094b\u0902 \u0928\u0947 \u092a\u091f\u0928\u093e \u092e\u0947\u0902 \u092c\u0928\u0935\u093e\u092f\u093e, \u0905\u0928\u093e\u091c \u0915\u093e \u090f\u0915 \u0935\u093f\u0936\u093e\u0932 \u0917\u094b\u0926\u093e\u092e\u2026 \u0917\u094b\u0932\u0918\u0930\u0964",
+      "start": 335.705,
+      "end": 340.455,
+      "duration": 4.75
+    },
+    {
+      "id": 61,
+      "scene": "T07_company_1857",
+      "caption": "Par kehte hain, yeh kabhi poora bhara hi nahin gaya!",
+      "vo": "[chuckles] \u092a\u0930 \u092e\u091c\u093c\u0947 \u0915\u0940 \u092c\u093e\u0924\u2026 \u0915\u0939\u0924\u0947 \u0939\u0948\u0902, \u092f\u0947 \u0915\u092d\u0940 \u092a\u0942\u0930\u093e \u092d\u0930\u093e \u0939\u0940 \u0928\u0939\u0940\u0902 \u0917\u092f\u093e!",
+      "start": 340.855,
+      "end": 344.635,
+      "duration": 3.78
+    },
+    {
+      "id": 62,
+      "scene": "T07_company_1857",
+      "caption": "Phir aaya 1857. Aur Bihar mein bagaawat ka chehra bane, 80 saal ke Babu Veer Kunwar Singh.",
+      "vo": "\u092b\u093f\u0930 \u0906\u092f\u093e \u0905\u0920\u093e\u0930\u0939 \u0938\u094c \u0938\u0924\u094d\u0924\u093e\u0935\u0928\u0964 [proudly] \u0914\u0930 \u092c\u093f\u0939\u093e\u0930 \u092e\u0947\u0902 \u092c\u0917\u093c\u093e\u0935\u0924 \u0915\u093e \u091a\u0947\u0939\u0930\u093e \u092c\u0928\u0947\u2026 \u0905\u0938\u094d\u0938\u0940 \u0938\u093e\u0932 \u0915\u0947, \u092c\u093e\u092c\u0942 \u0935\u0940\u0930 \u0915\u0941\u0901\u0935\u0930 \u0938\u093f\u0902\u0939!",
+      "start": 345.035,
+      "end": 352.118,
+      "duration": 7.082
+    },
+    {
+      "id": 63,
+      "scene": "T07_company_1857",
+      "caption": "Jagdishpur ke is zamindaar ne mahinon tak Angrezon ko chhakaaya.",
+      "vo": "\u091c\u0917\u0926\u0940\u0936\u092a\u0941\u0930 \u0915\u0947 \u0907\u0938 \u091c\u093c\u092e\u0940\u0902\u0926\u093e\u0930 \u0928\u0947, \u092e\u0939\u0940\u0928\u094b\u0902 \u0924\u0915 \u0905\u0902\u0917\u094d\u0930\u0947\u091c\u093c\u094b\u0902 \u0915\u094b \u091b\u0915\u093e\u092f\u093e\u0964",
+      "start": 352.518,
+      "end": 355.769,
+      "duration": 3.251
+    },
+    {
+      "id": 64,
+      "scene": "T07_company_1857",
+      "caption": "Kehte hain, Ganga paar karte waqt haath mein goli lagi, toh unhone apna haath khud kaat kar Ganga ko arpan kar diya.",
+      "vo": "[serious] \u0915\u0939\u0924\u0947 \u0939\u0948\u0902, \u0917\u0902\u0917\u093e \u092a\u093e\u0930 \u0915\u0930\u0924\u0947 \u0935\u0915\u093c\u094d\u0924 \u0939\u093e\u0925 \u092e\u0947\u0902 \u0917\u094b\u0932\u0940 \u0932\u0917\u0940\u2026 \u0924\u094b \u0909\u0928\u094d\u0939\u094b\u0902\u0928\u0947 \u0905\u092a\u0928\u093e \u0939\u093e\u0925 \u0916\u093c\u0941\u0926 \u0915\u093e\u091f\u0915\u0930, \u0917\u0902\u0917\u093e \u0915\u094b \u0905\u0930\u094d\u092a\u0923 \u0915\u0930 \u0926\u093f\u092f\u093e\u0964",
+      "start": 356.169,
+      "end": 362.563,
+      "duration": 6.394
+    },
+    {
+      "id": 65,
+      "scene": "T07_company_1857",
+      "caption": "Aakhri ladaai jeeti, Jagdishpur par phir se apna jhanda fehraaya, aur kuchh hi din baad duniya chhod di.",
+      "vo": "\u0906\u0916\u093c\u093f\u0930\u0940 \u0932\u0921\u093c\u093e\u0908 \u091c\u0940\u0924\u0940, \u091c\u0917\u0926\u0940\u0936\u092a\u0941\u0930 \u092a\u0930 \u092b\u093f\u0930 \u0938\u0947 \u0905\u092a\u0928\u093e \u091d\u0902\u0921\u093e \u092b\u0939\u0930\u093e\u092f\u093e\u2026 [softly] \u0914\u0930 \u0915\u0941\u091b \u0939\u0940 \u0926\u093f\u0928 \u092c\u093e\u0926, \u0926\u0941\u0928\u093f\u092f\u093e \u091b\u094b\u0921\u093c \u0926\u0940\u0964",
+      "start": 362.963,
+      "end": 369.255,
+      "duration": 6.293
+    },
+    {
+      "id": 66,
+      "scene": "T08_bihar_formed",
+      "caption": "Ab tak Bihar, Bengal Presidency ka bas ek hissa tha.",
+      "vo": "\u0905\u092c \u0924\u0915 \u092c\u093f\u0939\u093e\u0930, \u092c\u0902\u0917\u093e\u0932 \u092a\u094d\u0930\u0947\u0938\u093f\u0921\u0947\u0902\u0938\u0940 \u0915\u093e\u2026 \u092c\u0938 \u090f\u0915 \u0939\u093f\u0938\u094d\u0938\u093e \u0925\u093e\u0964",
+      "start": 369.855,
+      "end": 373.88,
+      "duration": 4.024
+    },
+    {
+      "id": 67,
+      "scene": "T08_bihar_formed",
+      "caption": "Phir 22 March 1912 ko alag province bana, Bihar aur Orissa. Tabhi se yeh din manaaya jaata hai, Bihar Diwas.",
+      "vo": "[warmly] \u092b\u093f\u0930 \u092c\u093e\u0908\u0938 \u092e\u093e\u0930\u094d\u091a, \u0909\u0928\u094d\u0928\u0940\u0938 \u0938\u094c \u092c\u093e\u0930\u0939 \u0915\u094b, \u0905\u0932\u0917 province \u092c\u0928\u093e\u2026 \u092c\u093f\u0939\u093e\u0930 \u0914\u0930 \u0909\u0921\u093c\u0940\u0938\u093e\u0964 \u0924\u092d\u0940 \u0938\u0947 \u092f\u0947 \u0926\u093f\u0928 \u092e\u0928\u093e\u092f\u093e \u091c\u093e\u0924\u093e \u0939\u0948\u2026 \u092c\u093f\u0939\u093e\u0930 \u0926\u093f\u0935\u0938!",
+      "start": 374.28,
+      "end": 382.616,
+      "duration": 8.336
+    },
+    {
+      "id": 68,
+      "scene": "T08_bihar_formed",
+      "caption": "Aur 1936 mein Orissa bhi alag ho gaya.",
+      "vo": "\u0914\u0930 \u0909\u0928\u094d\u0928\u0940\u0938 \u0938\u094c \u091b\u0924\u094d\u0924\u0940\u0938 \u092e\u0947\u0902, \u0909\u0921\u093c\u0940\u0938\u093e \u092d\u0940 \u0905\u0932\u0917 \u0939\u094b \u0917\u092f\u093e\u0964",
+      "start": 383.016,
+      "end": 385.614,
+      "duration": 2.599
+    },
+    {
+      "id": 69,
+      "scene": "T08_bihar_formed",
+      "caption": "1917 mein Champaran ke ek kisaan, Rajkumar Shukla, Gandhi ji ke peechhe hi pad gaye.",
+      "vo": "[chuckles] \u0909\u0928\u094d\u0928\u0940\u0938 \u0938\u094c \u0938\u0924\u094d\u0930\u0939 \u092e\u0947\u0902, \u091a\u0902\u092a\u093e\u0930\u0923 \u0915\u0947 \u090f\u0915 \u0915\u093f\u0938\u093e\u0928, \u0930\u093e\u091c\u0915\u0941\u092e\u093e\u0930 \u0936\u0941\u0915\u094d\u0932\u2026 \u0917\u093e\u0902\u0927\u0940 \u091c\u0940 \u0915\u0947 \u092a\u0940\u091b\u0947 \u0939\u0940 \u092a\u0921\u093c \u0917\u090f!",
+      "start": 386.014,
+      "end": 391.965,
+      "duration": 5.951
+    },
+    {
+      "id": 70,
+      "scene": "T08_bihar_formed",
+      "caption": "Bole, chaliye, khud dekhiye... Angrez humse zabardasti neel ki kheti karwaate hain.",
+      "vo": "\u092c\u094b\u0932\u0947, \u091a\u0932\u093f\u090f, \u0916\u093c\u0941\u0926 \u0926\u0947\u0916\u093f\u090f\u2026 \u0905\u0902\u0917\u094d\u0930\u0947\u091c\u093c \u0939\u092e\u0938\u0947 \u091c\u093c\u092c\u0930\u0926\u0938\u094d\u0924\u0940 \u0928\u0940\u0932 \u0915\u0940 \u0916\u0947\u0924\u0940 \u0915\u0930\u0935\u093e\u0924\u0947 \u0939\u0948\u0902\u0964",
+      "start": 392.365,
+      "end": 396.957,
+      "duration": 4.592
+    },
+    {
+      "id": 71,
+      "scene": "T08_bihar_formed",
+      "caption": "Gandhi ji aaye. Aur Champaran bana, Bharat mein unka pehla Satyagraha.",
+      "vo": "\u0917\u093e\u0902\u0927\u0940 \u091c\u0940 \u0906\u090f\u0964 \u0914\u0930 \u091a\u0902\u092a\u093e\u0930\u0923 \u092c\u0928\u093e\u2026 \u092d\u093e\u0930\u0924 \u092e\u0947\u0902 \u0909\u0928\u0915\u093e \u092a\u0939\u0932\u093e \u0938\u0924\u094d\u092f\u093e\u0917\u094d\u0930\u0939\u0964",
+      "start": 397.357,
+      "end": 401.877,
+      "duration": 4.52
+    },
+    {
+      "id": 72,
+      "scene": "T08_bihar_formed",
+      "caption": "Angrezon ko jhukna pada. Aur yahin se Gandhi ji poore desh ke neta ban gaye.",
+      "vo": "[proudly] \u0905\u0902\u0917\u094d\u0930\u0947\u091c\u093c\u094b\u0902 \u0915\u094b \u091d\u0941\u0915\u0928\u093e \u092a\u0921\u093c\u093e! \u0914\u0930 \u092f\u0939\u0940\u0902 \u0938\u0947 \u0917\u093e\u0902\u0927\u0940 \u091c\u0940, \u092a\u0942\u0930\u0947 \u0926\u0947\u0936 \u0915\u0947 \u0928\u0947\u0924\u093e \u092c\u0928 \u0917\u090f\u0964",
+      "start": 402.277,
+      "end": 406.805,
+      "duration": 4.528
+    },
+    {
+      "id": 73,
+      "scene": "T08_bihar_formed",
+      "caption": "Aur isi Bihar ke Ziradei gaon se the Dr. Rajendra Prasad, azaad Bharat ke pehle Rashtrapati.",
+      "vo": "\u0914\u0930 \u0907\u0938\u0940 \u092c\u093f\u0939\u093e\u0930 \u0915\u0947 \u091c\u093c\u0940\u0930\u093e\u0926\u0947\u0908 \u0917\u093e\u0901\u0935 \u0938\u0947 \u0925\u0947, \u0921\u0949\u0915\u094d\u091f\u0930 \u0930\u093e\u091c\u0947\u0902\u0926\u094d\u0930 \u092a\u094d\u0930\u0938\u093e\u0926\u0964 \u0906\u091c\u093c\u093e\u0926 \u092d\u093e\u0930\u0924 \u0915\u0947 \u092a\u0939\u0932\u0947 \u0930\u093e\u0937\u094d\u091f\u094d\u0930\u092a\u0924\u093f\u0964",
+      "start": 407.205,
+      "end": 413.398,
+      "duration": 6.193
+    },
+    {
+      "id": 74,
+      "scene": "T09_today",
+      "caption": "Azaadi ke baad, 1974 mein, Patna ke Gandhi Maidan se ek awaaz uthi.",
+      "vo": "\u0906\u091c\u093c\u093e\u0926\u0940 \u0915\u0947 \u092c\u093e\u0926, \u0909\u0928\u094d\u0928\u0940\u0938 \u0938\u094c \u091a\u094c\u0939\u0924\u094d\u0924\u0930 \u092e\u0947\u0902\u2026 \u092a\u091f\u0928\u093e \u0915\u0947 \u0917\u093e\u0902\u0927\u0940 \u092e\u0948\u0926\u093e\u0928 \u0938\u0947 \u090f\u0915 \u0906\u0935\u093e\u091c\u093c \u0909\u0920\u0940\u0964",
+      "start": 413.998,
+      "end": 419.366,
+      "duration": 5.368
+    },
+    {
+      "id": 75,
+      "scene": "T09_today",
+      "caption": "Jayaprakash Narayan, yaani JP ne naara diya, Sampoorna Kranti!",
+      "vo": "[excited] \u091c\u092f\u092a\u094d\u0930\u0915\u093e\u0936 \u0928\u093e\u0930\u093e\u092f\u0923, \u092f\u093e\u0928\u0940 JP\u2026 \u0928\u0947 \u0928\u093e\u0930\u093e \u0926\u093f\u092f\u093e, \u0938\u092e\u094d\u092a\u0942\u0930\u094d\u0923 \u0915\u094d\u0930\u093e\u0902\u0924\u093f!",
+      "start": 419.766,
+      "end": 424.857,
+      "duration": 5.091
+    },
+    {
+      "id": 76,
+      "scene": "T09_today",
+      "caption": "Yeh andolan poore desh mein phaila, aur Delhi ki sarkaar tak hil gayi.",
+      "vo": "\u092f\u0947 \u0906\u0902\u0926\u094b\u0932\u0928 \u092a\u0942\u0930\u0947 \u0926\u0947\u0936 \u092e\u0947\u0902 \u092b\u0948\u0932\u093e\u2026 \u0914\u0930 \u0926\u093f\u0932\u094d\u0932\u0940 \u0915\u0940 \u0938\u0930\u0915\u093e\u0930 \u0924\u0915 \u0939\u093f\u0932 \u0917\u0908\u0964",
+      "start": 425.257,
+      "end": 429.086,
+      "duration": 3.829
+    },
+    {
+      "id": 77,
+      "scene": "T09_today",
+      "caption": "Phir 15 November 2000 ko, Bihar ka dakshini hissa alag hua, aur bana naya state, Jharkhand.",
+      "vo": "\u092b\u093f\u0930 \u092a\u0902\u0926\u094d\u0930\u0939 \u0928\u0935\u0902\u092c\u0930, \u0926\u094b \u0939\u091c\u093c\u093e\u0930 \u0915\u094b, \u092c\u093f\u0939\u093e\u0930 \u0915\u093e \u0926\u0915\u094d\u0937\u093f\u0923\u0940 \u0939\u093f\u0938\u094d\u0938\u093e \u0905\u0932\u0917 \u0939\u0941\u0906\u2026 \u0914\u0930 \u092c\u0928\u093e \u0928\u092f\u093e state, \u091d\u093e\u0930\u0916\u0902\u0921\u0964",
+      "start": 429.486,
+      "end": 435.794,
+      "duration": 6.308
+    },
+    {
+      "id": 78,
+      "scene": "T09_today",
+      "caption": "Koyla, loha, khadaanein, zyaadatar Jharkhand mein chali gayin. Bihar ke paas bachin nadiyaan, khet... aur log.",
+      "vo": "[serious] \u0915\u094b\u092f\u0932\u093e, \u0932\u094b\u0939\u093e, \u0916\u0926\u093e\u0928\u0947\u0902\u2026 \u091c\u093c\u094d\u092f\u093e\u0926\u093e\u0924\u0930 \u091d\u093e\u0930\u0916\u0902\u0921 \u092e\u0947\u0902 \u091a\u0932\u0940 \u0917\u0908\u0902\u0964 \u092c\u093f\u0939\u093e\u0930 \u0915\u0947 \u092a\u093e\u0938 \u092c\u091a\u0940\u0902, \u0928\u0926\u093f\u092f\u093e\u0901, \u0916\u0947\u0924\u2026 \u0914\u0930 \u0932\u094b\u0917\u0964",
+      "start": 436.194,
+      "end": 444.475,
+      "duration": 8.281
+    },
+    {
+      "id": 79,
+      "scene": "T09_today",
+      "caption": "Aur yahi log Bihar ki sabse badi taaqat hain. Desh ke sabse jawaan states mein se ek.",
+      "vo": "[proudly] \u0914\u0930 \u092f\u0939\u0940 \u0932\u094b\u0917, \u092c\u093f\u0939\u093e\u0930 \u0915\u0940 \u0938\u092c\u0938\u0947 \u092c\u0921\u093c\u0940 \u0924\u093e\u0915\u093c\u0924 \u0939\u0948\u0902\u0964 \u0926\u0947\u0936 \u0915\u0947 \u0938\u092c\u0938\u0947 \u091c\u0935\u093e\u0928 states \u092e\u0947\u0902 \u0938\u0947 \u090f\u0915!",
+      "start": 444.875,
+      "end": 450.711,
+      "duration": 5.836
+    },
+    {
+      "id": 80,
+      "scene": "T09_today",
+      "caption": "Civil services ki taiyaari ho, ya koi bhi bada shehar, Bihar ke log har jagah milenge.",
+      "vo": "[warmly] Civil services \u0915\u0940 \u0924\u0948\u092f\u093e\u0930\u0940 \u0939\u094b, \u092f\u093e \u0915\u094b\u0908 \u092d\u0940 \u092c\u0921\u093c\u093e \u0936\u0939\u0930\u2026 \u092c\u093f\u0939\u093e\u0930 \u0915\u0947 \u0932\u094b\u0917, \u0906\u092a\u0915\u094b \u0939\u0930 \u091c\u0917\u0939 \u092e\u093f\u0932\u0947\u0902\u0917\u0947\u0964",
+      "start": 451.111,
+      "end": 456.412,
+      "duration": 5.301
+    },
+    {
+      "id": 81,
+      "scene": "T09_today",
+      "caption": "Aur Chhath Puja? Ab Delhi se Dubai aur New York tak manaayi jaati hai.",
+      "vo": "[curious] \u0914\u0930 \u091b\u0920 \u092a\u0942\u091c\u093e? \u0905\u092c \u0926\u093f\u0932\u094d\u0932\u0940 \u0938\u0947 \u0926\u0941\u092c\u0908\u2026 \u0914\u0930 New York \u0924\u0915 \u092e\u0928\u093e\u0908 \u091c\u093e\u0924\u0940 \u0939\u0948!",
+      "start": 456.812,
+      "end": 460.917,
+      "duration": 4.104
+    },
+    {
+      "id": 82,
+      "scene": "T10_cities",
+      "caption": "Ab asli mazaa! Bihar ke shehar, aur unki pehchaan.",
+      "vo": "[excited] \u0914\u0930 \u0905\u092c, \u0905\u0938\u0932\u0940 \u092e\u091c\u093c\u093e! \u092c\u093f\u0939\u093e\u0930 \u0915\u0947 \u0936\u0939\u0930\u2026 \u0914\u0930 \u0909\u0928\u0915\u0940 \u092a\u0939\u091a\u093e\u0928\u0964",
+      "start": 461.517,
+      "end": 465.618,
+      "duration": 4.101
+    },
+    {
+      "id": 83,
+      "scene": "T10_cities",
+      "caption": "Patna, capital. Golghar, Gandhi Maidan, aur Patna Sahib.",
+      "vo": "\u092a\u091f\u0928\u093e, capital\u0964 \u0917\u094b\u0932\u0918\u0930, \u0917\u093e\u0902\u0927\u0940 \u092e\u0948\u0926\u093e\u0928, \u0914\u0930 \u092a\u091f\u0928\u093e \u0938\u093e\u0939\u093f\u092c\u0964",
+      "start": 466.018,
+      "end": 470.191,
+      "duration": 4.173
+    },
+    {
+      "id": 84,
+      "scene": "T10_cities",
+      "caption": "Gaya, jahan log apne poorvajon ke liye pind-daan karne aate hain. Aur paas mein, Bodh Gaya.",
+      "vo": "\u0917\u092f\u093e, \u091c\u0939\u093e\u0901 \u0932\u094b\u0917 \u0905\u092a\u0928\u0947 \u092a\u0942\u0930\u094d\u0935\u091c\u094b\u0902 \u0915\u0947 \u0932\u093f\u090f \u092a\u093f\u0902\u0921\u0926\u093e\u0928 \u0915\u0930\u0928\u0947 \u0906\u0924\u0947 \u0939\u0948\u0902\u0964 \u0914\u0930 \u092a\u093e\u0938 \u092e\u0947\u0902\u2026 \u092c\u094b\u0927\u0917\u092f\u093e\u0964",
+      "start": 470.591,
+      "end": 475.713,
+      "duration": 5.122
+    },
+    {
+      "id": 85,
+      "scene": "T10_cities",
+      "caption": "Rajgir. Garam paani ke kund, aur pahaadi par Vishwa Shanti Stupa.",
+      "vo": "\u0930\u093e\u091c\u0917\u0940\u0930\u0964 \u0917\u0930\u094d\u092e \u092a\u093e\u0928\u0940 \u0915\u0947 \u0915\u0941\u0902\u0921, \u0914\u0930 \u092a\u0939\u093e\u0921\u093c\u0940 \u092a\u0930\u2026 \u0935\u093f\u0936\u094d\u0935 \u0936\u093e\u0902\u0924\u093f \u0938\u094d\u0924\u0942\u092a\u0964",
+      "start": 476.113,
+      "end": 480.474,
+      "duration": 4.361
+    },
+    {
+      "id": 86,
+      "scene": "T10_cities",
+      "caption": "Nalanda, jahan purane khandaharon ke paas phir se nayi Nalanda University khadi hai.",
+      "vo": "\u0928\u093e\u0932\u0902\u0926\u093e, \u091c\u0939\u093e\u0901 \u092a\u0941\u0930\u093e\u0928\u0947 \u0916\u0902\u0921\u0939\u0930\u094b\u0902 \u0915\u0947 \u092a\u093e\u0938\u2026 \u092b\u093f\u0930 \u0938\u0947 \u0928\u0908 \u0928\u093e\u0932\u0902\u0926\u093e \u092f\u0942\u0928\u093f\u0935\u0930\u094d\u0938\u093f\u091f\u0940 \u0916\u0921\u093c\u0940 \u0939\u0948\u0964",
+      "start": 480.874,
+      "end": 485.447,
+      "duration": 4.573
+    },
+    {
+      "id": 87,
+      "scene": "T10_cities",
+      "caption": "Bhagalpur, Silk City. Yahan ka Tussar silk door-door tak jaata hai.",
+      "vo": "\u092d\u093e\u0917\u0932\u092a\u0941\u0930, silk city! \u092f\u0939\u093e\u0901 \u0915\u093e \u0924\u0938\u0930 \u0938\u093f\u0932\u094d\u0915, \u0926\u0942\u0930-\u0926\u0942\u0930 \u0924\u0915 \u091c\u093e\u0924\u093e \u0939\u0948\u0964",
+      "start": 485.847,
+      "end": 490.094,
+      "duration": 4.247
+    },
+    {
+      "id": 88,
+      "scene": "T10_cities",
+      "caption": "Muzaffarpur ki Shahi Litchi. Itni famous, ki use GI tag mila hai.",
+      "vo": "\u092e\u0941\u091c\u093c\u092b\u093c\u094d\u092b\u093c\u0930\u092a\u0941\u0930 \u0915\u0940 \u0936\u093e\u0939\u0940 \u0932\u0940\u091a\u0940\u0964 [proudly] \u0907\u0924\u0928\u0940 famous, \u0915\u093f \u0909\u0938\u0947 GI tag \u092e\u093f\u0932\u093e \u0939\u0948!",
+      "start": 490.494,
+      "end": 494.727,
+      "duration": 4.233
+    },
+    {
+      "id": 89,
+      "scene": "T10_cities",
+      "caption": "Madhubani aur Darbhanga, Mithila ki dharti. Madhubani painting aur makhana.",
+      "vo": "\u092e\u0927\u0941\u092c\u0928\u0940 \u0914\u0930 \u0926\u0930\u092d\u0902\u0917\u093e, \u092e\u093f\u0925\u093f\u0932\u093e \u0915\u0940 \u0927\u0930\u0924\u0940\u0964 \u092e\u0927\u0941\u092c\u0928\u0940 painting\u2026 \u0914\u0930 \u092e\u0916\u093e\u0928\u093e\u0964",
+      "start": 495.127,
+      "end": 499.785,
+      "duration": 4.659
+    },
+    {
+      "id": 90,
+      "scene": "T10_cities",
+      "caption": "Bharat ka zyaadatar makhana, Bihar mein hi ugta hai.",
+      "vo": "[curious] \u092a\u0924\u093e \u0939\u0948? \u092d\u093e\u0930\u0924 \u0915\u093e \u091c\u093c\u094d\u092f\u093e\u0926\u093e\u0924\u0930 \u092e\u0916\u093e\u0928\u093e, \u092c\u093f\u0939\u093e\u0930 \u092e\u0947\u0902 \u0939\u0940 \u0909\u0917\u0924\u093e \u0939\u0948\u0964",
+      "start": 500.185,
+      "end": 503.32,
+      "duration": 3.135
+    },
+    {
+      "id": 91,
+      "scene": "T10_cities",
+      "caption": "Sitamarhi, jahan maana jaata hai, Maa Sita ka janm hua.",
+      "vo": "\u0938\u0940\u0924\u093e\u092e\u0922\u093c\u0940, \u091c\u0939\u093e\u0901 \u092e\u093e\u0928\u093e \u091c\u093e\u0924\u093e \u0939\u0948, \u092e\u093e\u0924\u093e \u0938\u0940\u0924\u093e \u0915\u093e \u091c\u0928\u094d\u092e \u0939\u0941\u0906\u0964",
+      "start": 503.72,
+      "end": 507.048,
+      "duration": 3.328
+    },
+    {
+      "id": 92,
+      "scene": "T10_cities",
+      "caption": "Sasaram, Sher Shah ka maqbara. Munger, Yoga ka school.",
+      "vo": "\u0938\u093e\u0938\u093e\u0930\u093e\u092e, \u0936\u0947\u0930\u0936\u093e\u0939 \u0915\u093e \u092e\u0915\u093c\u092c\u0930\u093e\u0964 \u092e\u0941\u0902\u0917\u0947\u0930, \u092f\u094b\u0917 \u0915\u093e school\u0964",
+      "start": 507.448,
+      "end": 511.393,
+      "duration": 3.946
+    },
+    {
+      "id": 93,
+      "scene": "T10_cities",
+      "caption": "Hajipur ke kele, aur Sonepur ka mela, jise Asia ke sabse bade pashu melon mein gina jaata hai.",
+      "vo": "\u0939\u093e\u091c\u0940\u092a\u0941\u0930 \u0915\u0947 \u0915\u0947\u0932\u0947\u2026 \u0914\u0930 \u0938\u094b\u0928\u092a\u0941\u0930 \u0915\u093e \u092e\u0947\u0932\u093e, \u091c\u093f\u0938\u0947 \u090f\u0936\u093f\u092f\u093e \u0915\u0947 \u0938\u092c\u0938\u0947 \u092c\u0921\u093c\u0947 \u092a\u0936\u0941 \u092e\u0947\u0932\u094b\u0902 \u092e\u0947\u0902 \u0917\u093f\u0928\u093e \u091c\u093e\u0924\u093e \u0939\u0948\u0964",
+      "start": 511.793,
+      "end": 517.467,
+      "duration": 5.673
+    },
+    {
+      "id": 94,
+      "scene": "T10_cities",
+      "caption": "Aur khaane mein? Litti-chokha, sattu, Gaya ka tilkut, aur Silao ka khaja!",
+      "vo": "[laughs] \u0914\u0930 \u0916\u093e\u0928\u0947 \u092e\u0947\u0902? \u0932\u093f\u091f\u094d\u091f\u0940-\u091a\u094b\u0916\u093e, \u0938\u0924\u094d\u0924\u0942, \u0917\u092f\u093e \u0915\u093e \u0924\u093f\u0932\u0915\u0941\u091f\u2026 \u0914\u0930 \u0938\u093f\u0932\u093e\u0935 \u0915\u093e \u0916\u093e\u091c\u093e!",
+      "start": 517.867,
+      "end": 523.453,
+      "duration": 5.586
+    },
+    {
+      "id": 95,
+      "scene": "T10_cities",
+      "caption": "Ek baar litti-chokha kha liya na, toh pizza bhool jaaoge.",
+      "vo": "[chuckles] \u0938\u091a \u0915\u0939\u0942\u0901, \u090f\u0915 \u092c\u093e\u0930 \u0932\u093f\u091f\u094d\u091f\u0940-\u091a\u094b\u0916\u093e \u0916\u093e \u0932\u093f\u092f\u093e \u0928\u093e\u2026 \u0924\u094b pizza \u092d\u0942\u0932 \u091c\u093e\u0913\u0917\u0947!",
+      "start": 523.853,
+      "end": 528.123,
+      "duration": 4.27
+    },
+    {
+      "id": 96,
+      "scene": "T11_end",
+      "caption": "Toh yeh hai Bihar. Jahan duniya ko Buddha ka gyaan mila, republic mila, aur ek vishaal empire mila.",
+      "vo": "[warmly] \u0924\u094b \u092f\u0947 \u0939\u0948 \u092c\u093f\u0939\u093e\u0930\u0964 \u091c\u0939\u093e\u0901 \u0926\u0941\u0928\u093f\u092f\u093e \u0915\u094b \u092c\u0941\u0926\u094d\u0927 \u0915\u093e \u091c\u094d\u091e\u093e\u0928 \u092e\u093f\u0932\u093e, \u0917\u0923\u0930\u093e\u091c\u094d\u092f \u092e\u093f\u0932\u093e\u2026 \u0914\u0930 \u090f\u0915 \u0935\u093f\u0936\u093e\u0932 \u0938\u093e\u092e\u094d\u0930\u093e\u091c\u094d\u092f \u092e\u093f\u0932\u093e\u0964",
+      "start": 528.723,
+      "end": 535.703,
+      "duration": 6.98
+    },
+    {
+      "id": 97,
+      "scene": "T11_end",
+      "caption": "Raaj badle, rajdhaniyaan badlin, border badle.",
+      "vo": "\u0930\u093e\u091c \u092c\u0926\u0932\u0947, \u0930\u093e\u091c\u0927\u093e\u0928\u093f\u092f\u093e\u0901 \u092c\u0926\u0932\u0940\u0902, border \u092c\u0926\u0932\u0947\u0964",
+      "start": 536.103,
+      "end": 539.143,
+      "duration": 3.04
+    },
+    {
+      "id": 98,
+      "scene": "T11_end",
+      "caption": "Par Nalanda ki tarah, Bihar har baar phir se uth khada hota hai.",
+      "vo": "[softly] \u092a\u0930 \u0928\u093e\u0932\u0902\u0926\u093e \u0915\u0940 \u0924\u0930\u0939\u2026 \u092c\u093f\u0939\u093e\u0930 \u0939\u0930 \u092c\u093e\u0930, \u092b\u093f\u0930 \u0938\u0947 \u0909\u0920 \u0916\u0921\u093c\u093e \u0939\u094b\u0924\u093e \u0939\u0948\u0964",
+      "start": 539.543,
+      "end": 543.607,
+      "duration": 4.064
+    },
+    {
+      "id": 99,
+      "scene": "T11_end",
+      "caption": "Aur Ganga? Woh yahan se aage, Bengal ki or behti rehti hai.",
+      "vo": "\u0914\u0930 \u0917\u0902\u0917\u093e? \u0935\u094b \u092f\u0939\u093e\u0901 \u0938\u0947 \u0906\u0917\u0947\u2026 \u092c\u0902\u0917\u093e\u0932 \u0915\u0940 \u0913\u0930 \u092c\u0939\u0924\u0940 \u0930\u0939\u0924\u0940 \u0939\u0948\u0964",
+      "start": 544.007,
+      "end": 547.635,
+      "duration": 3.629
+    },
+    {
+      "id": 100,
+      "scene": "T11_end",
+      "caption": "Agle episode mein kis state ki kahaani sunna chahoge? Comment mein batao!",
+      "vo": "[excited] \u0905\u092c \u0906\u092a \u092c\u0924\u093e\u0907\u090f\u2026 \u0905\u0917\u0932\u0947 episode \u092e\u0947\u0902, \u0915\u093f\u0938 state \u0915\u0940 \u0915\u0939\u093e\u0928\u0940 \u0938\u0941\u0928\u0928\u093e \u091a\u093e\u0939\u094b\u0917\u0947? Comment \u092e\u0947\u0902 \u091c\u093c\u0930\u0942\u0930 \u092c\u0924\u093e\u0928\u093e!",
+      "start": 548.035,
+      "end": 553.021,
+      "duration": 4.985
+    },
+    {
+      "id": 101,
+      "scene": "T11_end",
+      "caption": "Jitna Jaana, Utna Anjaana. Subscribe karo, XSifar.",
+      "vo": "[warmly] \u091c\u093f\u0924\u0928\u093e \u091c\u093e\u0928\u093e\u2026 \u0909\u0924\u0928\u093e \u0905\u0928\u091c\u093e\u0928\u093e\u0964 Subscribe \u0915\u0930\u094b, \u090f\u0915\u094d\u0938-\u0938\u093f\u092b\u093c\u0930\u0964",
+      "start": 553.421,
+      "end": 557.047,
+      "duration": 3.626
+    }
+  ]
+}

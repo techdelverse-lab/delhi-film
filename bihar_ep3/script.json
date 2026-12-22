@@ -1,0 +1,890 @@
+{
+ "title": "Bihar — ढाई हज़ार साल की कहानी (EP 3)",
+ "takes": [
+  {
+   "take": "T01_cold_open",
+   "lines": [
+    {
+     "id": 1,
+     "text": "San 1193 ke aaspaas. Nalanda, Bihar.",
+     "spoken": "[curious] सन ग्यारह सौ तिरानवे के आसपास। नालंदा। बिहार।",
+     "hero": "nalanda burning",
+     "typed": "NALANDA · ~1193",
+     "text_dev": "सन 1193 के आसपास। Nalanda, Bihar।"
+    },
+    {
+     "id": 2,
+     "text": "Duniya ki sabse purani universities mein se ek. Hazaaron students, anginat kitaabein.",
+     "spoken": "[warmly] दुनिया की सबसे पुरानी universities में से एक! हज़ारों students… अनगिनत किताबें।",
+     "hero": "nalanda scholars",
+     "typed": "",
+     "text_dev": "दुनिया की सबसे पुरानी universities में से एक। हज़ारों students, अनगिनत किताबें।"
+    },
+    {
+     "id": 3,
+     "text": "Phir hamla hua. Aur kehte hain, uski library ki aag mahinon tak jalti rahi.",
+     "spoken": "[serious] और फिर… हमला हुआ। [whispers] कहते हैं, उसकी library की आग… महीनों तक जलती रही।",
+     "hero": "fire",
+     "typed": "महीनों तक आग",
+     "text_dev": "फिर हमला हुआ। और कहते हैं, उसकी library की आग महीनों तक जलती रही।"
+    },
+    {
+     "id": 4,
+     "text": "Par Bihar ki kahaani is aag se bahut, bahut purani hai.",
+     "spoken": "[softly] पर दोस्तों, बिहार की कहानी… इस आग से बहुत, बहुत पुरानी है।",
+     "hero": "",
+     "typed": "",
+     "text_dev": "पर Bihar की कहानी इस आग से बहुत पुरानी है।"
+    },
+    {
+     "id": 5,
+     "text": "Buddha ko gyaan yahin mila. Mahavira yahin paida hue.",
+     "spoken": "[excited] बुद्ध को ज्ञान यहीं मिला! महावीर यहीं पैदा हुए!",
+     "hero": "bodhi tree",
+     "typed": "",
+     "text_dev": "Buddha को ज्ञान यहीं मिला। Mahavira यहीं पैदा हुए।"
+    },
+    {
+     "id": 6,
+     "text": "Chanakya, Chandragupta, Ashoka, Aryabhata, Guru Gobind Singh... sabki kahaani isi zameen se judi hai.",
+     "spoken": "चाणक्य, चंद्रगुप्त, अशोक, आर्यभट, गुरु गोबिंद सिंह… [proudly] सबकी कहानी, इसी ज़मीन से जुड़ी है।",
+     "hero": "name wall",
+     "typed": "",
+     "text_dev": "Chanakya, Chandragupta, Ashoka, Aryabhata, Guru Gobind Singh, सबकी कहानी इसी ज़मीन से जुड़ी है।"
+    },
+    {
+     "id": 7,
+     "text": "Toh chalo, aaj samajhte hain Bihar ki kahaani. Dhai hazaar saal, bilkul seedhi bhasha mein.",
+     "spoken": "[warmly] तो चलिए, आज मेरे साथ समझते हैं बिहार की कहानी। ढाई हज़ार साल… बिल्कुल सीधी भाषा में।",
+     "hero": "title",
+     "typed": "EP 3 · BIHAR",
+     "text_dev": "तो चलो, आज समझते हैं Bihar की कहानी। ढाई हज़ार साल, बिल्कुल सीधी भाषा में।"
+    }
+   ]
+  },
+  {
+   "take": "T02_geography",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Pehle thodi geography. Map dekho.",
+     "spoken": "[warmly] तो पहले, थोड़ी सी geography। ज़रा Map देखिए।",
+     "hero": "India map",
+     "typed": "",
+     "text_dev": "पहले थोड़ी geography। Map देखो।"
+    },
+    {
+     "id": 9,
+     "text": "Bihar, UP ke theek poorab mein hai. Aur Ganga UP se nikal kar seedhe Bihar mein aati hai.",
+     "spoken": "बिहार, यूपी के ठीक पूरब में है। और गंगा, यूपी से निकलकर… सीधे बिहार में आती है।",
+     "hero": "ganga flows in",
+     "typed": "",
+     "text_dev": "Bihar, UP के ठीक पूरब में है। और गंगा UP से निकलकर सीधे Bihar में आती है।"
+    },
+    {
+     "id": 10,
+     "text": "Aur Bihar ko beech se do hisson mein baant deti hai. Uttar Bihar, Dakshin Bihar.",
+     "spoken": "और बिहार को बीच से दो हिस्सों में बाँट देती है। उत्तर बिहार… और दक्षिण बिहार।",
+     "hero": "north/south split",
+     "typed": "",
+     "text_dev": "और Bihar को बीच से दो हिस्सों में बाँट देती है। उत्तर बिहार, दक्षिण बिहार।"
+    },
+    {
+     "id": 11,
+     "text": "Area kareeb 94 hazaar square kilometre. 38 districts.",
+     "spoken": "Area? करीब चौरानवे हज़ार square kilometre। अड़तीस districts।",
+     "hero": "stats",
+     "typed": "94,163 KM² · 38 DISTRICTS",
+     "text_dev": "Area करीब 94 हज़ार square kilometre। 38 districts।"
+    },
+    {
+     "id": 12,
+     "text": "Par aabaadi? Kareeb 13 crore! Desh ke top three states mein.",
+     "spoken": "[excited] पर आबादी? करीब तेरह करोड़! देश के top three states में!",
+     "hero": "population",
+     "typed": "~13 करोड़",
+     "text_dev": "पर आबादी? करीब 13 करोड़। देश के top three states में।"
+    },
+    {
+     "id": 13,
+     "text": "Upar Nepal, neeche Jharkhand, poorab mein Bengal, pashchim mein UP.",
+     "spoken": "ऊपर नेपाल, नीचे झारखंड, पूरब में बंगाल… और पश्चिम में यूपी।",
+     "hero": "neighbours",
+     "typed": "",
+     "text_dev": "ऊपर Nepal, नीचे Jharkhand, पूरब में Bengal, पश्चिम में UP।"
+    },
+    {
+     "id": 14,
+     "text": "Nepal ki pahadiyon se utarti hain Gandak, Bagmati aur Kosi. Aur dakshin se aati hai Son.",
+     "spoken": "नेपाल की पहाड़ियों से उतरती हैं गंडक, बागमती, और कोसी। और दक्षिण से आती है… सोन।",
+     "hero": "rivers draw",
+     "typed": "",
+     "text_dev": "Nepal की पहाड़ियों से उतरती हैं Gandak, Bagmati और Kosi। और दक्षिण से आती है Son।"
+    },
+    {
+     "id": 15,
+     "text": "Kosi baar-baar raasta badalti hai, baadh laati hai. Isiliye ise kehte hain, Bihar ka Shok.",
+     "spoken": "[serious] कोसी बार-बार अपना रास्ता बदलती है, बाढ़ लाती है। इसीलिए इसे कहते हैं… बिहार का शोक।",
+     "hero": "kosi flood",
+     "typed": "SORROW OF BIHAR",
+     "text_dev": "Kosi बार-बार रास्ता बदलती है, बाढ़ लाती है। इसीलिए इसे कहते हैं, Bihar का शोक।"
+    },
+    {
+     "id": 16,
+     "text": "Par yahi nadiyaan zameen ko upjaau bhi banati hain. Dhaan, gehun, makka, litchi aur makhana.",
+     "spoken": "[warmly] पर यही नदियाँ, ज़मीन को उपजाऊ भी बनाती हैं। धान, गेहूँ, मक्का… लीची, और मखाना।",
+     "hero": "fields",
+     "typed": "",
+     "text_dev": "पर यही नदियाँ ज़मीन को उपजाऊ भी बनाती हैं। धान, गेहूँ, मक्का, लीची और मखाना।"
+    },
+    {
+     "id": 17,
+     "text": "Aur naam? Bihar shabd aaya hai 'Vihara' se. Yaani Bauddh math.",
+     "spoken": "[curious] और ये नाम? बिहार शब्द आया है… विहार से। यानी, बौद्ध मठ।",
+     "hero": "vihara",
+     "typed": "विहार → बिहार",
+     "text_dev": "और नाम? Bihar शब्द आया है विहार से। यानी बौद्ध मठ।"
+    },
+    {
+     "id": 18,
+     "text": "Kabhi yahan itne vihara the, ki poore ilaake ka naam hi pad gaya... Bihar.",
+     "spoken": "सोचिए, कभी यहाँ इतने विहार थे, कि पूरे इलाके का नाम ही पड़ गया… बिहार!",
+     "hero": "",
+     "typed": "",
+     "text_dev": "कभी यहाँ इतने विहार थे, कि पूरे इलाके का नाम ही पड़ गया, Bihar।"
+    }
+   ]
+  },
+  {
+   "take": "T03_magadh",
+   "lines": [
+    {
+     "id": 19,
+     "text": "Ab chalte hain dhai hazaar saal peechhe.",
+     "spoken": "[curious] तो अब चलिए… ढाई हज़ार साल पीछे।",
+     "hero": "rewind",
+     "typed": "",
+     "text_dev": "अब चलते हैं ढाई हज़ार साल पीछे।"
+    },
+    {
+     "id": 20,
+     "text": "Us time Ganga ke maidaan mein solah bade rajya the. Mahajanapada.",
+     "spoken": "उस time, गंगा के मैदान में सोलह बड़े राज्य थे। इन्हें कहते थे… महाजनपद।",
+     "hero": "16 mahajanapadas",
+     "typed": "16 महाजनपद",
+     "text_dev": "उस time गंगा के मैदान में सोलह बड़े राज्य थे। महाजनपद।"
+    },
+    {
+     "id": 21,
+     "text": "Aur inmein sabse taaqatwar nikla, Magadh. Capital thi Rajgir, paanch pahadiyon se ghira shehar.",
+     "spoken": "[proudly] और इनमें सबसे ताक़तवर निकला… मगध! Capital थी राजगीर, पाँच पहाड़ियों से घिरा एक शहर।",
+     "hero": "rajgir hills",
+     "typed": "MAGADH",
+     "text_dev": "और इनमें सबसे ताक़तवर निकला, Magadh। Capital थी Rajgir, पाँच पहाड़ियों से घिरा शहर।"
+    },
+    {
+     "id": 22,
+     "text": "Aur uttar mein, Vaishali ke Licchavi, raja se nahin, sabha se raaj chalaate the.",
+     "spoken": "और उत्तर में, वैशाली के लिच्छवी… [curious] राजा से नहीं, सभा से राज चलाते थे!",
+     "hero": "assembly",
+     "typed": "VAISHALI",
+     "text_dev": "और उत्तर में, Vaishali के Licchavi, राजा से नहीं, सभा से राज चलाते थे।"
+    },
+    {
+     "id": 23,
+     "text": "Isiliye Vaishali ko duniya ke sabse purane republics mein gina jaata hai.",
+     "spoken": "इसीलिए वैशाली को, दुनिया के सबसे पुराने गणराज्यों में गिना जाता है।",
+     "hero": "",
+     "typed": "गणराज्य",
+     "text_dev": "इसीलिए Vaishali को दुनिया के सबसे पुराने गणराज्यों में गिना जाता है।"
+    },
+    {
+     "id": 24,
+     "text": "Vaishali ke paas hi paida hue Mahavira, Jain dharm ke 24th Tirthankara.",
+     "spoken": "वैशाली के पास ही पैदा हुए महावीर। जैन धर्म के चौबीसवें तीर्थंकर।",
+     "hero": "mahavira",
+     "typed": "MAHAVIRA",
+     "text_dev": "Vaishali के पास ही पैदा हुए Mahavira, जैन धर्म के चौबीसवें तीर्थंकर।"
+    },
+    {
+     "id": 25,
+     "text": "Aur Gaya ke paas, ek peepal ke ped ke neeche, Siddhartha ko gyaan mila. Aur woh ban gaye, Buddha.",
+     "spoken": "[softly] और गया के पास, एक पीपल के पेड़ के नीचे… सिद्धार्थ को ज्ञान मिला। और वो बन गए… बुद्ध।",
+     "hero": "bodhi tree",
+     "typed": "BODH GAYA",
+     "text_dev": "और Gaya के पास, एक पीपल के पेड़ के नीचे, Siddhartha को ज्ञान मिला। वो बन गए, Buddha।"
+    },
+    {
+     "id": 26,
+     "text": "Woh jagah aaj Bodh Gaya hai. Aur Mahabodhi Temple, ek UNESCO World Heritage Site.",
+     "spoken": "वो जगह आज बोधगया है। और महाबोधि मंदिर, एक UNESCO World Heritage Site।",
+     "hero": "mahabodhi photo",
+     "typed": "MAHABODHI · UNESCO",
+     "text_dev": "वो जगह आज Bodh Gaya है, और Mahabodhi Temple एक UNESCO World Heritage Site।"
+    },
+    {
+     "id": 27,
+     "text": "Socho, do bade dharm, ek hi zameen par, lagbhag ek hi daur mein.",
+     "spoken": "[curious] ज़रा सोचिए… दो बड़े धर्म, एक ही ज़मीन पर, लगभग एक ही दौर में!",
+     "hero": "",
+     "typed": "",
+     "text_dev": "सोचो, दो बड़े धर्म, एक ही ज़मीन पर, लगभग एक ही दौर में।"
+    }
+   ]
+  },
+  {
+   "take": "T04_maurya",
+   "lines": [
+    {
+     "id": 28,
+     "text": "Phir Magadh ki nayi capital bani, Ganga kinaare, Pataliputra. Aaj ka Patna.",
+     "spoken": "फिर मगध की नई capital बनी, गंगा किनारे… पाटलिपुत्र। यानी, आज का पटना।",
+     "hero": "pataliputra",
+     "typed": "PATALIPUTRA",
+     "text_dev": "फिर Magadh की नई capital बनी, गंगा किनारे, Pataliputra। आज का Patna।"
+    },
+    {
+     "id": 29,
+     "text": "Kareeb 321 BC mein, ek guru ne ek naujawaan ko taiyaar kiya. Guru the Chanakya, aur shishya, Chandragupta Maurya.",
+     "spoken": "करीब तीन सौ इक्कीस BC में, एक गुरु ने एक नौजवान को तैयार किया। [proudly] गुरु थे चाणक्य… और शिष्य, चंद्रगुप्त मौर्य!",
+     "hero": "chanakya",
+     "typed": "~321 BC",
+     "text_dev": "करीब 321 BC में, एक गुरु ने एक नौजवान को तैयार किया। गुरु थे Chanakya, शिष्य Chandragupta Maurya।"
+    },
+    {
+     "id": 30,
+     "text": "Dono ne milkar Nanda raaj khatam kiya, aur khada kiya Maurya Empire.",
+     "spoken": "दोनों ने मिलकर नंद राज ख़त्म किया, और खड़ा किया… मौर्य साम्राज्य।",
+     "hero": "",
+     "typed": "MAURYA EMPIRE",
+     "text_dev": "दोनों ने मिलकर Nanda राज ख़त्म किया, और खड़ा किया Maurya साम्राज्य।"
+    },
+    {
+     "id": 31,
+     "text": "Greek raajdoot Megasthenes ne likha, Pataliputra ki lakdi ki deewar mein 570 burj aur 64 darwaaze hain.",
+     "spoken": "[curious] यूनान से आए राजदूत, मेगस्थनीज़ ने लिखा… पाटलिपुत्र की लकड़ी की दीवार में पाँच सौ सत्तर बुर्ज हैं… और चौंसठ दरवाज़े!",
+     "hero": "wooden wall",
+     "typed": "570 बुर्ज · 64 दरवाज़े",
+     "text_dev": "Greek राजदूत Megasthenes ने लिखा, Pataliputra की लकड़ी की दीवार में 570 बुर्ज और 64 दरवाज़े हैं।"
+    },
+    {
+     "id": 32,
+     "text": "Phir aaye Chandragupta ke pote, Ashoka.",
+     "spoken": "फिर आए, चंद्रगुप्त के पोते… अशोक।",
+     "hero": "ashoka",
+     "typed": "ASHOKA",
+     "text_dev": "फिर आए Chandragupta के पोते, Ashoka।"
+    },
+    {
+     "id": 33,
+     "text": "Ashoka ke time, yeh empire Afghanistan se Bengal tak, aur neeche Karnataka tak phail gaya.",
+     "spoken": "अशोक के time, ये साम्राज्य अफ़ग़ानिस्तान से बंगाल तक… और नीचे कर्नाटक तक फैल गया।",
+     "hero": "empire map",
+     "typed": "",
+     "text_dev": "Ashoka के time ये साम्राज्य Afghanistan से Bengal तक, और नीचे Karnataka तक फैल गया।"
+    },
+    {
+     "id": 34,
+     "text": "Par Kalinga ki ladaai mein itna khoon baha, ki Ashoka ne talwaar hi chhod di.",
+     "spoken": "[serious] पर कलिंग की लड़ाई में इतना ख़ून बहा… कि अशोक ने तलवार ही छोड़ दी।",
+     "hero": "kalinga",
+     "typed": "KALINGA",
+     "text_dev": "पर Kalinga की लड़ाई में इतना खून बहा, कि Ashoka ने तलवार ही छोड़ दी।"
+    },
+    {
+     "id": 35,
+     "text": "Usne patthar ke khambhon par Dhamma ke sandesh likhwaaye. Vaishali aur Lauriya mein yeh khambhe aaj bhi khade hain.",
+     "spoken": "उसने पत्थर के खंभों पर, धम्म के संदेश लिखवाए। वैशाली और लौरिया में… ये खंभे आज भी खड़े हैं।",
+     "hero": "pillar photo",
+     "typed": "ASHOKA PILLAR",
+     "text_dev": "उसने पत्थर के खंभों पर धम्म के संदेश लिखवाए। Vaishali और Lauriya में ये खंभे आज भी खड़े हैं।"
+    },
+    {
+     "id": 36,
+     "text": "Aur Ashoka ke sheron waala chinh? Woh aaj Bharat ka National Emblem hai.",
+     "spoken": "[warmly] और अशोक के शेरों वाला चिह्न? वो आज… भारत का राष्ट्रीय प्रतीक है!",
+     "hero": "lion capital",
+     "typed": "",
+     "text_dev": "और Ashoka के शेरों वाला चिह्न? वो आज भारत का राष्ट्रीय प्रतीक है।"
+    }
+   ]
+  },
+  {
+   "take": "T05_knowledge",
+   "lines": [
+    {
+     "id": 37,
+     "text": "Maurya ke baad, kareeb 320 AD mein, Pataliputra se phir utha ek bada raaj. Gupta Empire.",
+     "spoken": "मौर्य के बाद, करीब तीन सौ बीस AD में, पाटलिपुत्र से फिर उठा एक बड़ा राज… गुप्त साम्राज्य।",
+     "hero": "gupta court",
+     "typed": "GUPTA EMPIRE · ~320 AD",
+     "text_dev": "Maurya के बाद, करीब 320 AD में, Pataliputra से फिर उठा एक बड़ा राज। Gupta साम्राज्य।"
+    },
+    {
+     "id": 38,
+     "text": "Is daur ko kehte hain Bharat ka Golden Age. Science, maths, kala, sab mein.",
+     "spoken": "[proudly] इस दौर को कहते हैं, भारत का golden age। Science, maths, कला… सब में!",
+     "hero": "",
+     "typed": "GOLDEN AGE",
+     "text_dev": "इस दौर को कहते हैं भारत का golden age। Science, maths, कला, सब में।"
+    },
+    {
+     "id": 39,
+     "text": "Pataliputra ke paas, Kusumapura mein, 23 saal ke ek naujawaan ne ek kitaab likhi. Aryabhatiya.",
+     "spoken": "पाटलिपुत्र के पास, कुसुमपुर में… [curious] सिर्फ़ तेईस साल के एक नौजवान ने एक किताब लिखी… आर्यभटीय।",
+     "hero": "aryabhata",
+     "typed": "ARYABHATA · 499 AD",
+     "text_dev": "Pataliputra के पास, Kusumapura में, 23 साल के एक नौजवान ने एक किताब लिखी। Aryabhatiya।"
+    },
+    {
+     "id": 40,
+     "text": "Aryabhata ne bataaya, dharti apni dhuri par ghoomti hai. Aur pi ki value nikaali, lagbhag 3.1416.",
+     "spoken": "आर्यभट ने बताया, धरती अपनी धुरी पर घूमती है। और pi की value निकाली… लगभग तीन दशमलव एक चार एक छह!",
+     "hero": "earth spin",
+     "typed": "π ≈ 3.1416",
+     "text_dev": "Aryabhata ने बताया, धरती अपनी धुरी पर घूमती है। और pi की value निकाली, लगभग 3.1416।"
+    },
+    {
+     "id": 41,
+     "text": "Phir kareeb paanchvi sadi mein, Gupta rajaon ke time shuru hua Nalanda Mahavihara.",
+     "spoken": "फिर करीब पाँचवीं सदी में, गुप्त राजाओं के time शुरू हुआ… नालंदा महाविहार।",
+     "hero": "nalanda photo",
+     "typed": "NALANDA",
+     "text_dev": "फिर करीब पाँचवीं सदी में, Gupta राजाओं के time शुरू हुआ Nalanda महाविहार।"
+    },
+    {
+     "id": 42,
+     "text": "China, Korea, Tibet... door-door se students aate the. Aur kehte hain, entrance itna tough tha ki zyaadatar gate se hi laut jaate the!",
+     "spoken": "चीन, कोरिया, तिब्बत… दूर-दूर से students आते थे। [chuckles] और कहते हैं, entrance इतना tough था, कि ज़्यादातर तो gate से ही लौट जाते थे!",
+     "hero": "gate",
+     "typed": "",
+     "text_dev": "दूर-दूर से students आते थे। और कहते हैं, entrance इतना tough था कि ज़्यादातर gate से ही लौट जाते थे।"
+    },
+    {
+     "id": 43,
+     "text": "China se aaye Xuanzang ne yahan saalon padhaai ki, aur sab kuchh likh kar gaye.",
+     "spoken": "चीन से आए ह्वेनसांग ने यहाँ सालों पढ़ाई की… और सब कुछ लिख कर गए।",
+     "hero": "xuanzang",
+     "typed": "XUANZANG",
+     "text_dev": "China से आए Xuanzang ने यहाँ सालों पढ़ाई की, और सब कुछ लिख कर गए।"
+    },
+    {
+     "id": 44,
+     "text": "Baad mein Pala rajaon ne Bhagalpur ke paas banwaaya Vikramshila. Ek aur bada Mahavihara.",
+     "spoken": "बाद में पाल राजाओं ने, भागलपुर के पास बनवाया… विक्रमशिला। एक और बड़ा महाविहार।",
+     "hero": "vikramshila",
+     "typed": "VIKRAMSHILA",
+     "text_dev": "बाद में Pala राजाओं ने Bhagalpur के पास बनवाया Vikramshila। एक और बड़ा महाविहार।"
+    },
+    {
+     "id": 45,
+     "text": "Ek waqt tha, jab duniya padhne ke liye Bihar aati thi.",
+     "spoken": "[warmly] सोचिए दोस्तों… एक वक़्त था, जब दुनिया पढ़ने के लिए बिहार आती थी।",
+     "hero": "",
+     "typed": "",
+     "text_dev": "एक वक़्त था जब दुनिया पढ़ने के लिए Bihar आती थी।"
+    }
+   ]
+  },
+  {
+   "take": "T06_sher_shah",
+   "lines": [
+    {
+     "id": 46,
+     "text": "Phir baarahvi sadi ke aakhir mein, Bakhtiyar Khalji ki fauj aayi.",
+     "spoken": "[serious] फिर बारहवीं सदी के आख़िर में… बख़्तियार ख़िलजी की फ़ौज आई।",
+     "hero": "raid",
+     "typed": "BAKHTIYAR KHALJI",
+     "text_dev": "फिर बारहवीं सदी के आख़िर में, Bakhtiyar Khalji की फ़ौज आई।"
+    },
+    {
+     "id": 47,
+     "text": "Nalanda aur Vikramshila, dono tabaah ho gaye. Aur Bihar, Delhi ke Sultans ke haath mein chala gaya.",
+     "spoken": "नालंदा और विक्रमशिला, दोनों तबाह हो गए। और बिहार, दिल्ली के सुल्तानों के हाथ में चला गया।",
+     "hero": "ruins",
+     "typed": "",
+     "text_dev": "Nalanda और Vikramshila, दोनों तबाह हो गए। और Bihar, Delhi के sultans के हाथ में चला गया।"
+    },
+    {
+     "id": 48,
+     "text": "Phir Sasaram se ek Afghan naujawaan utha. Naam tha Farid. Duniya use jaanti hai, Sher Shah Suri ke naam se.",
+     "spoken": "[curious] फिर सासाराम से एक अफ़ग़ान नौजवान उठा। नाम था फ़रीद… दुनिया उसे जानती है, शेरशाह सूरी के नाम से!",
+     "hero": "sher shah",
+     "typed": "SHER SHAH SURI",
+     "text_dev": "फिर Sasaram से एक अफ़ग़ान नौजवान उठा। नाम था Farid। दुनिया उसे जानती है, Sher Shah Suri के नाम से।"
+    },
+    {
+     "id": 49,
+     "text": "Kehte hain, usne akele ek sher maar diya tha... isiliye naam pada, Sher Khan.",
+     "spoken": "[chuckles] कहते हैं, उसने अकेले एक शेर मार दिया था… इसीलिए नाम पड़ा, शेर ख़ान।",
+     "hero": "tiger",
+     "typed": "",
+     "text_dev": "कहते हैं, उसने अकेले एक शेर मार दिया था, इसीलिए नाम पड़ा Sher Khan।"
+    },
+    {
+     "id": 50,
+     "text": "1539 mein Chausa mein, aur phir Kannauj mein, usne Mughal baadshah Humayun ko hara kar bhaga diya.",
+     "spoken": "पंद्रह सौ उनतालीस में चौसा में, और फिर कन्नौज में… [excited] उसने मुग़ल बादशाह हुमायूँ को हराकर भगा दिया!",
+     "hero": "battle",
+     "typed": "CHAUSA · 1539",
+     "text_dev": "1539 में Chausa में, और फिर Kannauj में, उसने Mughal बादशाह Humayun को हराकर भगा दिया।"
+    },
+    {
+     "id": 51,
+     "text": "Sirf paanch saal raaj kiya, par diya chaandi ka Rupiya. Aur Grand Trunk Road ko phir se banwaaya.",
+     "spoken": "सिर्फ़ पाँच साल राज किया… पर दिया चाँदी का रुपया। और ग्रैंड ट्रंक रोड को फिर से बनवाया।",
+     "hero": "coin + road",
+     "typed": "RUPIYA · GT ROAD",
+     "text_dev": "सिर्फ़ पाँच साल राज किया, पर दिया चाँदी का rupiya, और Grand Trunk Road को फिर से बनवाया।"
+    },
+    {
+     "id": 52,
+     "text": "Aaj jo rupaya aapki jeb mein hai na, uska naam wahin se chala.",
+     "spoken": "[warmly] आज जो रुपया आपकी जेब में है ना… उसका नाम वहीं से चला!",
+     "hero": "",
+     "typed": "",
+     "text_dev": "आज जो रुपया आपकी जेब में है ना, उसका नाम वहीं से चला।"
+    },
+    {
+     "id": 53,
+     "text": "Aur uska maqbara, Sasaram mein, ek jheel ke beechon-beech khada hai.",
+     "spoken": "और उसका मक़बरा, सासाराम में, एक झील के बीचों-बीच खड़ा है।",
+     "hero": "tomb photo",
+     "typed": "SASARAM",
+     "text_dev": "और उसका मक़बरा, Sasaram में, एक झील के बीचों-बीच खड़ा है।"
+    },
+    {
+     "id": 54,
+     "text": "Sher Shah ne hi Patna ko phir se basaaya, Ganga kinaare ek qile ke saath.",
+     "spoken": "शेरशाह ने ही पटना को फिर से बसाया, गंगा किनारे… एक क़िले के साथ।",
+     "hero": "patna",
+     "typed": "PATNA · 1541",
+     "text_dev": "Sher Shah ने ही Patna को फिर से बसाया, गंगा किनारे एक क़िले के साथ।"
+    },
+    {
+     "id": 55,
+     "text": "Aur 1666 mein, isi Patna mein paida hue Sikhon ke dasve Guru, Guru Gobind Singh ji.",
+     "spoken": "[softly] और सोलह सौ छियासठ में, इसी पटना में पैदा हुए… सिखों के दसवें गुरु, गुरु गोबिंद सिंह जी।",
+     "hero": "patna sahib",
+     "typed": "1666",
+     "text_dev": "और 1666 में, इसी Patna में पैदा हुए सिखों के दसवें गुरु, Guru Gobind Singh जी।"
+    },
+    {
+     "id": 56,
+     "text": "Aaj wahan hai Takht Sri Patna Sahib. Sikhon ke paanch Takhton mein se ek.",
+     "spoken": "आज वहाँ है तख़्त श्री पटना साहिब। सिखों के पाँच तख़्तों में से एक।",
+     "hero": "gurdwara",
+     "typed": "TAKHT SRI PATNA SAHIB",
+     "text_dev": "आज वहाँ है Takht Sri Patna Sahib, सिखों के पाँच तख़्तों में से एक।"
+    }
+   ]
+  },
+  {
+   "take": "T07_company_1857",
+   "lines": [
+    {
+     "id": 57,
+     "text": "1764, Buxar. Ek taraf East India Company, doosri taraf Mir Qasim, Awadh ke Nawab aur Mughal baadshah.",
+     "spoken": "[serious] सत्रह सौ चौंसठ… बक्सर। एक तरफ़ East India Company… दूसरी तरफ़ मीर क़ासिम, अवध के नवाब, और मुग़ल बादशाह।",
+     "hero": "buxar battle",
+     "typed": "BUXAR · 1764",
+     "text_dev": "1764, Buxar। एक तरफ़ East India Company, दूसरी तरफ़ Mir Qasim, Awadh के Nawab और Mughal बादशाह।"
+    },
+    {
+     "id": 58,
+     "text": "Company jeet gayi. Aur Bengal, Bihar, Orissa ka poora lagaan Angrezon ke haath aa gaya.",
+     "spoken": "Company जीत गई। और बंगाल, बिहार, उड़ीसा का पूरा लगान… अंग्रेज़ों के हाथ आ गया।",
+     "hero": "",
+     "typed": "DIWANI · 1765",
+     "text_dev": "Company जीत गई। और Bengal, Bihar, Orissa का पूरा लगान अंग्रेज़ों के हाथ आ गया।"
+    },
+    {
+     "id": 59,
+     "text": "1770 mein bhayankar akaal pada. Bengal aur Bihar mein laakhon log mare.",
+     "spoken": "[softly] सत्रह सौ सत्तर में भयंकर अकाल पड़ा। बंगाल और बिहार में… लाखों लोग मरे।",
+     "hero": "famine",
+     "typed": "1770",
+     "text_dev": "1770 में भयंकर अकाल पड़ा। Bengal और Bihar में लाखों लोग मरे।"
+    },
+    {
+     "id": 60,
+     "text": "Uske baad Angrezon ne Patna mein banwaaya anaaj ka ek vishaal godaam, Golghar.",
+     "spoken": "उसके बाद अंग्रेज़ों ने पटना में बनवाया, अनाज का एक विशाल गोदाम… गोलघर।",
+     "hero": "golghar photo",
+     "typed": "GOLGHAR · 1786",
+     "text_dev": "उसके बाद अंग्रेज़ों ने Patna में बनवाया अनाज का एक विशाल गोदाम, Golghar।"
+    },
+    {
+     "id": 61,
+     "text": "Par kehte hain, yeh kabhi poora bhara hi nahin gaya!",
+     "spoken": "[chuckles] पर मज़े की बात… कहते हैं, ये कभी पूरा भरा ही नहीं गया!",
+     "hero": "",
+     "typed": "",
+     "text_dev": "पर कहते हैं, ये कभी पूरा भरा ही नहीं गया!"
+    },
+    {
+     "id": 62,
+     "text": "Phir aaya 1857. Aur Bihar mein bagaawat ka chehra bane, 80 saal ke Babu Veer Kunwar Singh.",
+     "spoken": "फिर आया अठारह सौ सत्तावन। [proudly] और बिहार में बग़ावत का चेहरा बने… अस्सी साल के, बाबू वीर कुँवर सिंह!",
+     "hero": "kunwar singh",
+     "typed": "VEER KUNWAR SINGH",
+     "text_dev": "फिर आया 1857। और Bihar में बग़ावत का चेहरा बने, 80 साल के Babu Veer Kunwar Singh।"
+    },
+    {
+     "id": 63,
+     "text": "Jagdishpur ke is zamindaar ne mahinon tak Angrezon ko chhakaaya.",
+     "spoken": "जगदीशपुर के इस ज़मींदार ने, महीनों तक अंग्रेज़ों को छकाया।",
+     "hero": "",
+     "typed": "JAGDISHPUR",
+     "text_dev": "Jagdishpur के इस ज़मींदार ने महीनों तक अंग्रेज़ों को छकाया।"
+    },
+    {
+     "id": 64,
+     "text": "Kehte hain, Ganga paar karte waqt haath mein goli lagi, toh unhone apna haath khud kaat kar Ganga ko arpan kar diya.",
+     "spoken": "[serious] कहते हैं, गंगा पार करते वक़्त हाथ में गोली लगी… तो उन्होंने अपना हाथ ख़ुद काटकर, गंगा को अर्पण कर दिया।",
+     "hero": "ganga crossing",
+     "typed": "",
+     "text_dev": "कहते हैं, गंगा पार करते वक़्त हाथ में गोली लगी, तो उन्होंने अपना हाथ ख़ुद काटकर गंगा को अर्पण कर दिया।"
+    },
+    {
+     "id": 65,
+     "text": "Aakhri ladaai jeeti, Jagdishpur par phir se apna jhanda fehraaya, aur kuchh hi din baad duniya chhod di.",
+     "spoken": "आख़िरी लड़ाई जीती, जगदीशपुर पर फिर से अपना झंडा फहराया… [softly] और कुछ ही दिन बाद, दुनिया छोड़ दी।",
+     "hero": "",
+     "typed": "1858",
+     "text_dev": "आख़िरी लड़ाई जीती, Jagdishpur पर फिर से अपना झंडा फहराया, और कुछ ही दिन बाद दुनिया छोड़ दी।"
+    }
+   ]
+  },
+  {
+   "take": "T08_bihar_formed",
+   "lines": [
+    {
+     "id": 66,
+     "text": "Ab tak Bihar, Bengal Presidency ka bas ek hissa tha.",
+     "spoken": "अब तक बिहार, बंगाल प्रेसिडेंसी का… बस एक हिस्सा था।",
+     "hero": "bengal presidency map",
+     "typed": "",
+     "text_dev": "अब तक Bihar, Bengal Presidency का बस एक हिस्सा था।"
+    },
+    {
+     "id": 67,
+     "text": "Phir 22 March 1912 ko alag province bana, Bihar aur Orissa. Tabhi se yeh din manaaya jaata hai, Bihar Diwas.",
+     "spoken": "[warmly] फिर बाईस मार्च, उन्नीस सौ बारह को, अलग province बना… बिहार और उड़ीसा। तभी से ये दिन मनाया जाता है… बिहार दिवस!",
+     "hero": "map split",
+     "typed": "22 MARCH 1912",
+     "text_dev": "फिर 22 March 1912 को अलग province बना, Bihar और Orissa। तभी से ये दिन मनाया जाता है, Bihar Diwas।"
+    },
+    {
+     "id": 68,
+     "text": "Aur 1936 mein Orissa bhi alag ho gaya.",
+     "spoken": "और उन्नीस सौ छत्तीस में, उड़ीसा भी अलग हो गया।",
+     "hero": "",
+     "typed": "1936",
+     "text_dev": "और 1936 में Orissa भी अलग हो गया।"
+    },
+    {
+     "id": 69,
+     "text": "1917 mein Champaran ke ek kisaan, Rajkumar Shukla, Gandhi ji ke peechhe hi pad gaye.",
+     "spoken": "[chuckles] उन्नीस सौ सत्रह में, चंपारण के एक किसान, राजकुमार शुक्ल… गांधी जी के पीछे ही पड़ गए!",
+     "hero": "farmer",
+     "typed": "CHAMPARAN · 1917",
+     "text_dev": "1917 में Champaran के एक किसान, Rajkumar Shukla, Gandhi जी के पीछे ही पड़ गए।"
+    },
+    {
+     "id": 70,
+     "text": "Bole, chaliye, khud dekhiye... Angrez humse zabardasti neel ki kheti karwaate hain.",
+     "spoken": "बोले, चलिए, ख़ुद देखिए… अंग्रेज़ हमसे ज़बरदस्ती नील की खेती करवाते हैं।",
+     "hero": "indigo",
+     "typed": "नील",
+     "text_dev": "बोले, चलिए, ख़ुद देखिए, अंग्रेज़ हमसे ज़बरदस्ती नील की खेती करवाते हैं।"
+    },
+    {
+     "id": 71,
+     "text": "Gandhi ji aaye. Aur Champaran bana, Bharat mein unka pehla Satyagraha.",
+     "spoken": "गांधी जी आए। और चंपारण बना… भारत में उनका पहला सत्याग्रह।",
+     "hero": "satyagraha",
+     "typed": "पहला सत्याग्रह",
+     "text_dev": "Gandhi जी आए। और Champaran बना भारत में उनका पहला सत्याग्रह।"
+    },
+    {
+     "id": 72,
+     "text": "Angrezon ko jhukna pada. Aur yahin se Gandhi ji poore desh ke neta ban gaye.",
+     "spoken": "[proudly] अंग्रेज़ों को झुकना पड़ा! और यहीं से गांधी जी, पूरे देश के नेता बन गए।",
+     "hero": "",
+     "typed": "",
+     "text_dev": "अंग्रेज़ों को झुकना पड़ा। और यहीं से Gandhi जी पूरे देश के नेता बन गए।"
+    },
+    {
+     "id": 73,
+     "text": "Aur isi Bihar ke Ziradei gaon se the Dr. Rajendra Prasad, azaad Bharat ke pehle Rashtrapati.",
+     "spoken": "और इसी बिहार के ज़ीरादेई गाँव से थे, डॉक्टर राजेंद्र प्रसाद। आज़ाद भारत के पहले राष्ट्रपति।",
+     "hero": "",
+     "typed": "FIRST PRESIDENT",
+     "text_dev": "और इसी Bihar के Ziradei गाँव से थे Dr. Rajendra Prasad, आज़ाद भारत के पहले राष्ट्रपति।"
+    }
+   ]
+  },
+  {
+   "take": "T09_today",
+   "lines": [
+    {
+     "id": 74,
+     "text": "Azaadi ke baad, 1974 mein, Patna ke Gandhi Maidan se ek awaaz uthi.",
+     "spoken": "आज़ादी के बाद, उन्नीस सौ चौहत्तर में… पटना के गांधी मैदान से एक आवाज़ उठी।",
+     "hero": "rally",
+     "typed": "GANDHI MAIDAN · 1974",
+     "text_dev": "आज़ादी के बाद, 1974 में, Patna के Gandhi Maidan से एक आवाज़ उठी।"
+    },
+    {
+     "id": 75,
+     "text": "Jayaprakash Narayan, yaani JP ne naara diya, Sampoorna Kranti!",
+     "spoken": "[excited] जयप्रकाश नारायण, यानी JP… ने नारा दिया, सम्पूर्ण क्रांति!",
+     "hero": "",
+     "typed": "सम्पूर्ण क्रांति",
+     "text_dev": "Jayaprakash Narayan, यानी JP ने नारा दिया, सम्पूर्ण क्रांति।"
+    },
+    {
+     "id": 76,
+     "text": "Yeh andolan poore desh mein phaila, aur Delhi ki sarkaar tak hil gayi.",
+     "spoken": "ये आंदोलन पूरे देश में फैला… और दिल्ली की सरकार तक हिल गई।",
+     "hero": "",
+     "typed": "",
+     "text_dev": "ये आंदोलन पूरे देश में फैला, और Delhi की सरकार तक हिल गई।"
+    },
+    {
+     "id": 77,
+     "text": "Phir 15 November 2000 ko, Bihar ka dakshini hissa alag hua, aur bana naya state, Jharkhand.",
+     "spoken": "फिर पंद्रह नवंबर, दो हज़ार को, बिहार का दक्षिणी हिस्सा अलग हुआ… और बना नया state, झारखंड।",
+     "hero": "map split",
+     "typed": "JHARKHAND · 2000",
+     "text_dev": "फिर 15 November 2000 को, Bihar का दक्षिणी हिस्सा अलग हुआ, और बना नया state, Jharkhand।"
+    },
+    {
+     "id": 78,
+     "text": "Koyla, loha, khadaanein, zyaadatar Jharkhand mein chali gayin. Bihar ke paas bachin nadiyaan, khet... aur log.",
+     "spoken": "[serious] कोयला, लोहा, खदानें… ज़्यादातर झारखंड में चली गईं। बिहार के पास बचीं, नदियाँ, खेत… और लोग।",
+     "hero": "",
+     "typed": "",
+     "text_dev": "कोयला, लोहा, खदानें, ज़्यादातर Jharkhand में चली गईं। Bihar के पास बचीं, नदियाँ, खेत और लोग।"
+    },
+    {
+     "id": 79,
+     "text": "Aur yahi log Bihar ki sabse badi taaqat hain. Desh ke sabse jawaan states mein se ek.",
+     "spoken": "[proudly] और यही लोग, बिहार की सबसे बड़ी ताक़त हैं। देश के सबसे जवान states में से एक!",
+     "hero": "youth",
+     "typed": "",
+     "text_dev": "और यही लोग Bihar की सबसे बड़ी ताक़त हैं। देश के सबसे जवान states में से एक।"
+    },
+    {
+     "id": 80,
+     "text": "Civil services ki taiyaari ho, ya koi bhi bada shehar, Bihar ke log har jagah milenge.",
+     "spoken": "[warmly] Civil services की तैयारी हो, या कोई भी बड़ा शहर… बिहार के लोग, आपको हर जगह मिलेंगे।",
+     "hero": "students",
+     "typed": "",
+     "text_dev": "Civil services की तैयारी हो या कोई भी बड़ा शहर, Bihar के लोग हर जगह मिलेंगे।"
+    },
+    {
+     "id": 81,
+     "text": "Aur Chhath Puja? Ab Delhi se Dubai aur New York tak manaayi jaati hai.",
+     "spoken": "[curious] और छठ पूजा? अब दिल्ली से दुबई… और New York तक मनाई जाती है!",
+     "hero": "chhath",
+     "typed": "CHHATH",
+     "text_dev": "और Chhath Puja? अब Delhi से Dubai और New York तक मनाई जाती है।"
+    }
+   ]
+  },
+  {
+   "take": "T10_cities",
+   "lines": [
+    {
+     "id": 82,
+     "text": "Ab asli mazaa! Bihar ke shehar, aur unki pehchaan.",
+     "spoken": "[excited] और अब, असली मज़ा! बिहार के शहर… और उनकी पहचान।",
+     "hero": "",
+     "typed": "",
+     "text_dev": "अब असली मज़ा। Bihar के शहर, और उनकी पहचान।"
+    },
+    {
+     "id": 83,
+     "text": "Patna, capital. Golghar, Gandhi Maidan, aur Patna Sahib.",
+     "spoken": "पटना, capital। गोलघर, गांधी मैदान, और पटना साहिब।",
+     "hero": "",
+     "typed": "PATNA",
+     "text_dev": "Patna, capital। Golghar, Gandhi Maidan, और Patna Sahib।"
+    },
+    {
+     "id": 84,
+     "text": "Gaya, jahan log apne poorvajon ke liye pind-daan karne aate hain. Aur paas mein, Bodh Gaya.",
+     "spoken": "गया, जहाँ लोग अपने पूर्वजों के लिए पिंडदान करने आते हैं। और पास में… बोधगया।",
+     "hero": "",
+     "typed": "GAYA",
+     "text_dev": "Gaya, जहाँ लोग पूर्वजों के लिए पिंडदान करने आते हैं। और पास में, Bodh Gaya।"
+    },
+    {
+     "id": 85,
+     "text": "Rajgir. Garam paani ke kund, aur pahaadi par Vishwa Shanti Stupa.",
+     "spoken": "राजगीर। गर्म पानी के कुंड, और पहाड़ी पर… विश्व शांति स्तूप।",
+     "hero": "",
+     "typed": "RAJGIR",
+     "text_dev": "Rajgir, गर्म पानी के कुंड, और पहाड़ी पर विश्व शांति स्तूप।"
+    },
+    {
+     "id": 86,
+     "text": "Nalanda, jahan purane khandaharon ke paas phir se nayi Nalanda University khadi hai.",
+     "spoken": "नालंदा, जहाँ पुराने खंडहरों के पास… फिर से नई नालंदा यूनिवर्सिटी खड़ी है।",
+     "hero": "",
+     "typed": "NALANDA",
+     "text_dev": "Nalanda, जहाँ पुराने खंडहरों के पास फिर से नई Nalanda University खड़ी है।"
+    },
+    {
+     "id": 87,
+     "text": "Bhagalpur, Silk City. Yahan ka Tussar silk door-door tak jaata hai.",
+     "spoken": "भागलपुर, silk city! यहाँ का तसर सिल्क, दूर-दूर तक जाता है।",
+     "hero": "",
+     "typed": "BHAGALPUR",
+     "text_dev": "Bhagalpur, silk city। यहाँ का tussar silk दूर-दूर तक जाता है।"
+    },
+    {
+     "id": 88,
+     "text": "Muzaffarpur ki Shahi Litchi. Itni famous, ki use GI tag mila hai.",
+     "spoken": "मुज़फ़्फ़रपुर की शाही लीची। [proudly] इतनी famous, कि उसे GI tag मिला है!",
+     "hero": "",
+     "typed": "MUZAFFARPUR",
+     "text_dev": "Muzaffarpur की शाही लीची। इतनी famous, कि उसे GI tag मिला है।"
+    },
+    {
+     "id": 89,
+     "text": "Madhubani aur Darbhanga, Mithila ki dharti. Madhubani painting aur makhana.",
+     "spoken": "मधुबनी और दरभंगा, मिथिला की धरती। मधुबनी painting… और मखाना।",
+     "hero": "",
+     "typed": "MITHILA",
+     "text_dev": "Madhubani और Darbhanga, मिथिला की धरती। Madhubani painting और मखाना।"
+    },
+    {
+     "id": 90,
+     "text": "Bharat ka zyaadatar makhana, Bihar mein hi ugta hai.",
+     "spoken": "[curious] पता है? भारत का ज़्यादातर मखाना, बिहार में ही उगता है।",
+     "hero": "",
+     "typed": "",
+     "text_dev": "भारत का ज़्यादातर मखाना, Bihar में ही उगता है।"
+    },
+    {
+     "id": 91,
+     "text": "Sitamarhi, jahan maana jaata hai, Maa Sita ka janm hua.",
+     "spoken": "सीतामढ़ी, जहाँ माना जाता है, माता सीता का जन्म हुआ।",
+     "hero": "",
+     "typed": "SITAMARHI",
+     "text_dev": "Sitamarhi, जहाँ माना जाता है, माता Sita का जन्म हुआ।"
+    },
+    {
+     "id": 92,
+     "text": "Sasaram, Sher Shah ka maqbara. Munger, Yoga ka school.",
+     "spoken": "सासाराम, शेरशाह का मक़बरा। मुंगेर, योग का school।",
+     "hero": "",
+     "typed": "SASARAM · MUNGER",
+     "text_dev": "Sasaram, Sher Shah का मक़बरा। Munger, योग का school।"
+    },
+    {
+     "id": 93,
+     "text": "Hajipur ke kele, aur Sonepur ka mela, jise Asia ke sabse bade pashu melon mein gina jaata hai.",
+     "spoken": "हाजीपुर के केले… और सोनपुर का मेला, जिसे एशिया के सबसे बड़े पशु मेलों में गिना जाता है।",
+     "hero": "",
+     "typed": "HAJIPUR · SONEPUR",
+     "text_dev": "Hajipur के केले, और Sonepur का मेला, जिसे एशिया के सबसे बड़े पशु मेलों में गिना जाता है।"
+    },
+    {
+     "id": 94,
+     "text": "Aur khaane mein? Litti-chokha, sattu, Gaya ka tilkut, aur Silao ka khaja!",
+     "spoken": "[laughs] और खाने में? लिट्टी-चोखा, सत्तू, गया का तिलकुट… और सिलाव का खाजा!",
+     "hero": "",
+     "typed": "",
+     "text_dev": "और खाने में? लिट्टी-चोखा, सत्तू, Gaya का तिलकुट, Silao का खाजा।"
+    },
+    {
+     "id": 95,
+     "text": "Ek baar litti-chokha kha liya na, toh pizza bhool jaaoge.",
+     "spoken": "[chuckles] सच कहूँ, एक बार लिट्टी-चोखा खा लिया ना… तो pizza भूल जाओगे!",
+     "hero": "",
+     "typed": "",
+     "text_dev": "एक बार लिट्टी-चोखा खा लिया ना, तो pizza भूल जाओगे।"
+    }
+   ]
+  },
+  {
+   "take": "T11_end",
+   "lines": [
+    {
+     "id": 96,
+     "text": "Toh yeh hai Bihar. Jahan duniya ko Buddha ka gyaan mila, republic mila, aur ek vishaal empire mila.",
+     "spoken": "[warmly] तो ये है बिहार। जहाँ दुनिया को बुद्ध का ज्ञान मिला, गणराज्य मिला… और एक विशाल साम्राज्य मिला।",
+     "hero": "",
+     "typed": "",
+     "text_dev": "तो ये है Bihar। जहाँ दुनिया को Buddha का ज्ञान मिला, गणराज्य मिला, और एक विशाल साम्राज्य मिला।"
+    },
+    {
+     "id": 97,
+     "text": "Raaj badle, rajdhaniyaan badlin, border badle.",
+     "spoken": "राज बदले, राजधानियाँ बदलीं, border बदले।",
+     "hero": "",
+     "typed": "",
+     "text_dev": "राज बदले, राजधानियाँ बदलीं, border बदले।"
+    },
+    {
+     "id": 98,
+     "text": "Par Nalanda ki tarah, Bihar har baar phir se uth khada hota hai.",
+     "spoken": "[softly] पर नालंदा की तरह… बिहार हर बार, फिर से उठ खड़ा होता है।",
+     "hero": "",
+     "typed": "",
+     "text_dev": "पर Nalanda की तरह, Bihar हर बार फिर से उठ खड़ा होता है।"
+    },
+    {
+     "id": 99,
+     "text": "Aur Ganga? Woh yahan se aage, Bengal ki or behti rehti hai.",
+     "spoken": "और गंगा? वो यहाँ से आगे… बंगाल की ओर बहती रहती है।",
+     "hero": "",
+     "typed": "",
+     "text_dev": "और गंगा? वो यहाँ से आगे, Bengal की ओर बहती रहती है।"
+    },
+    {
+     "id": 100,
+     "text": "Agle episode mein kis state ki kahaani sunna chahoge? Comment mein batao!",
+     "spoken": "[excited] अब आप बताइए… अगले episode में, किस state की कहानी सुनना चाहोगे? Comment में ज़रूर बताना!",
+     "hero": "",
+     "typed": "",
+     "text_dev": "अगले episode में किस state की कहानी सुनना चाहोगे? Comment में बताओ।"
+    },
+    {
+     "id": 101,
+     "text": "Jitna Jaana, Utna Anjaana. Subscribe karo, XSifar.",
+     "spoken": "[warmly] जितना जाना… उतना अनजाना। Subscribe करो, एक्स-सिफ़र।",
+     "hero": "",
+     "typed": "XSIFAR",
+     "text_dev": "जितना जाना, उतना अनजाना। Subscribe करो, XSifar।"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Nalanda Mahavihara: founded 5th c. CE under the Guptas (Kumaragupta I); destroyed c. 1193-1200 by Bakhtiyar Khalji's forces (traditional attribution). The library burning 'for months' is a tradition, hence 'कहते हैं'. UNESCO site 2016. New Nalanda University campus near Rajgir inaugurated 2024.",
+  "Bihar: area 94,163 km2, 38 districts; population ~13 crore (2025 projections), 2nd/3rd most populous state, so 'top three' is safe. Borders Nepal, UP, Jharkhand, West Bengal.",
+  "Rivers: Ganga west-east; Gandak, Bagmati, Kosi from Nepal; Son from the south. Kosi called 'Sorrow of Bihar'. Bihar grows most of India's makhana (~85-90%). Name Bihar from 'vihara'.",
+  "Mahajanapadas (16) c. 6th c. BCE; Magadha capital Rajagriha/Rajgir ringed by five hills. Vajji/Licchavi confederacy at Vaishali, often cited among the earliest republics ('गिना जाता है').",
+  "Mahavira born at Kundagrama near Vaishali (Jain tradition), 24th tirthankara. Siddhartha's enlightenment at Bodh Gaya under a pipal (Bodhi) tree; Mahabodhi Temple UNESCO 2002.",
+  "Pataliputra (Patna) became Magadha's capital (Udayin, 5th c. BCE). Chandragupta Maurya with Chanakya overthrew the Nandas c. 321 BCE. Megasthenes (via Arrian): wooden wall with 570 towers and 64 gates. Ashoka (grandson); empire from Afghanistan to Bengal and south into Karnataka; Kalinga war c. 261 BCE. Pillars at Vaishali (Kolhua) and Lauriya Nandangarh. Lion Capital (Sarnath) is India's national emblem.",
+  "Gupta empire from c. 320 CE (Chandragupta I). Aryabhata wrote Aryabhatiya in 499 CE at age 23, at Kusumapura; axial rotation of Earth; pi ~3.1416. Xuanzang studied at Nalanda in the 7th c.; accounts say most applicants failed the gatekeepers' questions. Vikramashila founded by Pala king Dharmapala (c. 800) near Bhagalpur.",
+  "Sher Shah Suri (born Farid Khan), father's jagir at Sasaram; 'killed a tiger' origin of the title Sher Khan is tradition. Defeated Humayun at Chausa (1539) and Kannauj/Bilgram (1540). Ruled 1540-45: silver rupiya, rebuilt the Grand Trunk Road, refounded Patna (1541). Tomb in a tank at Sasaram.",
+  "Guru Gobind Singh born in Patna, 1666; Takht Sri Harmandir Ji Patna Sahib, one of the five Takhts.",
+  "Battle of Buxar 22 Oct 1764: Company vs Mir Qasim, Shuja-ud-Daula (Awadh) and Shah Alam II. Diwani of Bengal, Bihar, Orissa granted 1765. Great Bengal famine 1770. Golghar granary built 1786 (Capt. John Garstin); 'never filled' is popular tradition.",
+  "1857: Kunwar Singh of Jagdishpur, ~80 years old. Tradition says he cut off his wounded arm and offered it to the Ganga. Retook Jagdishpur 23 April 1858, died 26 April 1858.",
+  "Bihar and Orissa Province created 22 March 1912 (Bihar Diwas). Orissa separated 1 April 1936. Champaran Satyagraha 1917, invited by Rajkumar Shukla, against indigo (tinkathia) - Gandhi's first satyagraha in India. Dr Rajendra Prasad from Ziradei (Siwan), first President.",
+  "JP's 'Sampoorna Kranti' call at Gandhi Maidan, Patna, 5 June 1974. Jharkhand formed 15 Nov 2000 with most mineral areas. Bihar has the youngest population (lowest median age) among large states.",
+  "City notes: Gaya pind daan; Rajgir hot springs and Vishwa Shanti Stupa; Bhagalpur tussar silk; Shahi Litchi of Muzaffarpur GI tag (2018); Mithila/Madhubani painting; Sitamarhi traditional birthplace of Sita (Punaura Dham); Munger Bihar School of Yoga; Hajipur bananas; Sonepur fair, often called among Asia's largest cattle fairs; Gaya tilkut; Silao khaja."
+ ],
+ "voice": {
+  "voice_id": "CN3wrf4wja2qO5yPhs0E",
+  "model": "eleven_v4",
+  "name": "Viraj",
+  "style": "expressive, inviting (as EP2)"
+ }
+}

@@ -24,3 +24,9 @@ up_ep2/audio/*.wav
 up_ep2/hf/.hyperframes/
 up_ep2/hf/renders/
 up_ep2/audio/takes_v1/
+bihar_ep3/audio/lines/
+bihar_ep3/audio/trimmed/
+bihar_ep3/audio/takes_aman/
+bihar_ep3/audio/takes_medium/
+bihar_ep3/audio/takes_orig/
+bihar_ep3/audio/takes/*.wav
