@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the 9:16 reel from the finished EP3 film.
+"""Build the 9:16 reel from the finished EP4 film.
 
   python3 make_short.py reel <film.mp4> <out.mp4>
 
@@ -13,8 +13,8 @@ SEG = {str(s["id"]): s for s in json.load(open(HERE / "audio/timing.json"))["seg
 SCORE = HERE.parent / "delhi_hi/audio/score.mp3"
 
 SHORTS = {
-    "reel": dict(kick="EP 3 · BIHAR", title="BIHAR के शहर<br><span>और उनका खाना</span>",
-                 parts=[(SEG["82"]["start"] - .11, SEG["95"]["end"] + .45)], lines=[str(i) for i in range(82, 96)], audio="mix"),
+    "reel": dict(kick="EP 4 · RAJASTHAN", title="हर शहर की<br><span>अपनी पहचान 🏰</span>",
+                 parts=[(SEG["72"]["start"] - .11, SEG["85"]["end"] + .45)], lines=[str(i) for i in range(72, 86)], audio="mix"),
 }
 
 PAGE = """<!doctype html><html><head><meta charset=utf-8><style>
@@ -60,7 +60,7 @@ def main(kind, film, out):
             off += b - a
         T = off
         items = {"title": (f'<div class=k>{S["kick"]}</div><div class=t>{S["title"]}</div>', 380),
-                 "foot": ('<div class=f><b>पूरी कहानी · EP 3 देखो · XSifar</b><br>Art: Cleveland Museum of Art (CC0) · बाकी AI illustrations</div>', 140)}
+                 "foot": ('<div class=f><b>पूरी कहानी · EP 4 देखो · XSifar</b><br>Photos: Wikimedia Commons (CC BY / CC BY-SA, credits in description) · कुछ AI illustrations</div>', 140)}
         for i, *_ in caps:
             items["c" + i] = (f'<div class=c><div>{SEG[i]["caption"]}</div></div>', 330)
         pngs(items, d)
@@ -76,7 +76,7 @@ def main(kind, film, out):
         # sound
         if S["audio"] == "mix":
             a, b = parts[0]
-            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{a}", "-t", f"{b - a}", "-i", str(HERE / "audio/ep3_mix.wav"),
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{a}", "-t", f"{b - a}", "-i", str(HERE / "audio/ep4_mix.wav"),
                             "-af", f"afade=t=in:d=0.3,afade=t=out:st={b - a - 1.2}:d=1.2", str(d / "snd.wav")], check=True)
         else:
             nar = [f"[0]atrim={a:.3f}:{b:.3f},asetpts=N/SR/TB,afade=t=in:d=0.05,afade=t=out:st={b - a - .08:.3f}:d=0.08[n{k}]" for k, (a, b) in enumerate(parts)]

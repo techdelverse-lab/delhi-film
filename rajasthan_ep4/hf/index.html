@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="lib/gsap.min.js"></script>
+<script src="assets/mapdata.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/words.js"></script>
+<script src="assets/creds.js"></script>
+<style>
+@font-face{font-family:Cond;src:url(assets/fonts/cond.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#070b16}
+#root{width:100%;height:100%;position:relative;overflow:hidden;font-family:"Noto Sans","Noto Sans Devanagari",Inter,sans-serif;color:#fff}
+.ph{position:absolute;inset:0;overflow:hidden}
+.ph img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:50% 50%}
+.shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,8,20,.72),rgba(5,8,20,.12) 55%,rgba(5,8,20,0))}
+.real .ai{display:none}
+.ai{position:absolute;right:26px;bottom:22px;font:600 15px Inter,"Noto Sans";letter-spacing:.08em;color:#fff9;background:#0006;padding:4px 10px;border-radius:4px}
+.cred{position:absolute;right:26px;top:30px;max-width:900px;text-align:right;font:500 17px Inter,"Noto Sans";color:#fffc;background:#0007;padding:4px 10px;border-radius:4px}
+.museum .blur{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(38px) brightness(.45) saturate(1.2)}
+.museum .frame{position:absolute;right:220px;top:90px;height:820px;border:10px solid #f3e6c8;box-shadow:0 30px 80px #000c;border-radius:4px;background:#000}
+.museum .frame img{height:100%;display:block}
+.museum .frame.wide{height:auto;width:1000px;top:250px;right:160px}
+.museum .frame.wide img{width:100%;height:auto}
+.museum .lbl{position:absolute;right:220px;top:930px;font:600 20px Inter,"Noto Sans";color:#f3e6c8cc;letter-spacing:.06em;text-transform:uppercase}
+.kick{font:700 30px Inter,"Noto Sans";letter-spacing:.22em;color:#ffd27a;text-transform:uppercase}
+.tag .tagh{font:400 150px/1 Cond,"Noto Sans Devanagari";letter-spacing:.03em;text-shadow:0 10px 40px #000d;margin-top:8px}
+.tag .dev{font:700 54px "Noto Sans","Noto Sans Devanagari";color:#ffb547;text-shadow:0 6px 30px #000d;margin-top:6px}
+.stamp{font:400 200px/1 Cond;color:#ffb547;letter-spacing:.03em;text-shadow:0 10px 40px #000c}
+.chip{padding:10px 24px;border-radius:40px;font:700 36px "Noto Sans","Noto Sans Devanagari";background:#ff8a1ff0;color:#1a0d00;box-shadow:0 8px 30px #0008;white-space:nowrap}
+.chip.b{background:#3a63ffe8;color:#fff}
+.chip.w{background:#ffffffee;color:#111}
+.big{font:400 230px/0.95 Cond;letter-spacing:.02em;text-shadow:0 12px 50px #000d;text-align:center}
+.name{font:400 130px/1 Cond;letter-spacing:.04em;text-shadow:0 10px 40px #000d}
+.cityn{font:400 190px/1 Cond;letter-spacing:.03em;filter:drop-shadow(0 8px 24px #000c);background:linear-gradient(90deg,#fff,#ffd9a0);-webkit-background-clip:text;color:transparent}
+.stat .n{font:400 140px/1 Cond;color:#ffb547;letter-spacing:.02em;text-shadow:0 8px 30px #000c}
+.stat .t{font:700 42px "Noto Sans","Noto Sans Devanagari";color:#fff;text-shadow:0 4px 20px #000}
+.chapc{background:radial-gradient(ellipse at center,#1d1838,#05060d 75%)}
+.chapc .k{position:absolute;left:0;right:0;top:330px;text-align:center;font:400 52px Cond;letter-spacing:.4em;color:#ffb547}
+.chapc .h{position:absolute;left:0;right:0;top:400px;text-align:center;font:400 220px/1 Cond;letter-spacing:.04em}
+.chapc .d{position:absolute;left:0;right:0;top:640px;text-align:center;font:700 70px "Noto Sans","Noto Sans Devanagari";color:#ffcf8a}
+.chapc .s{position:absolute;left:0;right:0;top:760px;text-align:center;font:400 46px Cond;letter-spacing:.12em;color:#fffa}
+#cap{position:absolute;left:0;right:0;bottom:50px;text-align:center;z-index:50}
+#cap span{display:inline-block;max-width:1560px;font:700 46px/1.3 "Noto Sans","Noto Sans Devanagari";padding:8px 26px;border-radius:10px;background:rgba(0,0,0,.58);text-shadow:0 2px 6px #000}
+#vig{position:absolute;inset:0;z-index:40;pointer-events:none;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(0,0,0,.5) 100%)}
+#bug{position:absolute;left:40px;top:34px;z-index:45;font:400 34px Cond;letter-spacing:.12em;color:#fffc;opacity:0}
+#bug b{color:#ff9f1c;font-weight:400}
+#mapL{position:absolute;inset:0;background:radial-gradient(ellipse at 55% 45%,#17224a,#070b16 70%)}
+#map{position:absolute;inset:0;width:1920px;height:1080px}
+#title .ep{position:absolute;left:0;right:0;top:300px;text-align:center;font:400 64px Cond;letter-spacing:.5em;color:#ff9f1c}
+#title .main{position:absolute;left:0;right:0;top:370px;text-align:center;font:400 240px/1 Cond;letter-spacing:.06em;background:linear-gradient(90deg,#ffd36e,#ff7a1a 50%,#e8336b);-webkit-background-clip:text;color:transparent}
+#title .dev{position:absolute;left:0;right:0;top:620px;text-align:center;font:700 80px "Noto Sans","Noto Sans Devanagari";color:#fff}
+#title .sub{position:absolute;left:0;right:0;top:760px;text-align:center;font:400 50px Cond;letter-spacing:.14em;color:#fffc}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="477.0" data-width="1920" data-height="1080">
+  <div id="mapL" style="opacity:0">
+    <svg id="map" viewBox="-1500 -40 3467 1950" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <filter id="glow2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <linearGradient id="bhg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb547"/><stop offset=".6" stop-color="#ff7a1a"/><stop offset="1" stop-color="#ff4f8b"/></linearGradient>
+      </defs>
+      <g id="gCountries"></g><g id="gStates"></g><g id="gHi"></g><g id="gRivers"></g><g id="gCities"></g><g id="gLabels"></g>
+    </svg>
+  </div>
+  <div id="phL" style="position:absolute;inset:0"></div>
+  <div id="txL" style="position:absolute;inset:0"></div>
+  <div id="title" style="position:absolute;inset:0;opacity:0;visibility:hidden;background:radial-gradient(ellipse at center,#1a1030,#05060d 75%);z-index:6">
+    <div class="ep">EP 4</div><div class="main">RAJASTHAN</div><div class="dev">राजस्थान · राजाओं का स्थान</div><div class="sub">KILE · REGISTAN · HAR SHEHAR KI PEHCHAAN</div>
+  </div>
+  <div id="bug">EP 4 · <b>RAJASTHAN</b></div>
+  <div id="vig"></div>
+  <div id="cap"><span id="capt" style="opacity:0"></span></div>
+</div>
+<script src="assets/beats.js"></script>
+</body></html>
