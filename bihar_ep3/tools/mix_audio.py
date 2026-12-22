@@ -89,7 +89,7 @@ def main():
         for s in segs:
             i0, i1 = int(max(0, s["start"] - .25) * SR), int(min(T, s["end"] + .3) * SR)
             if i0 < len(g): g[i0:i1] = 1
-        g = np.convolve(g, np.ones(int(.35 * SR)) / int(.35 * SR), 'same')  # smooth ducking
+        k = int(.35 * SR); c = np.concatenate([[0], np.cumsum(g, dtype=np.float64)]); idx = np.arange(len(g)); lo = np.clip(idx - k // 2, 0, len(g)); hi = np.clip(idx - k // 2 + k, 0, len(g)); g = ((c[hi] - c[lo]) / k).astype(np.float32)  # smooth ducking (moving average)
         gain = 10 ** ((a.music_db + a.duck_db * g) / 20)
         fade = np.minimum(1, np.arange(len(mus)) / (1.5 * SR)) * np.minimum(1, (len(mus) - np.arange(len(mus))) / (2.5 * SR))
         mix += mus * (gain * fade)[:, None]
