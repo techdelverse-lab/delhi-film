@@ -7,7 +7,7 @@ Format: 1920x1080, 30 fps, about 9:25. One 9:16 reel of about 1:08.
 
 | File | What |
 | --- | --- |
-| `out/ep3_bihar_1080p.mp4` | Full film, 1080p, with the final mix |
+| `out/ep3_bihar_1080p_share.mp4` | Full film, 1080p, with the final mix (upload this one) |
 | `out/ep3_bihar_720p.mp4` | Smaller copy for phones and quick sharing |
 | `out/ep3_reel_cities_9x16.mp4` | The reel: Bihar's cities and food |
 | `POST_COPY.txt` | Titles, descriptions, chapters, tags and settings, ready to paste |
