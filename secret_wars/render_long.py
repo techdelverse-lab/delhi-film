@@ -11,7 +11,10 @@ def load(n):
     if n=='colosseum': im=Image.fromarray((np.asarray(im)*np.array([.95,.75,.5])).astype(np.uint8))
     return im
 def insert(k,W=1920,H=1080,out=None,spec=None):
-    a,b,n,p,q=spec or INS[k];im=load(n);w,h=im.size;L=fr(b)-fr(a)
+    a,b,n,p,q=spec or INS[k]
+    if n.startswith('nasa/'):
+        sp.run(['ffmpeg','-v','error','-y','-i',f'assets/{n}.mp4','-frames:v',str(fr(b)-fr(a)),'-c:v','libx264','-preset','veryfast','-crf','13',out or f'out/ins{k:02d}.mp4'],check=True);return
+    im=load(n);w,h=im.size;L=fr(b)-fr(a)
     base=min(w/W,h/H)
     f=sp.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','24','-i','-','-c:v','libx264','-preset','veryfast','-crf','13','-pix_fmt','yuv420p',out or f'out/ins{k:02d}.mp4'],stdin=sp.PIPE)
     for i in range(L):

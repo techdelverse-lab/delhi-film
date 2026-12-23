@@ -1,7 +1,8 @@
 """Edit plan: inserts, chapters, labels. All times are seconds in the source film (24 fps)."""
 FPS=24; N=9514
 A,S='assets/ai/','assets/stock/'
-STK={'horsemen':'The Four Horsemen · Albrecht Dürer, c. 1498','odin':'Odin in the Underworld · Henry Fuseli, 1770–72',
+STK={'nasa/field':'Pulsar simulation · NASA Goddard','nasa/gold':'Pulsar simulation · NASA Goddard','nasa/holes':'Black hole simulation · NASA Goddard','nasa/holes2':'Black hole simulation · NASA Goddard',
+ 'horsemen':'The Four Horsemen · Albrecht Dürer, c. 1498','odin':'Odin in the Underworld · Henry Fuseli, 1770–72',
  'midnight':'Mount Vesuvius at Midnight · Albert Bierstadt, 1868','vesuvius':'The Eruption of Vesuvius · P.-J. Volaire, 1771',
  'colosseum':'Colosseum, Rome · Poly Haven'}
 # start, end, image, (zoom,cx,cy) from -> to
@@ -28,6 +29,11 @@ INS=[
 (364.83,368.50,'tyrant',(1.3,.5,.4),(1.0,.5,.5)),
 (368.50,369.21,'midnight',(1.05,.4,.5),(1.1,.4,.5)),
 (385.50,389.25,'arena',(1.25,.5,.58),(1.0,.5,.5)),
+# stock video (NASA), appended so earlier insert numbers stay stable
+(79.42,82.62,'nasa/field',0,0),
+(85.58,88.54,'nasa/holes',0,0),
+(285.38,287.50,'nasa/gold',0,0),
+(348.12,349.83,'nasa/holes2',0,0),
 ]
 # start, tag, title, subtitle
 CH=[
