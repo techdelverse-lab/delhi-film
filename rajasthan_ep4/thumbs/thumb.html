@@ -45,6 +45,21 @@ const V={
   <div class=big style="left:0;right:0;text-align:center;top:1320px;font-size:150px">PINK · BLUE<br><span style="color:#ffb547">GOLDEN</span></div>
   <div class=pill style="left:0;right:0;margin:auto;width:max-content;top:1590px;font-size:56px">आपका Favourite कौन-सा?</div>
   <div class=brand style="left:0;right:0;text-align:center;top:1760px;font-size:44px">X<b>SIFAR</b></div>`,cred:'Photo: Hawa Mahal · Wikimedia Commons'},
+ reelf:{w:1080,h:1920,html:`<div class=bg style="background-image:url(../hf/assets/ai/daalbaati.jpg)"></div>
+  <div class=sh style="background:linear-gradient(180deg,#000e 0%,#000a 30%,#0000 52%,#0008 78%,#000e 100%)"></div>
+  <div class=ep style="left:0;right:0;margin:auto;width:max-content;top:140px">EP 4 · RAJASTHAN</div>
+  <div class=big style="left:0;right:0;text-align:center;top:250px;font-size:170px">RAJASTHAN<br>KE SHEHAR</div>
+  <div class=dev style="left:0;right:0;text-align:center;top:560px;font-size:92px">Aur Unka Khaana 😋</div>
+  <div class=big style="left:0;right:0;text-align:center;top:1330px;font-size:132px;color:#ffb547">DAL-BAATI<br>CHURMA</div>
+  <div class=pill style="left:0;right:0;margin:auto;width:max-content;top:1610px;font-size:54px">Aapka Favourite Kaun-Sa? 🏰</div>
+  <div class=brand style="left:0;right:0;text-align:center;top:1770px;font-size:44px">X<b>SIFAR</b></div>`,ai:1},
+ reelg:{w:1080,h:1920,html:`<div class=bg style="background-image:url(../hf/assets/real/hawa1.jpg)"></div>
+  <div class=sh style="background:linear-gradient(180deg,#000e 0%,#0009 30%,#0000 52%,#0009 78%,#000e 100%)"></div>
+  <div class=ep style="left:0;right:0;margin:auto;width:max-content;top:140px">EP 4 · RAJASTHAN</div>
+  <div class=big style="left:0;right:0;text-align:center;top:250px;font-size:150px">HAR SHEHAR KI<br><span style="color:#ffb547">APNI PEHCHAAN</span></div>
+  <div class=big style="left:0;right:0;text-align:center;top:1250px;font-size:120px"><span style="color:#ff8fb1">PINK</span> · <span style="color:#7fb2ff">BLUE</span><br><span style="color:#ffd36e">GOLDEN</span> 🏰</div>
+  <div class=pill style="left:0;right:0;margin:auto;width:max-content;top:1590px;font-size:54px">Aapka Favourite Kaun-Sa?</div>
+  <div class=brand style="left:0;right:0;text-align:center;top:1770px;font-size:44px">X<b>SIFAR</b></div>`,cred:'Photo: Hawa Mahal · Chainwit · CC BY-SA 4.0 · Wikimedia Commons'},
 };
 const v=V[location.hash.slice(1)];document.body.style.setProperty('--w',v.w+'px');document.body.style.setProperty('--h',v.h+'px');
 document.getElementById('r').innerHTML=v.html+(v.ai?'<div class=ai>AI ILLUSTRATION</div>':'')+(v.cred?`<div class=ai style="left:14px;right:auto">${v.cred}</div>`:'');
